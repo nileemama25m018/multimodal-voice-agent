@@ -7,7 +7,7 @@ from dotenv import load_dotenv
 from loguru import logger
 from PIL import Image
 
-from keyframes import KeyframeBuffer
+from keyframes import KeyframeBuffer, message_role
 from metrics import MetricsRecorder
 from pipecat.audio.turn.smart_turn.base_smart_turn import SmartTurnParams
 from pipecat.audio.turn.smart_turn.local_smart_turn_v3 import LocalSmartTurnAnalyzerV3
@@ -232,7 +232,7 @@ class VisionInjector(FrameProcessor):
                     removed = len(old) - len(kept_msgs)
                     # Keep the context small: only the last MAX_HISTORY_MESSAGES texts.
                     trimmed = kept_msgs[-MAX_HISTORY_MESSAGES:]
-                    while trimmed and trimmed[0].get("role") != "user":
+                    while trimmed and message_role(trimmed[0]) != "user":
                         trimmed = trimmed[1:]  # a conversation must start with the user
                     if removed or len(trimmed) != len(kept_msgs):
                         ctx.set_messages(trimmed)

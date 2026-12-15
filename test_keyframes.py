@@ -96,3 +96,16 @@ def test_flicker_is_ignored_but_lights_off_is_kept():
     assert buf.frames_kept == 1
     feed(buf, clock, [img(-120)] * 30)                                    # lights off
     assert buf.frames_kept == 2
+
+
+def test_message_role_handles_wrapper_objects():
+    """Regression: Gemini adds non-dict messages; .get() on them crashed the image attach."""
+    from keyframes import message_role
+
+    class Wrapped:                     # looks like Pipecat's LLMSpecificMessage
+        def __init__(self, message):
+            self.message = message
+
+    assert message_role({"role": "user", "content": "hi"}) == "user"
+    assert message_role(Wrapped({"role": "model"})) == "model"
+    assert message_role(object()) is None

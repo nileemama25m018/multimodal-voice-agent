@@ -107,3 +107,14 @@ class KeyframeBuffer:
             # Same scene as the last kept frame: show its NEWEST view instead.
             chosen[-1] = self._latest
         return chosen
+
+
+def message_role(message):
+    """Role of a chat message. Works for plain dicts and for wrapper objects
+    (Gemini adds 'thought signature' messages that are not dicts)."""
+    if isinstance(message, dict):
+        return message.get("role")
+    inner = getattr(message, "message", None)
+    if isinstance(inner, dict):
+        return inner.get("role")
+    return getattr(message, "role", None)

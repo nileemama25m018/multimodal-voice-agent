@@ -193,7 +193,7 @@ On Kaggle I ran the same test in a notebook (`kagglenotebook_clean.ipynb`). Ther
 ```bash
 python -m pytest -q
 ```
-There are 12 tests. They check the frame filter (including a bug I found where an old picture was sent as the "current view"), the timing code,
+There are 13 tests. They check the frame filter (including a bug I found where an old picture was sent as the "current view"), the timing code,
 and the speed and accuracy summary code.
 They do not need a GPU or an API key.
 
