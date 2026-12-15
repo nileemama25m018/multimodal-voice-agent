@@ -1,0 +1,2 @@
+mode,sample_fps,diff_threshold,max_images_per_query,frames_in,frames_sampled,frames_kept,requests,images_sent,kb_sent
+filter,3.0,8.0,3,2602,241,30,8,24,167

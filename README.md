@@ -13,13 +13,13 @@ The honest short result is in the next section.
 
 | What the challenge asks | What I got | Done? |
 |---|---|---|
-| First audio under 500 ms after the user stops talking | **454 ms** median in my GPU test (150 images). My live apps on the Mac were slower: about 1.0 s with Gemini Live and about 4.4 s with separate stages | Only in the GPU test |
+| First audio under 500 ms after the user stops talking | **454 ms** median in my GPU test (150 images). My live apps on the Mac were slower: about 1.1 s with Gemini Live and about 4.4 s with separate stages | Only in the GPU test |
 | Camera and microphone over WebRTC or WebSocket | Yes, WebRTC with Pipecat (Mac apps) | Yes |
 | Voice activity detection | Silero VAD plus Smart Turn v3. Tested in quiet, noisy and pause cases | Yes |
 | Pick key frames, not every frame | Yes, a change filter that keeps about 45% of sampled frames in live use | Yes |
 | Remember the conversation | Yes, the last few turns are kept | Yes |
 | Stream audio in chunks | Yes | Yes |
-| Stop when interrupted within 150 ms | The bot stops 8.7 ms after the voice detector hears me. Counting from when I start to speak it is about 210 ms (about 110 ms with the new setting, not measured yet) | Partly |
+| Stop when interrupted within 150 ms | 7 interruptions: the bot stopped a median **9.2 ms** (max 10.0 ms) after the voice detector heard me. The detector needs 0.1 s of speech first, so counted from when I start speaking it is about **110 ms**. These are server times | Yes (server times) |
 
 Version C (the GPU pipeline) is a speed and accuracy test with saved pictures, not a live app.
 I tried a live camera demo of it on Kaggle. With a wide webcam picture the small vision model often named the wrong
@@ -30,7 +30,7 @@ object (it said "glasses" because of my face), so I removed the live demo. The n
 | Version | Files | What it is | First audio (median) |
 |---|---|---|---|
 | A. Separate stages | `bot.py` | Whisper (speech to text), Gemini (text model in the cloud), Kokoro (voice). Runs on my MacBook | about 4.4 s |
-| B. Gemini Live | `bot_live.py`, `bot_fast.py` | One model that listens and talks. Runs on my MacBook. `bot_fast.py` is a side experiment that first plays a saved "Okay" sound (`okay.wav`). I never count that sound in the speed numbers | about 1.0 s |
+| B. Gemini Live | `bot_live.py`, `bot_fast.py` | One model that listens and talks. Runs on my MacBook. `bot_fast.py` is a side experiment that first plays a saved "Okay" sound (`okay.wav`). I never count that sound in the speed numbers | about 1.1 s |
 | C. GPU pipeline | `gpu_pipeline.py`, `bench_gpu.py` | My own vision model, speech-to-text and voice on a GPU. Tested with saved pictures on Kaggle | 454 ms (test only) |
 
 Version A is slow because the cloud text model takes about 3 seconds just to send its first word.
@@ -106,7 +106,7 @@ The test video uses 5 of my own photos (not published) and 7 made-up scenes, so 
 | Test | Runs | Median | Under 500 ms? |
 |---|---|---|---|
 | A. Separate stages | several runs (saved in `metrics/`) | about 4.4 s (4.2 to 4.5 s in each file) | No |
-| B. Gemini Live | about 12 replies, read from the terminal (no saved file) | about 1.0 s | No |
+| B. Gemini Live | 20 replies (`metrics/live_latency_*.csv`) | **about 1.1 s** (fastest 765 ms, slowest 3.8 s, none under 500 ms) | No |
 | C. GPU pipeline, 150 CORe50 images (Kaggle) | 150 | **454 ms** (95% under 547 ms, max 599) | 127 of 150 |
 | C. GPU pipeline, 14 photos | 14 | 415 ms | 10 of 14 |
 
@@ -129,10 +129,11 @@ The weakest objects in CORe50 were light bulbs (7 of 15) and glasses (9 of 15).
 
 **What I did:** in version A, Pipecat cancels the bot when the VAD hears speech.
 
-**Result (version A, 5 interruptions, `python barge_report.py`):** the bot stopped a median of **8.7 ms** (max 10.1 ms) after the VAD heard me.
-But my VAD needs 0.2 s of speech before it says "speech started", so counted from when I begin speaking it is about 210 ms.
-I changed the default to 0.1 s, which should give about 110 ms. I still need to measure this.
-These are server times. Sound that is already in the browser's buffer is not counted. I tested interruptions in a quiet room only.
+**Result (version A, 7 interruptions with the 0.1 s setting, `python barge_report.py`):** the bot stopped a median of **9.2 ms** (max 10.0 ms) after the VAD heard me,
+and the "stop" signal reached the output in 5.5 ms (max 6.1 ms). All 7 were within 150 ms, and no old audio leaked after the stop.
+My VAD needs 0.1 s of speech before it says "speech started", so counted from when I begin speaking it is about 110 ms.
+My first test used a 0.2 s start time: 5 interruptions, the same 8.7 ms after the VAD, but about 210 ms from when I started speaking, which was too slow. Changing the setting fixed it.
+These are server times. Sound that is already in the browser's buffer is not counted. I tested with headphones in a quiet room only.
 
 ## Design
 

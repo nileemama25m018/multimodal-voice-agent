@@ -75,6 +75,10 @@ class Timer(FrameProcessor):
         super().__init__()
         self._stop = None
         self._all = []
+        os.makedirs("metrics", exist_ok=True)
+        self._path = f"metrics/live_latency_{time.strftime('%Y%m%d_%H%M%S')}.csv"
+        with open(self._path, "w") as f:
+            f.write("turn,vad_stop_to_first_audio_ms\n")
 
     async def process_frame(self, frame, direction: FrameDirection):
         await super().process_frame(frame, direction)
@@ -86,6 +90,8 @@ class Timer(FrameProcessor):
             ms = (time.perf_counter() - self._stop) * 1000
             self._stop = None
             self._all.append(ms)
+            with open(self._path, "a") as f:        # saved after every turn
+                f.write(f"{len(self._all)},{ms:.0f}\n")
             median = sorted(self._all)[len(self._all) // 2]
             logger.info(f"LATENCY: {ms:.0f} ms (median {median:.0f}, n={len(self._all)})")
         await self.push_frame(frame, direction)
