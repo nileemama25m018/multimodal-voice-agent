@@ -6,7 +6,7 @@ from loguru import logger
 
 from pipecat.audio.vad.silero import SileroVADAnalyzer
 from pipecat.audio.vad.vad_analyzer import VADParams
-from keyframes import KeyframeBuffer
+from voice_agent.keyframes import KeyframeBuffer
 from pipecat.frames.frames import (
     InputImageRawFrame, LLMRunFrame, UserImageRawFrame, TTSAudioRawFrame, VADUserStartedSpeakingFrame,
     VADUserStoppedSpeakingFrame,

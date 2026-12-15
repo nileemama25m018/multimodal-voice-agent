@@ -7,8 +7,8 @@ from dotenv import load_dotenv
 from loguru import logger
 from PIL import Image
 
-from keyframes import KeyframeBuffer, message_role
-from metrics import MetricsRecorder
+from voice_agent.keyframes import KeyframeBuffer, message_role
+from voice_agent.metrics import MetricsRecorder
 from pipecat.audio.turn.smart_turn.base_smart_turn import SmartTurnParams
 from pipecat.audio.turn.smart_turn.local_smart_turn_v3 import LocalSmartTurnAnalyzerV3
 from pipecat.audio.vad.silero import SileroVADAnalyzer

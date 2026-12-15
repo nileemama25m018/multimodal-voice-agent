@@ -2,9 +2,9 @@ import wave
 
 from pipecat.frames.frames import OutputAudioRawFrame, VADUserStoppedSpeakingFrame
 
-import bot_live
+from apps import bot_live
 
-with wave.open("okay.wav") as w:
+with wave.open("data/okay.wav") as w:
     OKAY = w.readframes(w.getnframes())
 
 

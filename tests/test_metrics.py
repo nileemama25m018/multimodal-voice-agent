@@ -2,7 +2,7 @@
 and detects the 1-second silence fallback correctly."""
 import csv
 
-from metrics import MetricsRecorder
+from voice_agent.metrics import MetricsRecorder
 
 # Events copied from a real session. Utterances 3 and 4 each contain two
 # smart_turn_incomplete events: the real verdict (~90 ms) and the 3 s fallback.

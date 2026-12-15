@@ -78,7 +78,7 @@ def main():
     data = (load_core50() if a.core50 else []) + (load_photos(a.photos) if a.photos else [])
     print(len(data), "images")
 
-    from gpu_pipeline import GpuEngine
+    from voice_agent.gpu_pipeline import GpuEngine
     engine = GpuEngine(os.getenv("VLM_DEVICE", "cuda:0"), os.getenv("AUDIO_DEVICE", "cuda:1"))
     wav = engine.synthetic_question()
     rows = []

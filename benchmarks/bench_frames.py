@@ -20,7 +20,7 @@ import random
 import numpy as np
 from PIL import Image, ImageEnhance
 
-from keyframes import KeyframeBuffer
+from voice_agent.keyframes import KeyframeBuffer
 
 FPS, WINDOW_S, N_SCENES, SEED = 30, 6, 12, 7
 SIZE = (320, 240)

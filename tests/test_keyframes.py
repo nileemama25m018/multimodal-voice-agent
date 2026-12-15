@@ -2,7 +2,7 @@
 import numpy as np
 from PIL import Image
 
-from keyframes import KeyframeBuffer
+from voice_agent.keyframes import KeyframeBuffer
 
 
 def solid(v, size=(160, 120)):
@@ -100,7 +100,7 @@ def test_flicker_is_ignored_but_lights_off_is_kept():
 
 def test_message_role_handles_wrapper_objects():
     """Regression: Gemini adds non-dict messages; .get() on them crashed the image attach."""
-    from keyframes import message_role
+    from voice_agent.keyframes import message_role
 
     class Wrapped:                     # looks like Pipecat's LLMSpecificMessage
         def __init__(self, message):

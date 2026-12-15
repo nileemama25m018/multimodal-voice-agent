@@ -27,8 +27,8 @@ python -m pytest -q
 cat <<'MSG'
 
 Setup done. Next:
-  Local app (separate stages):   python bot.py          then open http://localhost:7860
-  Gemini Live app:               python bot_live.py     then open http://localhost:7860
-  Phase 2 benchmark:             python bench_frames.py
+  Local app (separate stages):   python -m apps.bot          then open http://localhost:7860
+  Gemini Live app:               python -m apps.bot_live     then open http://localhost:7860
+  Phase 2 benchmark:             python -m benchmarks.bench_frames
   GPU server (needs a GPU):      see README.md, section "GPU server"
 MSG

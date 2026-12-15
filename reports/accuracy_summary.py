@@ -1,11 +1,11 @@
-"""Summarises accuracy_sheet.csv (marks written by hand).
+"""Summarises data/accuracy_sheet.csv (marks written by hand).
 
 correct_1_or_0 : 1 if the bot's answer matched what the camera showed
 stt_ok_1_or_0  : 1 if Whisper heard the question correctly
 """
 import csv
 
-rows = list(csv.DictReader(open("accuracy_sheet.csv")))
+rows = list(csv.DictReader(open("data/accuracy_sheet.csv")))
 done = [r for r in rows if r["correct_1_or_0"] in ("0", "1")]
 ok = sum(r["correct_1_or_0"] == "1" for r in done)
 stt = [r for r in rows if r["stt_ok_1_or_0"] in ("0", "1")]

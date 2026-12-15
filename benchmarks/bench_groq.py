@@ -6,7 +6,7 @@ import time
 from dotenv import load_dotenv
 from openai import OpenAI
 
-from bench_gemini import make_image, IMAGE_PROMPT
+from benchmarks.bench_gemini import make_image, IMAGE_PROMPT
 
 load_dotenv(override=True)
 client = OpenAI(

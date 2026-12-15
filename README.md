@@ -30,7 +30,7 @@ object (it said "glasses" because of my face), so I removed the live demo. The n
 | Version | Files | What it is | First audio (median) |
 |---|---|---|---|
 | A. Separate stages | `bot.py` | Whisper (speech to text), Gemini (text model in the cloud), Kokoro (voice). Runs on my MacBook | about 4.4 s |
-| B. Gemini Live | `bot_live.py`, `bot_fast.py` | One model that listens and talks. Runs on my MacBook. `bot_fast.py` is a side experiment that first plays a saved "Okay" sound (`okay.wav`). I never count that sound in the speed numbers | about 1.1 s |
+| B. Gemini Live | `bot_live.py`, `bot_fast.py` | One model that listens and talks. Runs on my MacBook. `bot_fast.py` is a side experiment that first plays a saved "Okay" sound (`data/okay.wav`). I never count that sound in the speed numbers | about 1.1 s |
 | C. GPU pipeline | `gpu_pipeline.py`, `bench_gpu.py` | My own vision model, speech-to-text and voice on a GPU. Tested with saved pictures on Kaggle | 454 ms (test only) |
 
 Version A is slow because the cloud text model takes about 3 seconds just to send its first word.
@@ -70,7 +70,7 @@ Sometimes it says "not finished" and a 1 second silence timer ends the turn inst
 | Background noise | 18 | 5 |
 | Pauses while speaking | 12 | 9 |
 
-Run `python summarize.py` to print this from the saved files.
+Run `python -m reports.summarize` to print this from the saved files.
 
 ### Phase 2: Visual buffering and token saving
 **What it asks:** do not send every video frame to the model. Keep only useful ones.
@@ -84,7 +84,7 @@ Run `python summarize.py` to print this from the saved files.
 
 **Result in live use:** the filter kept 335 of 710 and 234 of 531 sampled frames, so about 45%.
 
-**Result in my test video** (`python bench_frames.py`: 12 scenes, camera noise, flicker, 40 questions):
+**Result in my test video** (`python -m benchmarks.bench_frames`: 12 scenes, camera noise, flicker, 40 questions):
 
 | Method | Images sent | Scenes still available to the model |
 |---|---|---|
@@ -129,7 +129,7 @@ The weakest objects in CORe50 were light bulbs (7 of 15) and glasses (9 of 15).
 
 **What I did:** in version A, Pipecat cancels the bot when the VAD hears speech.
 
-**Result (version A, 7 interruptions with the 0.1 s setting, `python barge_report.py`):** the bot stopped a median of **9.2 ms** (max 10.0 ms) after the VAD heard me,
+**Result (version A, 7 interruptions with the 0.1 s setting, `python -m reports.barge_report`):** the bot stopped a median of **9.2 ms** (max 10.0 ms) after the VAD heard me,
 and the "stop" signal reached the output in 5.5 ms (max 6.1 ms). All 7 were within 150 ms, and no old audio leaked after the stop.
 My VAD needs 0.1 s of speech before it says "speech started", so counted from when I begin speaking it is about 110 ms.
 My first test used a 0.2 s start time: 5 interruptions, the same 8.7 ms after the VAD, but about 210 ms from when I started speaking, which was too slow. Changing the setting fixed it.
@@ -154,15 +154,15 @@ Because they are separate, the sender can stop at once when an interruption come
 ## Folder guide
 
 ```
-bot.py, bot_live.py, bot_fast.py      the Mac apps (versions A and B)
-keyframes.py                           Phase 2 frame filter
-metrics.py                             saves timing events to CSV
-gpu_pipeline.py                        version C: the GPU models
-bench_frames.py, bench_gpu.py          Phase 2 and Phase 3 benchmarks
-bench_gemini.py, bench_groq.py, floor_test.py   my early speed experiments
-latency_report.py, barge_report.py, summarize.py, accuracy_summary.py, make_sheet.py   turn the saved data into numbers
-kagglenotebook_clean.ipynb, core50_results.csv   my GPU experiments and the 150-image results
-metrics/, *.log                        raw measurements
+apps/            the Mac apps: bot.py (A), bot_live.py and bot_fast.py (B)
+voice_agent/     shared code: keyframes.py (Phase 2 frame filter), metrics.py (timing events to CSV), gpu_pipeline.py (version C GPU models)
+benchmarks/      bench_frames.py, bench_gpu.py (Phase 2 and 3), bench_gemini.py, bench_groq.py, floor_test.py (early speed experiments)
+reports/         latency_report.py, barge_report.py, summarize.py, accuracy_summary.py, make_sheet.py (turn saved data into numbers)
+tests/           test_keyframes.py, test_metrics.py
+notebooks/       kagglenotebook_clean.ipynb (GPU experiments)
+data/            okay.wav, accuracy_sheet.csv, core50_results.csv (150-image results)
+metrics/         raw measurements written by every run
+logs/            saved run and benchmark logs
 ```
 
 ## How to run
@@ -171,24 +171,24 @@ metrics/, *.log                        raw measurements
 ```bash
 bash setup.sh          # makes a virtual environment, installs everything, runs the tests
 # open .env and put your Google AI Studio key in GOOGLE_API_KEY
-python bot.py          # then open http://localhost:7860
-python bot_live.py     # Gemini Live version
+python -m apps.bot          # then open http://localhost:7860
+python -m apps.bot_live     # Gemini Live version
 ```
 Settings are environment variables, for example `FRAME_MODE=filter|latest|all`, `VAD_START_SECS=0.1`, `SCENARIO=myrun`, `REPLY_STYLE=long`.
 Every run writes CSV files to `metrics/`. Then:
 ```bash
-python latency_report.py    # speed of each stage
-python barge_report.py      # interruption times
-python summarize.py         # voice detection
-python bench_frames.py      # Phase 2 test
+python -m reports.latency_report    # speed of each stage
+python -m reports.barge_report      # interruption times
+python -m reports.summarize         # voice detection
+python -m benchmarks.bench_frames      # Phase 2 test
 ```
 
 **On a GPU machine (version C)**
 ```bash
 pip install -r requirements-gpu.txt       # also install espeak-ng
-python bench_gpu.py --core50              # Phase 3 test (about 150 images)
+python -m benchmarks.bench_gpu --core50              # Phase 3 test (about 150 images)
 ```
-On Kaggle I ran the same test in a notebook (`kagglenotebook_clean.ipynb`). There is also a `Dockerfile` for `bench_gpu.py`, but I have not built it.
+On Kaggle I ran the same test in a notebook (`notebooks/kagglenotebook_clean.ipynb`). There is also a `Dockerfile` for `benchmarks/bench_gpu.py`, but I have not built it.
 
 ## Tests
 ```bash
