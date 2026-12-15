@@ -1,8 +1,8 @@
 """Phase 3 benchmark on a GPU machine: time to first audio + visual-verbal accuracy.
 
-  python bench_gpu.py --core50           150 CORe50 images (downloads ~150 PNGs, needs internet)
-  python bench_gpu.py --photos test_photos   your own photos (no accuracy score, answers are printed)
-  python bench_gpu.py --core50 --repeat 3    time every image 3 times (median per image)
+  python -m benchmarks.bench_gpu --core50           150 CORe50 images (downloads ~150 PNGs, needs internet)
+  python -m benchmarks.bench_gpu --photos test_photos   your own photos (no accuracy score, answers are printed)
+  python -m benchmarks.bench_gpu --core50 --repeat 3    time every image 3 times (median per image)
 
 Uses gpu_pipeline.GpuEngine. The question is the
 computer-made voice "What am I holding in my hand?". The camera image is read before

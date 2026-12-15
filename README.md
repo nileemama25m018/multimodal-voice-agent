@@ -29,9 +29,9 @@ object (it said "glasses" because of my face), so I removed the live demo. The n
 
 | Version | Files | What it is | First audio (median) |
 |---|---|---|---|
-| A. Separate stages | `bot.py` | Whisper (speech to text), Gemini (text model in the cloud), Kokoro (voice). Runs on my MacBook | about 4.4 s |
-| B. Gemini Live | `bot_live.py`, `bot_fast.py` | One model that listens and talks. Runs on my MacBook. `bot_fast.py` is a side experiment that first plays a saved "Okay" sound (`data/okay.wav`). I never count that sound in the speed numbers | about 1.1 s |
-| C. GPU pipeline | `gpu_pipeline.py`, `bench_gpu.py` | My own vision model, speech-to-text and voice on a GPU. Tested with saved pictures on Kaggle | 454 ms (test only) |
+| A. Separate stages | `apps/bot.py` | Whisper (speech to text), Gemini (text model in the cloud), Kokoro (voice). Runs on my MacBook | about 4.4 s |
+| B. Gemini Live | `apps/bot_live.py`, `apps/bot_fast.py` | One model that listens and talks. Runs on my MacBook. `bot_fast.py` is a side experiment that first plays a saved "Okay" sound (`data/okay.wav`). I never count that sound in the speed numbers | about 1.1 s |
+| C. GPU pipeline | `voice_agent/gpu_pipeline.py`, `benchmarks/bench_gpu.py` | My own vision model, speech-to-text and voice on a GPU. Tested with saved pictures on Kaggle | 454 ms (test only) |
 
 Version A is slow because the cloud text model takes about 3 seconds just to send its first word.
 Version B is faster but I can't control what happens inside it. So I built version C with models I can speed up myself.
@@ -59,7 +59,7 @@ On one test photo, each trick helped like this:
 **What I did:**
 - Versions A and B use Pipecat with SmallWebRTC. Version C is not a live app, so it has no input stage.
 - Voice detection uses Silero VAD. In version A, Smart Turn v3 also decides if a sentence is finished.
-- I wrote `metrics.py` to save the time of every event to a CSV file.
+- I wrote `voice_agent/metrics.py` to save the time of every event to a CSV file.
 
 **Result (version A, 37 sentences in three situations):** Smart Turn gave its answer about 82 ms after the VAD saw silence (max 101 ms).
 Sometimes it says "not finished" and a 1 second silence timer ends the turn instead. This happened 17 times out of 37, and it is the reason some replies wait one extra second.
@@ -75,7 +75,7 @@ Run `python -m reports.summarize` to print this from the saved files.
 ### Phase 2: Visual buffering and token saving
 **What it asks:** do not send every video frame to the model. Keep only useful ones.
 
-**What I did** (`keyframes.py`, used by all three versions):
+**What I did** (`voice_agent/keyframes.py`, used by all three versions):
 1. The camera gives 30 pictures per second. I only look at 3 per second.
 2. I shrink each picture to a 32x32 grey image and compare it with the last picture I kept.
 3. If it changed enough, I keep it. If not, I throw it away.
@@ -212,7 +212,7 @@ They do not need a GPU or an API key.
 
 - Under 500 ms was only shown in the GPU test with saved images. A live webcam run would also add network time, and my short live try with a wide camera picture was not accurate enough.
 - In version C the first sound is only the object name. I did not measure the gap before the next words.
-- The 100 ms silence wait can cut in when someone pauses to think. It is a setting (`STOP_FRAMES`).
+- In the version C test I add 100 ms for a silence wait. A real live app with such a short wait could cut in when someone pauses to think.
 - The 150-image accuracy uses an automatic word check, and I also changed my counting rule after seeing the results.
 - My 30 live answers were marked by hand, so the 90% is only a rough number.
 - Version A cannot reach 500 ms because the cloud model is too slow.

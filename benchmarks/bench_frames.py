@@ -10,7 +10,7 @@ random moments. For each mode it reports:
                    appear among the images sent (information kept)
   last_is_current  how often the LAST image sent is the current scene
 
-Run:  python bench_frames.py   (writes metrics/phase2_filter_benchmark.csv)
+Run:  python -m benchmarks.bench_frames   (writes metrics/phase2_filter_benchmark.csv)
 """
 import csv
 import glob
