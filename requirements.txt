@@ -1,0 +1,7 @@
+# Local app on a Mac (Apple Silicon): bot.py, bot_live.py, bot_fast.py + tests and benchmarks
+pipecat-ai[webrtc,runner,silero,google,mlx-whisper,kokoro]==1.18.0
+python-dotenv>=1.0
+loguru>=0.7
+numpy>=2.0
+pillow>=11
+pytest>=8

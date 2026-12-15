@@ -1,0 +1,31 @@
+n,log,heard_by_whisper,gemini_answer,correct_1_or_0,stt_ok_1_or_0
+1,bench1.log,What color is it?,It is white.,1,1
+2,bench1.log,What object is this?,You are holding a black smartphone.,1,1
+3,bench1.log,Did something disappear?,The light switch on the wall disappeared between the first and last frames.,1,1
+4,bench1.log,Did something disappear?,Nothing seems to have changed between those frames.,0,1
+5,bench1.log,What is this?,You are holding a black water bottle.,1,1
+6,bench1.log,How many people are in the picture?,There is only one person in the picture.,1,1
+7,bench1.log,What did I just do?,You blinked and adjusted your expression.,0,1
+8,bench1.log,What did I just do?,You waved your hand in front of the camera.,1,1
+9,bench1.log,What color is my shirt?,Your shirt is beige.,1,1
+10,bench1.log,Is the Dhum Bright or Dark?,"The room is reasonably bright, lit by indoor lighting.",1,1
+11,bench1.log,What I am holding now.,You are holding a white stylus.,1,1
+12,bench1.log,What change?,Nothing changed between those frames.,0,1
+13,bench1.log,What change?,"You lowered the phone slightly, showing a bit more of your forehead.",1,1
+14,bench1.log,Am I still in dream?,You are awake and looking at a ceiling and curtain.,1,0
+15,bench2.log,What I am holding.,You are holding a white stylus or digital pen horizontally in your hand.,1,1
+16,bench2.log,What color is it?,The stylus you are holding is white.,1,1
+17,bench2.log,Am I still holding something?,"No, your hands are empty now.",1,1
+18,bench2.log,What object is this?,You are holding a smartphone in your hand.,1,1
+19,bench2.log,Is it your phone or the pen?,That is a phone.,1,1
+20,bench2.log,Did something disappear?,Your glasses disappeared between frames.,1,1
+21,bench2.log,What is this?,That is a black water bottle.,1,1
+22,bench2.log,Is the portal still there?,"There is no portal visible, just your black water bottle and you.",1,0
+23,bench2.log,How many people are in the picture?,There is one person visible in the picture.,1,1
+24,bench2.log,What did I just do?,You put on your glasses and waved hello.,1,1
+25,bench2.log,What color is my shirt?,Your shirt is beige.,1,1
+26,bench2.log,Brighter dark,Your lighting looks pretty consistent across these frames.,1,1
+27,bench2.log,What am I holding now?,You are holding a white stylus horizontally in front of you.,1,1
+28,bench2.log,What change now?,You moved the white object out of view.,1,1
+29,bench2.log,word that might hold you now.,You are holding a phone with an ID card tucked in the back.,1,0
+30,bench2.log,am I still in the frame?,"No, you are not currently in the frame, just your room and a water bottle.",1,1

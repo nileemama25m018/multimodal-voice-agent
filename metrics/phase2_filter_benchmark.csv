@@ -1,0 +1,7 @@
+mode,diff_threshold,camera_frames,sampled,kept,images_sent,saving_vs_all_frames,scene_recall,last_is_current
+latest,,1579,149,,40,0.9945,0.449,0.975
+all,,1579,149,,120,0.9834,0.528,0.975
+filter,4.0,1579,149,17,114,0.9843,0.921,0.975
+filter,8.0,1579,149,12,114,0.9843,0.989,0.975
+filter,16.0,1579,149,12,114,0.9843,0.989,0.975
+filter,24.0,1579,149,12,114,0.9843,0.989,0.975

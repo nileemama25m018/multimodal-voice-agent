@@ -1,0 +1,20 @@
+# GPU benchmark (bench_gpu.py)
+# Install torch for your CUDA version first (Kaggle and the Docker image already have it).
+transformers>=5.0
+accelerate
+num2words
+scipy
+soundfile
+pillow
+numpy
+remotezip
+# Kokoro text-to-speech
+loguru
+addict
+regex
+phonemizer-fork
+spacy   # Kaggle already has it; on Python 3.13 install kokoro and misaki with --no-deps
+espeakng-loader
+kokoro==0.9.4
+misaki==0.9.4
+pytest

@@ -1,0 +1,21 @@
+# secrets
+.env
+*.key
+# python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+# mac
+.DS_Store
+# local backups and scratch
+_backup_originals/
+metrics_test/
+# big or private files
+*.wav
+*.HEIC
+*.heic
+!okay.wav
+
+# personal photos (kept local, never published)
+test_photos/

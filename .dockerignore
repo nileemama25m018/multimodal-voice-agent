@@ -1,0 +1,8 @@
+.venv
+.env
+metrics
+metrics_test
+_backup_originals
+__pycache__
+*.log
+test_photos

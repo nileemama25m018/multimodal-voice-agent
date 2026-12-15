@@ -1,0 +1,151 @@
+image,true_category,answer,ms,auto_correct
+s1_o1,plug adapter,"Deodorant stick, white and blue.",599,False
+s1_o2,plug adapter,"adapter, white and blue",441,True
+s1_o3,plug adapter,"plug, white",426,True
+s1_o4,plug adapter,"plug, white",423,True
+s1_o5,plug adapter,"plug, white",403,True
+s1_o6,mobile phone,"phone, red and white",399,True
+s1_o7,mobile phone,"phone, black",415,True
+s1_o8,mobile phone,"phone, blue screen",403,True
+s1_o9,mobile phone,"phone, black",432,True
+s1_o10,mobile phone,"cell phone, flip phone",463,True
+s1_o11,scissors,"scissors, silver",512,True
+s1_o12,scissors,"scissors, white",459,True
+s1_o13,scissors,"scissors, black handles",454,True
+s1_o14,scissors,"scissors, black handles",485,True
+s1_o15,scissors,"scissors, yellow and blue",485,True
+s1_o16,light bulb,"light bulb, white",496,True
+s1_o17,light bulb,"light bulb, white",548,True
+s1_o18,light bulb,"bottle, clear glass",458,False
+s1_o19,light bulb,"a white object, cylindrical",547,False
+s1_o20,light bulb,"button, blue",414,False
+s1_o21,can,"Coca-Cola, can",522,False
+s1_o22,can,"can, blue",415,True
+s1_o23,can,"Sprite, green can.",418,False
+s1_o24,can,"Coca-Cola, red can",568,False
+s1_o25,can,"can, green and white label",431,True
+s1_o26,glasses,"glasses, black frame",463,True
+s1_o27,glasses,"sunglasses, black frame",537,True
+s1_o28,glasses,"glasses, pink",448,True
+s1_o29,glasses,"wire, bent",410,False
+s1_o30,glasses,"Sunglasses, silver frame.",532,True
+s1_o31,ball,"Tennis ball, yellow and black.",561,True
+s1_o32,ball,"tennis ball, green",549,True
+s1_o33,ball,"football, brown",411,True
+s1_o34,ball,"ball, green and blue",397,True
+s1_o35,ball,"ball, blue",391,True
+s1_o36,marker,"Highlighter, neon green",499,True
+s1_o37,marker,"marker, orange",434,True
+s1_o38,marker,"marker, pink",411,True
+s1_o39,marker,"Nintendo Switch, red and blue controller",470,False
+s1_o40,marker,"marker, blue tip",400,True
+s1_o41,cup,"Sponge, colorful",446,False
+s1_o42,cup,"A cup, white.",482,True
+s1_o43,cup,"Cup, Blue and white checkered.",485,True
+s1_o44,cup,"cup, blue and white",411,True
+s1_o45,cup,"hair dryer, purple",465,False
+s1_o46,remote control,"remote control, silver",510,True
+s1_o47,remote control,"remote control, black",487,True
+s1_o48,remote control,"remote control, black and purple buttons",461,True
+s1_o49,remote control,"remote control, black",461,True
+s1_o50,remote control,"Knife, white",383,False
+s4_o1,plug adapter,"light bulb, blue and white",489,False
+s4_o2,plug adapter,"plug, white",414,True
+s4_o3,plug adapter,"plug adapter, white",491,True
+s4_o4,plug adapter,"plug, white",405,True
+s4_o5,plug adapter,"Earphone, white",472,False
+s4_o6,mobile phone,"phone, red and black",403,True
+s4_o7,mobile phone,"A wallet, black and white.",459,False
+s4_o8,mobile phone,"phone, small",389,True
+s4_o9,mobile phone,"phone, black and silver",391,True
+s4_o10,mobile phone,"cell phone, blue and purple",472,True
+s4_o11,scissors,"scissors, silver",448,True
+s4_o12,scissors,"scissors, white",444,True
+s4_o13,scissors,"scissors, black",445,True
+s4_o14,scissors,"scissors, black and silver",467,True
+s4_o15,scissors,"scissors, orange handle",467,True
+s4_o16,light bulb,"light bulb, white",468,True
+s4_o17,light bulb,"light bulb, white",452,True
+s4_o18,light bulb,"bottle, clear",447,False
+s4_o19,light bulb,"light bulb, compact fluorescent",482,True
+s4_o20,light bulb,"A toy, small and gray",460,False
+s4_o21,can,"can, black and gold",396,True
+s4_o22,can,"can, blue",395,True
+s4_o23,can,"can, green and white",404,True
+s4_o24,can,"can, red and white",395,True
+s4_o25,can,"cup, white",388,False
+s4_o26,glasses,"glasses, black frame",488,True
+s4_o27,glasses,"A spoon, shiny and reflective.",455,False
+s4_o28,glasses,"Sunglasses, pink and red.",510,True
+s4_o29,glasses,"sunglasses, white frame with black lenses",558,True
+s4_o30,glasses,"glasses, black and silver",451,True
+s4_o31,ball,"ball, yellow and black",389,True
+s4_o32,ball,"tennis ball, green and white",500,True
+s4_o33,ball,"football, brown and white",422,True
+s4_o34,ball,"ball, green and white",405,True
+s4_o35,ball,"ball, blue",412,True
+s4_o36,marker,"Highlighter, yellow",469,True
+s4_o37,marker,"Highlighter, orange",454,True
+s4_o38,marker,"flashlight, pink",460,False
+s4_o39,marker,"pen, red and blue",394,True
+s4_o40,marker,"marker, blue",442,True
+s4_o41,cup,"cup, red and white",392,True
+s4_o42,cup,"cup, white",407,True
+s4_o43,cup,"Speaker, portable, black and white.",417,False
+s4_o44,cup,"cup, white",406,True
+s4_o45,cup,"cup, purple",399,True
+s4_o46,remote control,"Frisbee, white",518,False
+s4_o47,remote control,"remote control, black and white buttons",501,True
+s4_o48,remote control,"frisbee, black",510,False
+s4_o49,remote control,"remote control, black",462,True
+s4_o50,remote control,"remote control, white",480,True
+s9_o1,plug adapter,"bottle, blue and white",463,False
+s9_o2,plug adapter,"plug, white",407,True
+s9_o3,plug adapter,"plug, white and black",413,True
+s9_o4,plug adapter,"plug, white",418,True
+s9_o5,plug adapter,"plug, white and blue",417,True
+s9_o6,mobile phone,"remote control, red and black",481,False
+s9_o7,mobile phone,"cell phone, black",484,True
+s9_o8,mobile phone,"phone, black and blue",417,True
+s9_o9,mobile phone,"remote control, blue",472,False
+s9_o10,mobile phone,"pen, blue",391,False
+s9_o11,scissors,"scissors, blue",465,True
+s9_o12,scissors,"pen, blue",400,False
+s9_o13,scissors,"scissors, black and silver",466,True
+s9_o14,scissors,"scissors, black and red",457,True
+s9_o15,scissors,"scissors, yellow and silver",460,True
+s9_o16,light bulb,"ball, white",385,False
+s9_o17,light bulb,"Wii remote, blue and white.",523,False
+s9_o18,light bulb,"light bulb, clear glass",497,True
+s9_o19,light bulb,"light bulb, blue",527,True
+s9_o20,light bulb,"Chalk, blue",490,False
+s9_o21,can,"can, blue",403,True
+s9_o22,can,"Pepsi, blue and white can",515,False
+s9_o23,can,"can, green",398,True
+s9_o24,can,"Coca-Cola, red can",540,False
+s9_o25,can,"can, silver",412,True
+s9_o26,glasses,"glasses, black frame",454,True
+s9_o27,glasses,"key, black",408,False
+s9_o28,glasses,"flashlight, red",476,False
+s9_o29,glasses,"remote control, blue and white",463,False
+s9_o30,glasses,"remote control, silver",452,False
+s9_o31,ball,"Rubber ducky, yellow and black.",558,False
+s9_o32,ball,"ball, colorful",380,True
+s9_o33,ball,"football, black and brown",402,True
+s9_o34,ball,"ball, green",422,True
+s9_o35,ball,"remote control, blue and white",464,False
+s9_o36,marker,"paintbrush, green handle",478,False
+s9_o37,marker,"paintbrush, orange handle",466,False
+s9_o38,marker,"marker, pink",404,True
+s9_o39,marker,"pen, red and blue",400,True
+s9_o40,marker,"marker, blue",406,True
+s9_o41,cup,"cup, red",398,True
+s9_o42,cup,"cup, white",405,True
+s9_o43,cup,"can, blue and silver",398,False
+s9_o44,cup,"Toothbrush, blue handle",536,False
+s9_o45,cup,"cup, red",395,True
+s9_o46,remote control,"remote control, grey",482,True
+s9_o47,remote control,"remote control, black and blue",452,True
+s9_o48,remote control,"remote control, black",474,True
+s9_o49,remote control,"remote control, black and blue",483,True
+s9_o50,remote control,"remote control, white",458,True

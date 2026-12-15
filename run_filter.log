@@ -1,0 +1,373 @@
+2026-12-14 15:36:30.180 | INFO     | pipecat:<module>:54 - ᓚᘏᗢ Pipecat 1.18.0 (Python 3.13.5 (v3.13.5:6cb20a219a8, Jun 11 2025, 12:23:45) [Clang 16.0.0 (clang-1600.0.26.6)]) ᓚᘏᗢ
+2026-12-14 15:36:33.408 | DEBUG    | pipecat.transports.smallwebrtc.connection:<module>:80 - [SCTP] USERDATA_MAX_LENGTH set to 1100
+INFO:     Started server process [60331]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://localhost:7860 (Press CTRL+C to quit)
+2026-12-14 15:36:37.276 | DEBUG    | pipecat.runner.run:start_agent:901 - Received request: {'createDailyRoom': False, 'enableDefaultIceServers': True, 'transport': 'webrtc'}
+
+╭─────────────────────────────────────────────────────╮
+│ ᓚᘏᗢ PIPECAT DEVELOPMENT RUNNER                      │
+│                                                     │
+│ Learn about running bots locally and in production: │
+│ https://docs.pipecat.ai/pipecat/deployment/overview │
+╰─────────────────────────────────────────────────────╯
+
+🚀 Bot ready! (WebRTC)
+   → Open: http://localhost:7860
+
+Looking for dist directory at: /Users/nileema_mahato/Desktop/Wipro Assesment/.venv/lib/python3.13/site-packages/pipecat_ai_prebuilt/client/dist
+INFO:     ::1:52985 - "POST /start HTTP/1.1" 200 OK
+2026-12-14 15:36:37.450 | DEBUG    | pipecat.transports.smallwebrtc.connection:_initialize:332 - Initializing new peer connection
+2026-12-14 15:36:37.484 | DEBUG    | pipecat.transports.smallwebrtc.connection:_create_answer:429 - Creating answer
+2026-12-14 15:36:37.485 | DEBUG    | pipecat.transports.smallwebrtc.connection:on_track:411 - Track audio received
+2026-12-14 15:36:37.485 | DEBUG    | pipecat.transports.smallwebrtc.connection:on_track:411 - Track video received
+2026-12-14 15:36:37.485 | DEBUG    | pipecat.transports.smallwebrtc.connection:on_track:411 - Track video received
+2026-12-14 15:36:37.487 | DEBUG    | pipecat.transports.smallwebrtc.connection:on_icegatheringstatechange:407 - ICE gathering state is gathering
+2026-12-14 15:36:37.494 | DEBUG    | pipecat.transports.smallwebrtc.connection:on_icegatheringstatechange:407 - ICE gathering state is complete
+2026-12-14 15:36:37.495 | DEBUG    | pipecat.transports.smallwebrtc.connection:_create_answer:432 - Setting the answer after the local description is created
+2026-12-14 15:36:37.495 | DEBUG    | pipecat.transports.smallwebrtc.request_handler:handle_web_request:218 - webrtc_connection_callback executed successfully for peer: SmallWebRTCConnection#0-1faadc56afc140028b33bbf256fce253
+INFO:     ::1:52985 - "POST /sessions/9a289b0e-49e2-40bd-a81f-f5f042c23c30/api/offer HTTP/1.1" 200 OK
+2026-12-14 15:36:37.496 | DEBUG    | pipecat.runner.utils:_get_transport_params:540 - Using transport params for webrtc
+2026-12-14 15:36:37.506 | INFO     | __main__:run_bot:382 - CONFIG: scenario=acc, fallback=1.0s, vad_start=0.2s, llm=gemini-3.5-flash-lite, whisper=TINY, voice=af_heart, image_max_side=256, reply_style=short, frame_mode=filter, sample_fps=3.0, diff_threshold=8.0, images_per_query=3
+2026-12-14 15:36:37.507 | DEBUG    | pipecat.services.llm_service:_compose_system_instruction:1083 - GoogleLLMService#0: System instruction composed: You are a real-time voice assistant that can see the user's camera. Recent camera frames are attached to each question, oldest first; the last frame is the current view. Answer in one short sentence of at most 15 words. Do not use lists, markdown, or emojis.
+2026-12-14 15:36:39.354 | DEBUG    | pipecat.audio.turn.smart_turn.local_smart_turn_v3:__init__:69 - Loading Local Smart Turn v3.x model from /Users/nileema_mahato/Desktop/Wipro Assesment/.venv/lib/python3.13/site-packages/pipecat/audio/turn/smart_turn/data/smart-turn-v3.2-cpu.onnx...
+2026-12-14 15:36:39.386 | DEBUG    | pipecat.audio.turn.smart_turn.local_smart_turn_v3:__init__:79 - Loaded Local Smart Turn v3.x
+2026-12-14 15:36:39.386 | DEBUG    | pipecat.audio.vad.silero:__init__:169 - Loading Silero VAD model...
+2026-12-14 15:36:39.409 | DEBUG    | pipecat.audio.vad.silero:__init__:194 - Loaded Silero VAD
+2026-12-14 15:36:39.410 | DEBUG    | pipecat.processors.frame_processor:link:705 - Linking Pipeline#0::Source -> SmallWebRTCInputTransport#0
+2026-12-14 15:36:39.410 | DEBUG    | pipecat.processors.frame_processor:link:705 - Linking SmallWebRTCInputTransport#0 -> WhisperSTTServiceMLX#0
+2026-12-14 15:36:39.410 | DEBUG    | pipecat.processors.frame_processor:link:705 - Linking WhisperSTTServiceMLX#0 -> StageTap#0
+2026-12-14 15:36:39.410 | DEBUG    | pipecat.processors.frame_processor:link:705 - Linking StageTap#0 -> LLMUserAggregator#0
+2026-12-14 15:36:39.410 | DEBUG    | pipecat.processors.frame_processor:link:705 - Linking LLMUserAggregator#0 -> EventLogger#0
+2026-12-14 15:36:39.410 | DEBUG    | pipecat.processors.frame_processor:link:705 - Linking EventLogger#0 -> VisionInjector#0
+2026-12-14 15:36:39.410 | DEBUG    | pipecat.processors.frame_processor:link:705 - Linking VisionInjector#0 -> GoogleLLMService#0
+2026-12-14 15:36:39.410 | DEBUG    | pipecat.processors.frame_processor:link:705 - Linking GoogleLLMService#0 -> StageTap#1
+2026-12-14 15:36:39.410 | DEBUG    | pipecat.processors.frame_processor:link:705 - Linking StageTap#1 -> KokoroTTSService#0
+2026-12-14 15:36:39.410 | DEBUG    | pipecat.processors.frame_processor:link:705 - Linking KokoroTTSService#0 -> StageTap#2
+2026-12-14 15:36:39.410 | DEBUG    | pipecat.processors.frame_processor:link:705 - Linking StageTap#2 -> SmallWebRTCOutputTransport#0
+2026-12-14 15:36:39.410 | DEBUG    | pipecat.processors.frame_processor:link:705 - Linking SmallWebRTCOutputTransport#0 -> LLMAssistantAggregator#0
+2026-12-14 15:36:39.410 | DEBUG    | pipecat.processors.frame_processor:link:705 - Linking LLMAssistantAggregator#0 -> Pipeline#0::Sink
+/Users/nileema_mahato/Desktop/Wipro Assesment/bot.py:452: DeprecationWarning: `PipelineTask` is deprecated since 1.3.0 and will be removed in 2.0.0. Use `PipelineWorker` instead.
+  task = PipelineTask(pipeline, params=PipelineParams(enable_metrics=True))
+2026-12-14 15:36:39.412 | DEBUG    | pipecat.processors.frame_processor:link:705 - Linking PipelineTask#0::Source -> RTVIProcessor#0
+2026-12-14 15:36:39.412 | DEBUG    | pipecat.processors.frame_processor:link:705 - Linking RTVIProcessor#0 -> Pipeline#0
+2026-12-14 15:36:39.412 | DEBUG    | pipecat.processors.frame_processor:link:705 - Linking Pipeline#0 -> PipelineTask#0::Sink
+/Users/nileema_mahato/Desktop/Wipro Assesment/bot.py:453: DeprecationWarning: `PipelineRunner` is deprecated since 1.3.0 and will be removed in 2.0.0. Use `WorkerRunner` instead.
+  runner = PipelineRunner(handle_sigint=runner_args.handle_sigint)
+/Users/nileema_mahato/Desktop/Wipro Assesment/bot.py:454: DeprecationWarning: `WorkerRunner.run(worker)` is deprecated since 1.3.0 and will be removed in 2.0.0. Use `WorkerRunner.add_workers()` before `run()` instead.
+  await runner.run(task)
+2026-12-14 15:36:39.412 | DEBUG    | pipecat.workers.runner:run:273 - WorkerRunner 'runner-a5adf282': started running
+2026-12-14 15:36:39.412 | DEBUG    | pipecat.workers.runner:add_workers:230 - WorkerRunner 'runner-a5adf282': added worker 'PipelineTask#0'
+2026-12-14 15:36:39.451 | DEBUG    | pipecat.workers.runner:_start_worker:459 - WorkerRunner 'runner-a5adf282': starting worker 'PipelineTask#0'
+2026-12-14 15:36:39.454 | DEBUG    | pipecat.runner.run:ice_candidate:1304 - Received patch request: SmallWebRTCPatchRequest(pc_id='SmallWebRTCConnection#0-1faadc56afc140028b33bbf256fce253', candidates=[IceCandidate(candidate='candidate:3073474132 1 udp 2122194687 192.0.0.2 64926 typ host generation 0 ufrag Ceje network-id 1 network-cost 10', sdp_mid='0', sdp_mline_index=0), IceCandidate(candidate='candidate:3991358665 1 udp 2122262783 2409:40f4:2c:1928:c5db:829c:178d:3fca 60583 typ host generation 0 ufrag Ceje network-id 2 network-cost 10', sdp_mid='0', sdp_mline_index=0), IceCandidate(candidate='candidate:3073474132 1 udp 2122194687 192.0.0.2 64403 typ host generation 0 ufrag Ceje network-id 1 network-cost 10', sdp_mid='1', sdp_mline_index=1), IceCandidate(candidate='candidate:3991358665 1 udp 2122262783 2409:40f4:2c:1928:c5db:829c:178d:3fca 64365 typ host generation 0 ufrag Ceje network-id 2 network-cost 10', sdp_mid='1', sdp_mline_index=1), IceCandidate(candidate='candidate:3073474132 1 udp 2122194687 192.0.0.2 53772 typ host generation 0 ufrag Ceje network-id 1 network-cost 10', sdp_mid='2', sdp_mline_index=2), IceCandidate(candidate='candidate:3991358665 1 udp 2122262783 2409:40f4:2c:1928:c5db:829c:178d:3fca 56173 typ host generation 0 ufrag Ceje network-id 2 network-cost 10', sdp_mid='2', sdp_mline_index=2), IceCandidate(candidate='candidate:3073474132 1 udp 2122194687 192.0.0.2 65405 typ host generation 0 ufrag Ceje network-id 1 network-cost 10', sdp_mid='3', sdp_mline_index=3), IceCandidate(candidate='candidate:3991358665 1 udp 2122262783 2409:40f4:2c:1928:c5db:829c:178d:3fca 52369 typ host generation 0 ufrag Ceje network-id 2 network-cost 10', sdp_mid='3', sdp_mline_index=3), IceCandidate(candidate='candidate:2581902157 1 udp 1685987071 157.51.131.136 64926 typ srflx raddr 192.0.0.2 rport 64926 generation 0 ufrag Ceje network-id 1 network-cost 10', sdp_mid='0', sdp_mline_index=0), IceCandidate(candidate='candidate:2581902157 1 udp 1685987071 157.51.131.136 65405 typ srflx raddr 192.0.0.2 rport 65405 generation 0 ufrag Ceje network-id 1 network-cost 10', sdp_mid='3', sdp_mline_index=3), IceCandidate(candidate='candidate:2581902157 1 udp 1685987071 157.51.131.136 64403 typ srflx raddr 192.0.0.2 rport 64403 generation 0 ufrag Ceje network-id 1 network-cost 10', sdp_mid='1', sdp_mline_index=1), IceCandidate(candidate='candidate:2581902157 1 udp 1685987071 157.51.131.136 53772 typ srflx raddr 192.0.0.2 rport 53772 generation 0 ufrag Ceje network-id 1 network-cost 10', sdp_mid='2', sdp_mline_index=2), IceCandidate(candidate='candidate:2968583861 1 tcp 1518214911 192.0.0.2 9 typ host tcptype active generation 0 ufrag Ceje network-id 1 network-cost 10', sdp_mid='0', sdp_mline_index=0), IceCandidate(candidate='candidate:2104392053 1 tcp 1518283007 2409:40f4:2c:1928:c5db:829c:178d:3fca 9 typ host tcptype active generation 0 ufrag Ceje network-id 2 network-cost 10', sdp_mid='0', sdp_mline_index=0), IceCandidate(candidate='candidate:2968583861 1 tcp 1518214911 192.0.0.2 9 typ host tcptype active generation 0 ufrag Ceje network-id 1 network-cost 10', sdp_mid='1', sdp_mline_index=1), IceCandidate(candidate='candidate:2104392053 1 tcp 1518283007 2409:40f4:2c:1928:c5db:829c:178d:3fca 9 typ host tcptype active generation 0 ufrag Ceje network-id 2 network-cost 10', sdp_mid='1', sdp_mline_index=1), IceCandidate(candidate='candidate:2968583861 1 tcp 1518214911 192.0.0.2 9 typ host tcptype active generation 0 ufrag Ceje network-id 1 network-cost 10', sdp_mid='2', sdp_mline_index=2), IceCandidate(candidate='candidate:2104392053 1 tcp 1518283007 2409:40f4:2c:1928:c5db:829c:178d:3fca 9 typ host tcptype active generation 0 ufrag Ceje network-id 2 network-cost 10', sdp_mid='2', sdp_mline_index=2), IceCandidate(candidate='candidate:2968583861 1 tcp 1518214911 192.0.0.2 9 typ host tcptype active generation 0 ufrag Ceje network-id 1 network-cost 10', sdp_mid='3', sdp_mline_index=3), IceCandidate(candidate='candidate:2104392053 1 tcp 1518283007 2409:40f4:2c:1928:c5db:829c:178d:3fca 9 typ host tcptype active generation 0 ufrag Ceje network-id 2 network-cost 10', sdp_mid='3', sdp_mline_index=3)])
+2026-12-14 15:36:39.454 | DEBUG    | pipecat.transports.smallwebrtc.connection:add_ice_candidate:853 - Adding remote candidate: RTCIceCandidate(component=1, foundation='candidate:3073474132', ip='192.0.0.2', port=64926, priority=2122194687, protocol='udp', type='host', relatedAddress=None, relatedPort=None, sdpMid='0', sdpMLineIndex=0, tcpType=None)
+2026-12-14 15:36:39.454 | DEBUG    | pipecat.transports.smallwebrtc.connection:add_ice_candidate:853 - Adding remote candidate: RTCIceCandidate(component=1, foundation='candidate:3991358665', ip='2409:40f4:2c:1928:c5db:829c:178d:3fca', port=60583, priority=2122262783, protocol='udp', type='host', relatedAddress=None, relatedPort=None, sdpMid='0', sdpMLineIndex=0, tcpType=None)
+2026-12-14 15:36:39.455 | DEBUG    | pipecat.transports.smallwebrtc.connection:add_ice_candidate:853 - Adding remote candidate: RTCIceCandidate(component=1, foundation='candidate:3073474132', ip='192.0.0.2', port=64403, priority=2122194687, protocol='udp', type='host', relatedAddress=None, relatedPort=None, sdpMid='1', sdpMLineIndex=1, tcpType=None)
+2026-12-14 15:36:39.455 | DEBUG    | pipecat.transports.smallwebrtc.connection:add_ice_candidate:853 - Adding remote candidate: RTCIceCandidate(component=1, foundation='candidate:3991358665', ip='2409:40f4:2c:1928:c5db:829c:178d:3fca', port=64365, priority=2122262783, protocol='udp', type='host', relatedAddress=None, relatedPort=None, sdpMid='1', sdpMLineIndex=1, tcpType=None)
+2026-12-14 15:36:39.455 | DEBUG    | pipecat.transports.smallwebrtc.connection:add_ice_candidate:853 - Adding remote candidate: RTCIceCandidate(component=1, foundation='candidate:3073474132', ip='192.0.0.2', port=53772, priority=2122194687, protocol='udp', type='host', relatedAddress=None, relatedPort=None, sdpMid='2', sdpMLineIndex=2, tcpType=None)
+2026-12-14 15:36:39.455 | DEBUG    | pipecat.transports.smallwebrtc.connection:add_ice_candidate:853 - Adding remote candidate: RTCIceCandidate(component=1, foundation='candidate:3991358665', ip='2409:40f4:2c:1928:c5db:829c:178d:3fca', port=56173, priority=2122262783, protocol='udp', type='host', relatedAddress=None, relatedPort=None, sdpMid='2', sdpMLineIndex=2, tcpType=None)
+2026-12-14 15:36:39.455 | DEBUG    | pipecat.transports.smallwebrtc.connection:add_ice_candidate:853 - Adding remote candidate: RTCIceCandidate(component=1, foundation='candidate:3073474132', ip='192.0.0.2', port=65405, priority=2122194687, protocol='udp', type='host', relatedAddress=None, relatedPort=None, sdpMid='3', sdpMLineIndex=3, tcpType=None)
+2026-12-14 15:36:39.455 | DEBUG    | pipecat.transports.smallwebrtc.connection:add_ice_candidate:853 - Adding remote candidate: RTCIceCandidate(component=1, foundation='candidate:3991358665', ip='2409:40f4:2c:1928:c5db:829c:178d:3fca', port=52369, priority=2122262783, protocol='udp', type='host', relatedAddress=None, relatedPort=None, sdpMid='3', sdpMLineIndex=3, tcpType=None)
+2026-12-14 15:36:39.455 | DEBUG    | pipecat.transports.smallwebrtc.connection:add_ice_candidate:853 - Adding remote candidate: RTCIceCandidate(component=1, foundation='candidate:2581902157', ip='157.51.131.136', port=64926, priority=1685987071, protocol='udp', type='srflx', relatedAddress='192.0.0.2', relatedPort=64926, sdpMid='0', sdpMLineIndex=0, tcpType=None)
+2026-12-14 15:36:39.455 | DEBUG    | pipecat.transports.smallwebrtc.connection:add_ice_candidate:853 - Adding remote candidate: RTCIceCandidate(component=1, foundation='candidate:2581902157', ip='157.51.131.136', port=65405, priority=1685987071, protocol='udp', type='srflx', relatedAddress='192.0.0.2', relatedPort=65405, sdpMid='3', sdpMLineIndex=3, tcpType=None)
+2026-12-14 15:36:39.455 | DEBUG    | pipecat.transports.smallwebrtc.connection:add_ice_candidate:853 - Adding remote candidate: RTCIceCandidate(component=1, foundation='candidate:2581902157', ip='157.51.131.136', port=64403, priority=1685987071, protocol='udp', type='srflx', relatedAddress='192.0.0.2', relatedPort=64403, sdpMid='1', sdpMLineIndex=1, tcpType=None)
+2026-12-14 15:36:39.455 | DEBUG    | pipecat.transports.smallwebrtc.connection:add_ice_candidate:853 - Adding remote candidate: RTCIceCandidate(component=1, foundation='candidate:2581902157', ip='157.51.131.136', port=53772, priority=1685987071, protocol='udp', type='srflx', relatedAddress='192.0.0.2', relatedPort=53772, sdpMid='2', sdpMLineIndex=2, tcpType=None)
+2026-12-14 15:36:39.455 | DEBUG    | pipecat.transports.smallwebrtc.connection:add_ice_candidate:853 - Adding remote candidate: RTCIceCandidate(component=1, foundation='candidate:2968583861', ip='192.0.0.2', port=9, priority=1518214911, protocol='tcp', type='host', relatedAddress=None, relatedPort=None, sdpMid='0', sdpMLineIndex=0, tcpType='active')
+2026-12-14 15:36:39.455 | DEBUG    | pipecat.transports.smallwebrtc.connection:add_ice_candidate:853 - Adding remote candidate: RTCIceCandidate(component=1, foundation='candidate:2104392053', ip='2409:40f4:2c:1928:c5db:829c:178d:3fca', port=9, priority=1518283007, protocol='tcp', type='host', relatedAddress=None, relatedPort=None, sdpMid='0', sdpMLineIndex=0, tcpType='active')
+2026-12-14 15:36:39.455 | DEBUG    | pipecat.transports.smallwebrtc.connection:add_ice_candidate:853 - Adding remote candidate: RTCIceCandidate(component=1, foundation='candidate:2968583861', ip='192.0.0.2', port=9, priority=1518214911, protocol='tcp', type='host', relatedAddress=None, relatedPort=None, sdpMid='1', sdpMLineIndex=1, tcpType='active')
+2026-12-14 15:36:39.455 | DEBUG    | pipecat.transports.smallwebrtc.connection:add_ice_candidate:853 - Adding remote candidate: RTCIceCandidate(component=1, foundation='candidate:2104392053', ip='2409:40f4:2c:1928:c5db:829c:178d:3fca', port=9, priority=1518283007, protocol='tcp', type='host', relatedAddress=None, relatedPort=None, sdpMid='1', sdpMLineIndex=1, tcpType='active')
+2026-12-14 15:36:39.455 | DEBUG    | pipecat.transports.smallwebrtc.connection:add_ice_candidate:853 - Adding remote candidate: RTCIceCandidate(component=1, foundation='candidate:2968583861', ip='192.0.0.2', port=9, priority=1518214911, protocol='tcp', type='host', relatedAddress=None, relatedPort=None, sdpMid='2', sdpMLineIndex=2, tcpType='active')
+2026-12-14 15:36:39.455 | DEBUG    | pipecat.transports.smallwebrtc.connection:add_ice_candidate:853 - Adding remote candidate: RTCIceCandidate(component=1, foundation='candidate:2104392053', ip='2409:40f4:2c:1928:c5db:829c:178d:3fca', port=9, priority=1518283007, protocol='tcp', type='host', relatedAddress=None, relatedPort=None, sdpMid='2', sdpMLineIndex=2, tcpType='active')
+2026-12-14 15:36:39.455 | DEBUG    | pipecat.transports.smallwebrtc.connection:add_ice_candidate:853 - Adding remote candidate: RTCIceCandidate(component=1, foundation='candidate:2968583861', ip='192.0.0.2', port=9, priority=1518214911, protocol='tcp', type='host', relatedAddress=None, relatedPort=None, sdpMid='3', sdpMLineIndex=3, tcpType='active')
+2026-12-14 15:36:39.455 | DEBUG    | pipecat.transports.smallwebrtc.connection:add_ice_candidate:853 - Adding remote candidate: RTCIceCandidate(component=1, foundation='candidate:2104392053', ip='2409:40f4:2c:1928:c5db:829c:178d:3fca', port=9, priority=1518283007, protocol='tcp', type='host', relatedAddress=None, relatedPort=None, sdpMid='3', sdpMLineIndex=3, tcpType='active')
+INFO:     ::1:52985 - "PATCH /sessions/9a289b0e-49e2-40bd-a81f-f5f042c23c30/api/offer HTTP/1.1" 200 OK
+2026-12-14 15:36:39.455 | DEBUG    | pipecat.transports.smallwebrtc.connection:on_iceconnectionstatechange:401 - ICE connection state is checking, connection is connecting
+2026-12-14 15:36:39.455 | DEBUG    | pipecat.transports.smallwebrtc.connection:_monitoring_connecting_state:607 - Monitoring connecting state
+2026-12-14 15:36:39.455 | DEBUG    | pipecat.transports.smallwebrtc.connection:_handle_new_connection_state:683 - Connection state changed to: connecting
+2026-12-14 15:36:39.458 | INFO     | pipecat.transports.smallwebrtc.transport:connect:553 - Connecting to Small WebRTC
+2026-12-14 15:36:39.458 | DEBUG    | pipecat.audio.vad.vad_analyzer:set_params:157 - Setting VAD params to: confidence=0.7 start_secs=0.2 stop_secs=0.2 min_volume=0.6
+2026-12-14 15:36:39.458 | DEBUG    | pipecat.services.tts_service:setup:617 - KokoroTTSService#0: TTS sample rate 24000 Hz (from pipeline)
+2026-12-14 15:36:39.458 | DEBUG    | pipecat.transports.base_output:setup:151 - SmallWebRTCOutputTransport#0: output audio sample rate 24000 Hz (from pipeline)
+2026-12-14 15:36:39.459 | DEBUG    | pipecat.pipeline.worker:_wait_for_pipeline_start:1364 - PipelineTask#0: Starting. Waiting for StartFrame#0 to reach the end of the pipeline...
+2026-12-14 15:36:39.460 | WARNING  | pipecat.services.stt_service:service_metadata_frame:889 - WhisperSTTServiceMLX#0: ttfs_p99_latency not set, using default 1.0s
+2026-12-14 15:36:39.462 | DEBUG    | pipecat.registry.registry:register:132 - Worker 'PipelineTask#0' ready (local)
+2026-12-14 15:36:39.462 | DEBUG    | pipecat.workers.runner:_send_registry:511 - WorkerRunner 'runner-a5adf282': broadcasting registry: ['PipelineTask#0']
+2026-12-14 15:36:39.462 | DEBUG    | pipecat.workers.base_worker:_maybe_activate:1308 - Worker 'PipelineTask#0': activated
+2026-12-14 15:36:39.462 | DEBUG    | pipecat.pipeline.worker:_wait_for_pipeline_start:1381 - PipelineTask#0: StartFrame#0 reached the end of the pipeline, pipeline is now ready.
+2026-12-14 15:36:39.464 | DEBUG    | pipecat.transports.smallwebrtc.connection:send_app_message:800 - Data channel not ready, queuing message
+2026-12-14 15:36:39.488 | DEBUG    | pipecat.transports.smallwebrtc.connection:on_iceconnectionstatechange:401 - ICE connection state is completed, connection is connecting
+2026-12-14 15:36:39.495 | DEBUG    | pipecat.transports.smallwebrtc.connection:_cancel_monitoring_connecting_state:627 - Cancelling the connecting timeout task
+2026-12-14 15:36:39.495 | DEBUG    | pipecat.transports.smallwebrtc.connection:_handle_new_connection_state:683 - Connection state changed to: connected
+2026-12-14 15:36:39.495 | DEBUG    | pipecat.transports.smallwebrtc.transport:on_connected:279 - Peer connection established.
+2026-12-14 15:36:39.495 | DEBUG    | pipecat.transports.smallwebrtc.connection:replace_audio_track:522 - Replacing audio track audio
+2026-12-14 15:36:39.499 | INFO     | __main__:on_client_connected:393 - Client connected, starting camera capture
+2026-12-14 15:36:39.505 | DEBUG    | pipecat.transports.smallwebrtc.connection:_cancel_data_channel_timeout:665 - Cancelling the data channel timeout task
+2026-12-14 15:36:39.505 | DEBUG    | pipecat.transports.smallwebrtc.connection:_flush_message_queue:820 - Data channel is open, flushing queued messages
+2026-12-14 15:36:39.510 | DEBUG    | pipecat.transports.smallwebrtc.connection:_handle_signalling_message:837 - Signalling message received: {'type': 'trackStatus', 'receiver_index': 0, 'enabled': True}
+2026-12-14 15:36:39.511 | DEBUG    | pipecat.transports.smallwebrtc.connection:_handle_signalling_message:837 - Signalling message received: {'type': 'trackStatus', 'receiver_index': 1, 'enabled': False}
+2026-12-14 15:36:39.511 | DEBUG    | pipecat.transports.smallwebrtc.connection:_handle_signalling_message:837 - Signalling message received: {'type': 'trackStatus', 'receiver_index': 2, 'enabled': False}
+2026-12-14 15:36:39.513 | DEBUG    | pipecat.processors.frameworks.rtvi.processor:_handle_client_ready:409 - Received client-ready: version 2.4.0
+2026-12-14 15:36:39.513 | DEBUG    | pipecat.processors.frameworks.rtvi.processor:_handle_client_ready:446 - Client Details: library='@pipecat-ai/client-react' library_version='1.12.1' platform='macOS' platform_version='10.15.7' platform_details={'browser': 'Chrome', 'browser_version': '158.0.0.0', 'platform_type': 'desktop', 'engine': 'Blink'}
+2026-12-14 15:36:39.513 | DEBUG    | pipecat.processors.frameworks.rtvi.processor:set_client_ready:136 - RTVIProcessor#0: client is ready
+2026-12-14 15:36:41.501 | DEBUG    | pipecat.transports.smallwebrtc.connection:_idle_watcher:224 - Disabling receiver for video track after 2.00s idle
+2026-12-14 15:36:41.501 | DEBUG    | pipecat.transports.smallwebrtc.connection:discard_old_frames:193 - Discarding old frames
+INFO:     ::1:52985 - "GET /client/ HTTP/1.1" 304 Not Modified
+2026-12-14 15:36:41.995 | WARNING  | pipecat.transports.smallwebrtc.transport:read_audio_frame:462 - Media stream error while reading the audio; clearing track.
+2026-12-14 15:36:41.995 | DEBUG    | pipecat.transports.smallwebrtc.connection:on_ended:416 - Track audio ended
+2026-12-14 15:36:41.997 | DEBUG    | pipecat.transports.smallwebrtc.connection:on_iceconnectionstatechange:401 - ICE connection state is closed, connection is closed
+2026-12-14 15:36:41.997 | DEBUG    | pipecat.transports.smallwebrtc.connection:_handle_new_connection_state:683 - Connection state changed to: closed
+2026-12-14 15:36:41.997 | INFO     | pipecat.transports.smallwebrtc.request_handler:handle_disconnected:212 - Discarding peer connection for pc_id: SmallWebRTCConnection#0-1faadc56afc140028b33bbf256fce253
+2026-12-14 15:36:41.997 | DEBUG    | pipecat.transports.smallwebrtc.transport:on_closed:289 - Client connection closed.
+2026-12-14 15:36:41.997 | INFO     | __main__:on_client_disconnected:401 - Client disconnected
+2026-12-14 15:36:41.998 | INFO     | __main__:write_summary:254 - FRAMES summary [filter]: in=0, sampled=0, kept=0, requests=0, images_sent=0, 0 KB sent. Saved metrics/frames_acc_fb1.0_vs0.2_filter_20261214_153641.csv
+2026-12-14 15:36:41.998 | INFO     | metrics:close:130 - METRICS [acc_fb1.0_vs0.2_filter] utterances=0 | first_verdict_ms n/a | complete=0, incomplete=0, fallback_hits=0 | turn_end_ms n/a
+2026-12-14 15:36:41.998 | INFO     | metrics:close:137 - METRICS saved: metrics/events_acc_fb1.0_vs0.2_filter_20261214_153637.csv and metrics/utterances_acc_fb1.0_vs0.2_filter_20261214_153637.csv
+INFO:     ::1:52985 - "GET /status HTTP/1.1" 200 OK
+2026-12-14 15:36:44.330 | DEBUG    | pipecat.runner.run:start_agent:901 - Received request: {'createDailyRoom': False, 'enableDefaultIceServers': True, 'transport': 'webrtc'}
+INFO:     ::1:52985 - "POST /start HTTP/1.1" 200 OK
+2026-12-14 15:36:44.480 | DEBUG    | pipecat.transports.smallwebrtc.connection:_initialize:332 - Initializing new peer connection
+2026-12-14 15:36:44.489 | DEBUG    | pipecat.transports.smallwebrtc.connection:_create_answer:429 - Creating answer
+2026-12-14 15:36:44.490 | DEBUG    | pipecat.transports.smallwebrtc.connection:on_track:411 - Track audio received
+2026-12-14 15:36:44.490 | DEBUG    | pipecat.transports.smallwebrtc.connection:on_track:411 - Track video received
+2026-12-14 15:36:44.490 | DEBUG    | pipecat.transports.smallwebrtc.connection:on_track:411 - Track video received
+2026-12-14 15:36:44.493 | DEBUG    | pipecat.transports.smallwebrtc.connection:on_icegatheringstatechange:407 - ICE gathering state is gathering
+2026-12-14 15:36:44.495 | DEBUG    | pipecat.transports.smallwebrtc.connection:on_icegatheringstatechange:407 - ICE gathering state is complete
+2026-12-14 15:36:44.495 | DEBUG    | pipecat.transports.smallwebrtc.connection:_create_answer:432 - Setting the answer after the local description is created
+2026-12-14 15:36:44.495 | DEBUG    | pipecat.transports.smallwebrtc.request_handler:handle_web_request:218 - webrtc_connection_callback executed successfully for peer: SmallWebRTCConnection#1-2008520daa834b9aa16df1caa980329b
+INFO:     ::1:52985 - "POST /sessions/68132134-9a71-4f50-a4c2-e6e874d9f11a/api/offer HTTP/1.1" 200 OK
+2026-12-14 15:36:44.496 | DEBUG    | pipecat.runner.utils:_get_transport_params:540 - Using transport params for webrtc
+2026-12-14 15:36:44.508 | INFO     | __main__:run_bot:382 - CONFIG: scenario=acc, fallback=1.0s, vad_start=0.2s, llm=gemini-3.5-flash-lite, whisper=TINY, voice=af_heart, image_max_side=256, reply_style=short, frame_mode=filter, sample_fps=3.0, diff_threshold=8.0, images_per_query=3
+2026-12-14 15:36:44.510 | DEBUG    | pipecat.services.llm_service:_compose_system_instruction:1083 - GoogleLLMService#1: System instruction composed: You are a real-time voice assistant that can see the user's camera. Recent camera frames are attached to each question, oldest first; the last frame is the current view. Answer in one short sentence of at most 15 words. Do not use lists, markdown, or emojis.
+2026-12-14 15:36:45.499 | DEBUG    | pipecat.audio.turn.smart_turn.local_smart_turn_v3:__init__:69 - Loading Local Smart Turn v3.x model from /Users/nileema_mahato/Desktop/Wipro Assesment/.venv/lib/python3.13/site-packages/pipecat/audio/turn/smart_turn/data/smart-turn-v3.2-cpu.onnx...
+2026-12-14 15:36:45.532 | DEBUG    | pipecat.audio.turn.smart_turn.local_smart_turn_v3:__init__:79 - Loaded Local Smart Turn v3.x
+2026-12-14 15:36:45.532 | DEBUG    | pipecat.audio.vad.silero:__init__:169 - Loading Silero VAD model...
+2026-12-14 15:36:45.555 | DEBUG    | pipecat.audio.vad.silero:__init__:194 - Loaded Silero VAD
+2026-12-14 15:36:45.556 | DEBUG    | pipecat.processors.frame_processor:link:705 - Linking Pipeline#2::Source -> SmallWebRTCInputTransport#1
+2026-12-14 15:36:45.556 | DEBUG    | pipecat.processors.frame_processor:link:705 - Linking SmallWebRTCInputTransport#1 -> WhisperSTTServiceMLX#1
+2026-12-14 15:36:45.556 | DEBUG    | pipecat.processors.frame_processor:link:705 - Linking WhisperSTTServiceMLX#1 -> StageTap#3
+2026-12-14 15:36:45.556 | DEBUG    | pipecat.processors.frame_processor:link:705 - Linking StageTap#3 -> LLMUserAggregator#1
+2026-12-14 15:36:45.556 | DEBUG    | pipecat.processors.frame_processor:link:705 - Linking LLMUserAggregator#1 -> EventLogger#1
+2026-12-14 15:36:45.556 | DEBUG    | pipecat.processors.frame_processor:link:705 - Linking EventLogger#1 -> VisionInjector#1
+2026-12-14 15:36:45.556 | DEBUG    | pipecat.processors.frame_processor:link:705 - Linking VisionInjector#1 -> GoogleLLMService#1
+2026-12-14 15:36:45.556 | DEBUG    | pipecat.processors.frame_processor:link:705 - Linking GoogleLLMService#1 -> StageTap#4
+2026-12-14 15:36:45.556 | DEBUG    | pipecat.processors.frame_processor:link:705 - Linking StageTap#4 -> KokoroTTSService#1
+2026-12-14 15:36:45.556 | DEBUG    | pipecat.processors.frame_processor:link:705 - Linking KokoroTTSService#1 -> StageTap#5
+2026-12-14 15:36:45.556 | DEBUG    | pipecat.processors.frame_processor:link:705 - Linking StageTap#5 -> SmallWebRTCOutputTransport#1
+2026-12-14 15:36:45.556 | DEBUG    | pipecat.processors.frame_processor:link:705 - Linking SmallWebRTCOutputTransport#1 -> LLMAssistantAggregator#1
+2026-12-14 15:36:45.556 | DEBUG    | pipecat.processors.frame_processor:link:705 - Linking LLMAssistantAggregator#1 -> Pipeline#2::Sink
+/Users/nileema_mahato/Desktop/Wipro Assesment/bot.py:452: DeprecationWarning: `PipelineTask` is deprecated since 1.3.0 and will be removed in 2.0.0. Use `PipelineWorker` instead.
+  task = PipelineTask(pipeline, params=PipelineParams(enable_metrics=True))
+2026-12-14 15:36:45.556 | DEBUG    | pipecat.processors.frame_processor:link:705 - Linking PipelineTask#1::Source -> RTVIProcessor#1
+2026-12-14 15:36:45.556 | DEBUG    | pipecat.processors.frame_processor:link:705 - Linking RTVIProcessor#1 -> Pipeline#2
+2026-12-14 15:36:45.556 | DEBUG    | pipecat.processors.frame_processor:link:705 - Linking Pipeline#2 -> PipelineTask#1::Sink
+/Users/nileema_mahato/Desktop/Wipro Assesment/bot.py:453: DeprecationWarning: `PipelineRunner` is deprecated since 1.3.0 and will be removed in 2.0.0. Use `WorkerRunner` instead.
+  runner = PipelineRunner(handle_sigint=runner_args.handle_sigint)
+2026-12-14 15:36:45.557 | DEBUG    | pipecat.workers.runner:run:273 - WorkerRunner 'runner-e7c23a2b': started running
+2026-12-14 15:36:45.557 | DEBUG    | pipecat.workers.runner:add_workers:230 - WorkerRunner 'runner-e7c23a2b': added worker 'PipelineTask#1'
+2026-12-14 15:36:45.571 | DEBUG    | pipecat.workers.runner:_start_worker:459 - WorkerRunner 'runner-e7c23a2b': starting worker 'PipelineTask#1'
+2026-12-14 15:36:45.571 | DEBUG    | pipecat.runner.run:ice_candidate:1304 - Received patch request: SmallWebRTCPatchRequest(pc_id='SmallWebRTCConnection#1-2008520daa834b9aa16df1caa980329b', candidates=[IceCandidate(candidate='candidate:3513522417 1 udp 2122194687 192.0.0.2 63777 typ host generation 0 ufrag oO6y network-id 1 network-cost 10', sdp_mid='0', sdp_mline_index=0), IceCandidate(candidate='candidate:3023428448 1 udp 2122262783 2409:40f4:2c:1928:c5db:829c:178d:3fca 60115 typ host generation 0 ufrag oO6y network-id 2 network-cost 10', sdp_mid='0', sdp_mline_index=0), IceCandidate(candidate='candidate:3513522417 1 udp 2122194687 192.0.0.2 61930 typ host generation 0 ufrag oO6y network-id 1 network-cost 10', sdp_mid='1', sdp_mline_index=1), IceCandidate(candidate='candidate:3023428448 1 udp 2122262783 2409:40f4:2c:1928:c5db:829c:178d:3fca 55418 typ host generation 0 ufrag oO6y network-id 2 network-cost 10', sdp_mid='1', sdp_mline_index=1), IceCandidate(candidate='candidate:3513522417 1 udp 2122194687 192.0.0.2 50384 typ host generation 0 ufrag oO6y network-id 1 network-cost 10', sdp_mid='2', sdp_mline_index=2), IceCandidate(candidate='candidate:3023428448 1 udp 2122262783 2409:40f4:2c:1928:c5db:829c:178d:3fca 53227 typ host generation 0 ufrag oO6y network-id 2 network-cost 10', sdp_mid='2', sdp_mline_index=2), IceCandidate(candidate='candidate:3513522417 1 udp 2122194687 192.0.0.2 64301 typ host generation 0 ufrag oO6y network-id 1 network-cost 10', sdp_mid='3', sdp_mline_index=3), IceCandidate(candidate='candidate:3023428448 1 udp 2122262783 2409:40f4:2c:1928:c5db:829c:178d:3fca 55860 typ host generation 0 ufrag oO6y network-id 2 network-cost 10', sdp_mid='3', sdp_mline_index=3), IceCandidate(candidate='candidate:187204973 1 udp 1685987071 157.51.131.136 63777 typ srflx raddr 192.0.0.2 rport 63777 generation 0 ufrag oO6y network-id 1 network-cost 10', sdp_mid='0', sdp_mline_index=0), IceCandidate(candidate='candidate:187204973 1 udp 1685987071 157.51.131.136 61930 typ srflx raddr 192.0.0.2 rport 61930 generation 0 ufrag oO6y network-id 1 network-cost 10', sdp_mid='1', sdp_mline_index=1), IceCandidate(candidate='candidate:187204973 1 udp 1685987071 157.51.131.136 50384 typ srflx raddr 192.0.0.2 rport 50384 generation 0 ufrag oO6y network-id 1 network-cost 10', sdp_mid='2', sdp_mline_index=2), IceCandidate(candidate='candidate:187204973 1 udp 1685987071 157.51.131.136 64301 typ srflx raddr 192.0.0.2 rport 64301 generation 0 ufrag oO6y network-id 1 network-cost 10', sdp_mid='3', sdp_mline_index=3), IceCandidate(candidate='candidate:3007498823 1 tcp 1518214911 192.0.0.2 9 typ host tcptype active generation 0 ufrag oO6y network-id 1 network-cost 10', sdp_mid='0', sdp_mline_index=0), IceCandidate(candidate='candidate:3375417253 1 tcp 1518283007 2409:40f4:2c:1928:c5db:829c:178d:3fca 9 typ host tcptype active generation 0 ufrag oO6y network-id 2 network-cost 10', sdp_mid='0', sdp_mline_index=0), IceCandidate(candidate='candidate:3007498823 1 tcp 1518214911 192.0.0.2 9 typ host tcptype active generation 0 ufrag oO6y network-id 1 network-cost 10', sdp_mid='1', sdp_mline_index=1), IceCandidate(candidate='candidate:3375417253 1 tcp 1518283007 2409:40f4:2c:1928:c5db:829c:178d:3fca 9 typ host tcptype active generation 0 ufrag oO6y network-id 2 network-cost 10', sdp_mid='1', sdp_mline_index=1), IceCandidate(candidate='candidate:3007498823 1 tcp 1518214911 192.0.0.2 9 typ host tcptype active generation 0 ufrag oO6y network-id 1 network-cost 10', sdp_mid='2', sdp_mline_index=2), IceCandidate(candidate='candidate:3375417253 1 tcp 1518283007 2409:40f4:2c:1928:c5db:829c:178d:3fca 9 typ host tcptype active generation 0 ufrag oO6y network-id 2 network-cost 10', sdp_mid='2', sdp_mline_index=2), IceCandidate(candidate='candidate:3007498823 1 tcp 1518214911 192.0.0.2 9 typ host tcptype active generation 0 ufrag oO6y network-id 1 network-cost 10', sdp_mid='3', sdp_mline_index=3), IceCandidate(candidate='candidate:3375417253 1 tcp 1518283007 2409:40f4:2c:1928:c5db:829c:178d:3fca 9 typ host tcptype active generation 0 ufrag oO6y network-id 2 network-cost 10', sdp_mid='3', sdp_mline_index=3)])
+2026-12-14 15:36:45.571 | DEBUG    | pipecat.transports.smallwebrtc.connection:add_ice_candidate:853 - Adding remote candidate: RTCIceCandidate(component=1, foundation='candidate:3513522417', ip='192.0.0.2', port=63777, priority=2122194687, protocol='udp', type='host', relatedAddress=None, relatedPort=None, sdpMid='0', sdpMLineIndex=0, tcpType=None)
+2026-12-14 15:36:45.572 | DEBUG    | pipecat.transports.smallwebrtc.connection:add_ice_candidate:853 - Adding remote candidate: RTCIceCandidate(component=1, foundation='candidate:3023428448', ip='2409:40f4:2c:1928:c5db:829c:178d:3fca', port=60115, priority=2122262783, protocol='udp', type='host', relatedAddress=None, relatedPort=None, sdpMid='0', sdpMLineIndex=0, tcpType=None)
+2026-12-14 15:36:45.572 | DEBUG    | pipecat.transports.smallwebrtc.connection:add_ice_candidate:853 - Adding remote candidate: RTCIceCandidate(component=1, foundation='candidate:3513522417', ip='192.0.0.2', port=61930, priority=2122194687, protocol='udp', type='host', relatedAddress=None, relatedPort=None, sdpMid='1', sdpMLineIndex=1, tcpType=None)
+2026-12-14 15:36:45.572 | DEBUG    | pipecat.transports.smallwebrtc.connection:add_ice_candidate:853 - Adding remote candidate: RTCIceCandidate(component=1, foundation='candidate:3023428448', ip='2409:40f4:2c:1928:c5db:829c:178d:3fca', port=55418, priority=2122262783, protocol='udp', type='host', relatedAddress=None, relatedPort=None, sdpMid='1', sdpMLineIndex=1, tcpType=None)
+2026-12-14 15:36:45.572 | DEBUG    | pipecat.transports.smallwebrtc.connection:add_ice_candidate:853 - Adding remote candidate: RTCIceCandidate(component=1, foundation='candidate:3513522417', ip='192.0.0.2', port=50384, priority=2122194687, protocol='udp', type='host', relatedAddress=None, relatedPort=None, sdpMid='2', sdpMLineIndex=2, tcpType=None)
+2026-12-14 15:36:45.572 | DEBUG    | pipecat.transports.smallwebrtc.connection:add_ice_candidate:853 - Adding remote candidate: RTCIceCandidate(component=1, foundation='candidate:3023428448', ip='2409:40f4:2c:1928:c5db:829c:178d:3fca', port=53227, priority=2122262783, protocol='udp', type='host', relatedAddress=None, relatedPort=None, sdpMid='2', sdpMLineIndex=2, tcpType=None)
+2026-12-14 15:36:45.572 | DEBUG    | pipecat.transports.smallwebrtc.connection:add_ice_candidate:853 - Adding remote candidate: RTCIceCandidate(component=1, foundation='candidate:3513522417', ip='192.0.0.2', port=64301, priority=2122194687, protocol='udp', type='host', relatedAddress=None, relatedPort=None, sdpMid='3', sdpMLineIndex=3, tcpType=None)
+2026-12-14 15:36:45.572 | DEBUG    | pipecat.transports.smallwebrtc.connection:add_ice_candidate:853 - Adding remote candidate: RTCIceCandidate(component=1, foundation='candidate:3023428448', ip='2409:40f4:2c:1928:c5db:829c:178d:3fca', port=55860, priority=2122262783, protocol='udp', type='host', relatedAddress=None, relatedPort=None, sdpMid='3', sdpMLineIndex=3, tcpType=None)
+2026-12-14 15:36:45.572 | DEBUG    | pipecat.transports.smallwebrtc.connection:add_ice_candidate:853 - Adding remote candidate: RTCIceCandidate(component=1, foundation='candidate:187204973', ip='157.51.131.136', port=63777, priority=1685987071, protocol='udp', type='srflx', relatedAddress='192.0.0.2', relatedPort=63777, sdpMid='0', sdpMLineIndex=0, tcpType=None)
+2026-12-14 15:36:45.572 | DEBUG    | pipecat.transports.smallwebrtc.connection:add_ice_candidate:853 - Adding remote candidate: RTCIceCandidate(component=1, foundation='candidate:187204973', ip='157.51.131.136', port=61930, priority=1685987071, protocol='udp', type='srflx', relatedAddress='192.0.0.2', relatedPort=61930, sdpMid='1', sdpMLineIndex=1, tcpType=None)
+2026-12-14 15:36:45.572 | DEBUG    | pipecat.transports.smallwebrtc.connection:add_ice_candidate:853 - Adding remote candidate: RTCIceCandidate(component=1, foundation='candidate:187204973', ip='157.51.131.136', port=50384, priority=1685987071, protocol='udp', type='srflx', relatedAddress='192.0.0.2', relatedPort=50384, sdpMid='2', sdpMLineIndex=2, tcpType=None)
+2026-12-14 15:36:45.572 | DEBUG    | pipecat.transports.smallwebrtc.connection:add_ice_candidate:853 - Adding remote candidate: RTCIceCandidate(component=1, foundation='candidate:187204973', ip='157.51.131.136', port=64301, priority=1685987071, protocol='udp', type='srflx', relatedAddress='192.0.0.2', relatedPort=64301, sdpMid='3', sdpMLineIndex=3, tcpType=None)
+2026-12-14 15:36:45.572 | DEBUG    | pipecat.transports.smallwebrtc.connection:add_ice_candidate:853 - Adding remote candidate: RTCIceCandidate(component=1, foundation='candidate:3007498823', ip='192.0.0.2', port=9, priority=1518214911, protocol='tcp', type='host', relatedAddress=None, relatedPort=None, sdpMid='0', sdpMLineIndex=0, tcpType='active')
+2026-12-14 15:36:45.572 | DEBUG    | pipecat.transports.smallwebrtc.connection:add_ice_candidate:853 - Adding remote candidate: RTCIceCandidate(component=1, foundation='candidate:3375417253', ip='2409:40f4:2c:1928:c5db:829c:178d:3fca', port=9, priority=1518283007, protocol='tcp', type='host', relatedAddress=None, relatedPort=None, sdpMid='0', sdpMLineIndex=0, tcpType='active')
+2026-12-14 15:36:45.572 | DEBUG    | pipecat.transports.smallwebrtc.connection:add_ice_candidate:853 - Adding remote candidate: RTCIceCandidate(component=1, foundation='candidate:3007498823', ip='192.0.0.2', port=9, priority=1518214911, protocol='tcp', type='host', relatedAddress=None, relatedPort=None, sdpMid='1', sdpMLineIndex=1, tcpType='active')
+2026-12-14 15:36:45.572 | DEBUG    | pipecat.transports.smallwebrtc.connection:add_ice_candidate:853 - Adding remote candidate: RTCIceCandidate(component=1, foundation='candidate:3375417253', ip='2409:40f4:2c:1928:c5db:829c:178d:3fca', port=9, priority=1518283007, protocol='tcp', type='host', relatedAddress=None, relatedPort=None, sdpMid='1', sdpMLineIndex=1, tcpType='active')
+2026-12-14 15:36:45.572 | DEBUG    | pipecat.transports.smallwebrtc.connection:add_ice_candidate:853 - Adding remote candidate: RTCIceCandidate(component=1, foundation='candidate:3007498823', ip='192.0.0.2', port=9, priority=1518214911, protocol='tcp', type='host', relatedAddress=None, relatedPort=None, sdpMid='2', sdpMLineIndex=2, tcpType='active')
+2026-12-14 15:36:45.572 | DEBUG    | pipecat.transports.smallwebrtc.connection:add_ice_candidate:853 - Adding remote candidate: RTCIceCandidate(component=1, foundation='candidate:3375417253', ip='2409:40f4:2c:1928:c5db:829c:178d:3fca', port=9, priority=1518283007, protocol='tcp', type='host', relatedAddress=None, relatedPort=None, sdpMid='2', sdpMLineIndex=2, tcpType='active')
+2026-12-14 15:36:45.572 | DEBUG    | pipecat.transports.smallwebrtc.connection:add_ice_candidate:853 - Adding remote candidate: RTCIceCandidate(component=1, foundation='candidate:3007498823', ip='192.0.0.2', port=9, priority=1518214911, protocol='tcp', type='host', relatedAddress=None, relatedPort=None, sdpMid='3', sdpMLineIndex=3, tcpType='active')
+2026-12-14 15:36:45.572 | DEBUG    | pipecat.transports.smallwebrtc.connection:add_ice_candidate:853 - Adding remote candidate: RTCIceCandidate(component=1, foundation='candidate:3375417253', ip='2409:40f4:2c:1928:c5db:829c:178d:3fca', port=9, priority=1518283007, protocol='tcp', type='host', relatedAddress=None, relatedPort=None, sdpMid='3', sdpMLineIndex=3, tcpType='active')
+INFO:     ::1:52985 - "PATCH /sessions/68132134-9a71-4f50-a4c2-e6e874d9f11a/api/offer HTTP/1.1" 200 OK
+2026-12-14 15:36:45.572 | DEBUG    | pipecat.transports.smallwebrtc.connection:_idle_watcher:224 - Disabling receiver for audio track after 3.58s idle
+2026-12-14 15:36:45.572 | DEBUG    | pipecat.transports.smallwebrtc.connection:discard_old_frames:193 - Discarding old frames
+2026-12-14 15:36:45.572 | DEBUG    | pipecat.transports.smallwebrtc.connection:_idle_watcher:224 - Disabling receiver for video track after 3.58s idle
+2026-12-14 15:36:45.572 | DEBUG    | pipecat.transports.smallwebrtc.connection:discard_old_frames:193 - Discarding old frames
+2026-12-14 15:36:45.572 | DEBUG    | pipecat.transports.smallwebrtc.connection:on_iceconnectionstatechange:401 - ICE connection state is checking, connection is connecting
+2026-12-14 15:36:45.572 | DEBUG    | pipecat.transports.smallwebrtc.connection:_monitoring_connecting_state:607 - Monitoring connecting state
+2026-12-14 15:36:45.572 | DEBUG    | pipecat.transports.smallwebrtc.connection:_handle_new_connection_state:683 - Connection state changed to: connecting
+2026-12-14 15:36:45.575 | INFO     | pipecat.transports.smallwebrtc.transport:connect:553 - Connecting to Small WebRTC
+2026-12-14 15:36:45.576 | DEBUG    | pipecat.audio.vad.vad_analyzer:set_params:157 - Setting VAD params to: confidence=0.7 start_secs=0.2 stop_secs=0.2 min_volume=0.6
+2026-12-14 15:36:45.576 | DEBUG    | pipecat.services.tts_service:setup:617 - KokoroTTSService#1: TTS sample rate 24000 Hz (from pipeline)
+2026-12-14 15:36:45.576 | DEBUG    | pipecat.transports.base_output:setup:151 - SmallWebRTCOutputTransport#1: output audio sample rate 24000 Hz (from pipeline)
+2026-12-14 15:36:45.576 | DEBUG    | pipecat.pipeline.worker:_wait_for_pipeline_start:1364 - PipelineTask#1: Starting. Waiting for StartFrame#1 to reach the end of the pipeline...
+2026-12-14 15:36:45.577 | WARNING  | pipecat.services.stt_service:service_metadata_frame:889 - WhisperSTTServiceMLX#1: ttfs_p99_latency not set, using default 1.0s
+2026-12-14 15:36:45.579 | DEBUG    | pipecat.registry.registry:register:132 - Worker 'PipelineTask#1' ready (local)
+2026-12-14 15:36:45.579 | DEBUG    | pipecat.workers.runner:_send_registry:511 - WorkerRunner 'runner-e7c23a2b': broadcasting registry: ['PipelineTask#1']
+2026-12-14 15:36:45.579 | DEBUG    | pipecat.workers.base_worker:_maybe_activate:1308 - Worker 'PipelineTask#1': activated
+2026-12-14 15:36:45.579 | DEBUG    | pipecat.pipeline.worker:_wait_for_pipeline_start:1381 - PipelineTask#1: StartFrame#1 reached the end of the pipeline, pipeline is now ready.
+2026-12-14 15:36:45.580 | DEBUG    | pipecat.transports.smallwebrtc.connection:send_app_message:800 - Data channel not ready, queuing message
+2026-12-14 15:36:45.594 | DEBUG    | pipecat.transports.smallwebrtc.connection:on_iceconnectionstatechange:401 - ICE connection state is completed, connection is connecting
+2026-12-14 15:36:45.598 | DEBUG    | pipecat.transports.smallwebrtc.connection:_cancel_monitoring_connecting_state:627 - Cancelling the connecting timeout task
+2026-12-14 15:36:45.599 | DEBUG    | pipecat.transports.smallwebrtc.connection:_handle_new_connection_state:683 - Connection state changed to: connected
+2026-12-14 15:36:45.601 | DEBUG    | pipecat.transports.smallwebrtc.transport:on_connected:279 - Peer connection established.
+2026-12-14 15:36:45.601 | DEBUG    | pipecat.transports.smallwebrtc.connection:replace_audio_track:522 - Replacing audio track audio
+2026-12-14 15:36:45.603 | DEBUG    | pipecat.transports.smallwebrtc.connection:_cancel_data_channel_timeout:665 - Cancelling the data channel timeout task
+2026-12-14 15:36:45.603 | DEBUG    | pipecat.transports.smallwebrtc.connection:_flush_message_queue:820 - Data channel is open, flushing queued messages
+2026-12-14 15:36:45.606 | INFO     | __main__:on_client_connected:393 - Client connected, starting camera capture
+2026-12-14 15:36:45.606 | DEBUG    | pipecat.transports.smallwebrtc.connection:_handle_signalling_message:837 - Signalling message received: {'type': 'trackStatus', 'receiver_index': 0, 'enabled': True}
+2026-12-14 15:36:45.606 | DEBUG    | pipecat.transports.smallwebrtc.connection:_handle_signalling_message:837 - Signalling message received: {'type': 'trackStatus', 'receiver_index': 1, 'enabled': False}
+2026-12-14 15:36:45.607 | DEBUG    | pipecat.transports.smallwebrtc.connection:_handle_signalling_message:837 - Signalling message received: {'type': 'trackStatus', 'receiver_index': 2, 'enabled': False}
+2026-12-14 15:36:45.607 | DEBUG    | pipecat.processors.frameworks.rtvi.processor:_handle_client_ready:409 - Received client-ready: version 2.4.0
+2026-12-14 15:36:45.607 | DEBUG    | pipecat.processors.frameworks.rtvi.processor:_handle_client_ready:446 - Client Details: library='@pipecat-ai/client-react' library_version='1.12.1' platform='macOS' platform_version='10.15.7' platform_details={'browser': 'Chrome', 'browser_version': '158.0.0.0', 'platform_type': 'desktop', 'engine': 'Blink'}
+2026-12-14 15:36:45.607 | DEBUG    | pipecat.processors.frameworks.rtvi.processor:set_client_ready:136 - RTVIProcessor#1: client is ready
+2026-12-14 15:36:47.936 | DEBUG    | pipecat.transports.smallwebrtc.connection:_handle_signalling_message:837 - Signalling message received: {'type': 'trackStatus', 'receiver_index': 1, 'enabled': True}
+objc[60331]: Class AVFFrameReceiver is implemented in both /Users/nileema_mahato/Desktop/Wipro Assesment/.venv/lib/python3.13/site-packages/av/.dylibs/libavdevice.63.5.100.dylib (0x1133b43e0) and /Users/nileema_mahato/Desktop/Wipro Assesment/.venv/lib/python3.13/site-packages/cv2/.dylibs/libavdevice.61.3.100.dylib (0x1214143a8). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[60331]: Class AVFAudioReceiver is implemented in both /Users/nileema_mahato/Desktop/Wipro Assesment/.venv/lib/python3.13/site-packages/av/.dylibs/libavdevice.63.5.100.dylib (0x1133b4430) and /Users/nileema_mahato/Desktop/Wipro Assesment/.venv/lib/python3.13/site-packages/cv2/.dylibs/libavdevice.61.3.100.dylib (0x1214143f8). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+2026-12-14 15:36:49.904 | DEBUG    | __main__:process_frame:197 - VIDEO: 1 frames/s, size=(640, 360)
+2026-12-14 15:36:50.938 | DEBUG    | __main__:process_frame:197 - VIDEO: 48 frames/s, size=(640, 360)
+2026-12-14 15:36:51.938 | DEBUG    | __main__:process_frame:197 - VIDEO: 30 frames/s, size=(640, 360)
+2026-12-14 15:36:52.797 | DEBUG    | pipecat.processors.aggregators.llm_response_universal:_on_user_turn_started:1558 - LLMUserAggregator#1: User started speaking (strategy: VADUserTurnStartStrategy#1)
+2026-12-14 15:36:52.798 | DEBUG    | pipecat.processors.frame_processor:broadcast_interruption:1050 - LLMUserAggregator#1: broadcasting interruption
+2026-12-14 15:36:52.801 | INFO     | __main__:process_frame:176 - VAD: speech started
+2026-12-14 15:36:52.971 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(640, 360)
+2026-12-14 15:36:53.973 | DEBUG    | __main__:process_frame:197 - VIDEO: 30 frames/s, size=(640, 360)
+2026-12-14 15:36:54.677 | INFO     | __main__:process_frame:179 - VAD: speech stopped
+2026-12-14 15:36:54.787 | DEBUG    | pipecat.audio.turn.smart_turn.base_smart_turn:analyze_end_of_turn:167 - End of Turn result: EndOfTurnState.INCOMPLETE
+2026-12-14 15:36:55.004 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(640, 360)
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files: 100%|██████████| 4/4 [00:00<00:00, 1552.73it/s]
+2026-12-14 15:36:55.679 | DEBUG    | pipecat.audio.turn.smart_turn.base_smart_turn:append_audio:134 - End of Turn complete due to stop_secs. Silence in ms: 1000.0
+2026-12-14 15:36:55.680 | DEBUG    | pipecat.audio.turn.smart_turn.base_smart_turn:analyze_end_of_turn:167 - End of Turn result: EndOfTurnState.INCOMPLETE
+2026-12-14 15:36:55.734 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_processing_metrics:308 - WhisperSTTServiceMLX#1 processing time: 1.056s
+2026-12-14 15:36:55.734 | DEBUG    | pipecat.services.whisper.stt:run_stt:642 - Transcription: [ What I am holding in my hand? ]
+2026-12-14 15:36:55.734 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_ttfb_metrics:175 - WhisperSTTServiceMLX#1 TTFB: 1.259s
+2026-12-14 15:36:55.735 | INFO     | __main__:process_frame:342 - STT: ' What I am holding in my hand? '
+2026-12-14 15:36:55.736 | DEBUG    | pipecat.processors.aggregators.llm_response_universal:_on_user_turn_inference_triggered:1606 - LLMUserAggregator#1: User turn inference triggered (strategy: TurnAnalyzerUserTurnStopStrategy#1)
+2026-12-14 15:36:55.736 | DEBUG    | pipecat.processors.aggregators.llm_response_universal:_on_user_turn_stopped:1681 - LLMUserAggregator#1: User stopped speaking (strategy: TurnAnalyzerUserTurnStopStrategy#1)
+2026-12-14 15:36:55.736 | INFO     | __main__:process_frame:184 - TURN: stopped
+2026-12-14 15:36:55.754 | INFO     | __main__:process_frame:304 - KEYFRAMES mode=filter: camera_in=193, sampled=17, kept=6, sent_now=3 (18 KB b64, encode 16.6 ms, old images removed: 0)
+2026-12-14 15:36:55.774 | DEBUG    | pipecat.services.google.llm:_stream_content:580 - GoogleLLMService#1: Generating LLM response [{'parts': [{'text': 'What I am holding in my hand?'}], 'role': 'user'}, {'parts': [{'text': 'Camera frames, oldest to newest (the last one is the current view):'}, {'inline_data': {'data': '...', 'mime_type': 'image/jpeg'}}, {'inline_data': {'data': '...', 'mime_type': 'image/jpeg'}}, {'inline_data': {'data': '...', 'mime_type': 'image/jpeg'}}], 'role': 'user'}]
+2026-12-14 15:36:55.775 | INFO     | pipecat.services.llm_service:_apply_thinking_default:727 - GoogleLLMService#1: sending thinking_config={'thinking_level': 'minimal'} to gemini-3.5-flash-lite, Pipecat's low-latency thinking default for it. If your bot needs multistep reasoning, set `thinking` in GoogleLLMService.Settings.
+2026-12-14 15:36:56.038 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(640, 360)
+2026-12-14 15:36:57.040 | DEBUG    | __main__:process_frame:197 - VIDEO: 30 frames/s, size=(640, 360)
+2026-12-14 15:36:58.071 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(640, 360)
+2026-12-14 15:36:58.737 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_ttfb_metrics:175 - GoogleLLMService#1 TTFB: 2.978s
+2026-12-14 15:36:58.737 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_ttfat_metrics:269 - GoogleLLMService#1 TTFAT: 2.978s (0.000s thinking)
+2026-12-14 15:36:58.777 | INFO     | __main__:process_frame:354 - BOT: 'You are holding a white stylus or electronic pen.'
+2026-12-14 15:36:58.777 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_text_aggregation_metrics:387 - KokoroTTSService#1 text aggregation time: 0.022674083709716797
+2026-12-14 15:36:58.778 | DEBUG    | pipecat.services.tts_service:_synthesize_text:2011 - KokoroTTSService#1: Generating TTS [You are holding a white stylus or electronic pen.]
+2026-12-14 15:36:59.918 | DEBUG    | __main__:process_frame:197 - VIDEO: 22 frames/s, size=(640, 360)
+2026-12-14 15:37:00.847 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_ttfb_metrics:175 - KokoroTTSService#1 TTFB: 2.070s
+2026-12-14 15:37:00.852 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:process_ttfa_metrics:228 - KokoroTTSService#1 TTFA: 2.124s (0.054s leading silence)
+2026-12-14 15:37:00.852 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_processing_metrics:308 - KokoroTTSService#1 processing time: 2.075s
+2026-12-14 15:37:00.853 | DEBUG    | pipecat.services.tts_service:_finish_tts_context:1644 - KokoroTTSService#1 cleaning up TTS context c400437d-eddf-40ae-bea7-0a749f61d9c9
+2026-12-14 15:37:00.854 | DEBUG    | pipecat.transports.base_output:_bot_started_speaking:768 - Bot started speaking
+2026-12-14 15:37:00.931 | DEBUG    | __main__:process_frame:197 - VIDEO: 64 frames/s, size=(640, 360)
+2026-12-14 15:37:01.936 | DEBUG    | __main__:process_frame:197 - VIDEO: 30 frames/s, size=(640, 360)
+2026-12-14 15:37:02.967 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(640, 360)
+2026-12-14 15:37:03.693 | DEBUG    | pipecat.transports.base_output:_handle_frame:951 - Bot stopped speaking based on TTSStoppedFrame
+2026-12-14 15:37:03.694 | DEBUG    | pipecat.transports.base_output:_bot_stopped_speaking:885 - Bot stopped speaking
+2026-12-14 15:37:03.967 | DEBUG    | __main__:process_frame:197 - VIDEO: 30 frames/s, size=(640, 360)
+2026-12-14 15:37:04.967 | DEBUG    | __main__:process_frame:197 - VIDEO: 30 frames/s, size=(640, 360)
+2026-12-14 15:37:05.999 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(640, 360)
+2026-12-14 15:37:07.000 | DEBUG    | __main__:process_frame:197 - VIDEO: 30 frames/s, size=(640, 360)
+2026-12-14 15:37:07.896 | DEBUG    | pipecat.processors.aggregators.llm_response_universal:_on_user_turn_started:1558 - LLMUserAggregator#1: User started speaking (strategy: VADUserTurnStartStrategy#1)
+2026-12-14 15:37:07.896 | DEBUG    | pipecat.processors.frame_processor:broadcast_interruption:1050 - LLMUserAggregator#1: broadcasting interruption
+2026-12-14 15:37:07.897 | INFO     | __main__:process_frame:176 - VAD: speech started
+2026-12-14 15:37:08.032 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(640, 360)
+2026-12-14 15:37:09.034 | DEBUG    | __main__:process_frame:197 - VIDEO: 30 frames/s, size=(640, 360)
+2026-12-14 15:37:09.776 | INFO     | __main__:process_frame:179 - VAD: speech stopped
+2026-12-14 15:37:09.902 | DEBUG    | pipecat.audio.turn.smart_turn.base_smart_turn:analyze_end_of_turn:167 - End of Turn result: EndOfTurnState.INCOMPLETE
+2026-12-14 15:37:09.952 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_processing_metrics:308 - WhisperSTTServiceMLX#1 processing time: 0.175s
+2026-12-14 15:37:09.952 | DEBUG    | pipecat.services.whisper.stt:run_stt:642 - Transcription: [ What is just I do? ]
+2026-12-14 15:37:09.952 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_ttfb_metrics:175 - WhisperSTTServiceMLX#1 TTFB: 0.376s
+2026-12-14 15:37:09.953 | INFO     | __main__:process_frame:342 - STT: ' What is just I do? '
+2026-12-14 15:37:10.064 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(640, 360)
+2026-12-14 15:37:10.776 | DEBUG    | pipecat.audio.turn.smart_turn.base_smart_turn:append_audio:134 - End of Turn complete due to stop_secs. Silence in ms: 1000.0
+2026-12-14 15:37:10.777 | DEBUG    | pipecat.audio.turn.smart_turn.base_smart_turn:analyze_end_of_turn:167 - End of Turn result: EndOfTurnState.INCOMPLETE
+2026-12-14 15:37:10.777 | DEBUG    | pipecat.processors.aggregators.llm_response_universal:_on_user_turn_inference_triggered:1606 - LLMUserAggregator#1: User turn inference triggered (strategy: TurnAnalyzerUserTurnStopStrategy#1)
+2026-12-14 15:37:10.777 | DEBUG    | pipecat.processors.aggregators.llm_response_universal:_on_user_turn_stopped:1681 - LLMUserAggregator#1: User stopped speaking (strategy: TurnAnalyzerUserTurnStopStrategy#1)
+2026-12-14 15:37:10.778 | INFO     | __main__:process_frame:184 - TURN: stopped
+2026-12-14 15:37:10.779 | INFO     | __main__:process_frame:304 - KEYFRAMES mode=filter: camera_in=644, sampled=57, kept=18, sent_now=3 (22 KB b64, encode 0.9 ms, old images removed: 1)
+2026-12-14 15:37:10.781 | DEBUG    | pipecat.adapters.llm.services.gemini_adapter:_apply_thought_signatures_to_messages:850 - Thought signatures to apply: 1
+2026-12-14 15:37:10.781 | DEBUG    | pipecat.adapters.llm.services.gemini_adapter:_apply_thought_signatures_to_messages:901 - Applied 1 thought signatures.
+2026-12-14 15:37:10.781 | DEBUG    | pipecat.adapters.llm.services.gemini_adapter:_apply_thought_signatures_to_messages:850 - Thought signatures to apply: 1
+2026-12-14 15:37:10.781 | DEBUG    | pipecat.adapters.llm.services.gemini_adapter:_apply_thought_signatures_to_messages:901 - Applied 1 thought signatures.
+2026-12-14 15:37:10.781 | DEBUG    | pipecat.services.google.llm:_stream_content:580 - GoogleLLMService#1: Generating LLM response [{'parts': [{'text': 'What I am holding in my hand?'}], 'role': 'user'}, {'parts': [{'text': 'You are holding a white stylus or electronic pen.', 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'What is just I do?'}], 'role': 'user'}, {'parts': [{'text': 'Camera frames, oldest to newest (the last one is the current view):'}, {'inline_data': {'data': '...', 'mime_type': 'image/jpeg'}}, {'inline_data': {'data': '...', 'mime_type': 'image/jpeg'}}, {'inline_data': {'data': '...', 'mime_type': 'image/jpeg'}}], 'role': 'user'}]
+2026-12-14 15:37:11.066 | DEBUG    | __main__:process_frame:197 - VIDEO: 30 frames/s, size=(640, 360)
+2026-12-14 15:37:12.099 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(640, 360)
+2026-12-14 15:37:13.133 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(640, 360)
+2026-12-14 15:37:13.844 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_ttfb_metrics:175 - GoogleLLMService#1 TTFB: 3.064s
+2026-12-14 15:37:13.844 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_ttfat_metrics:269 - GoogleLLMService#1 TTFAT: 3.064s (0.000s thinking)
+2026-12-14 15:37:13.847 | INFO     | __main__:process_frame:354 - BOT: 'You are holding up both of your hands with your palms open.'
+2026-12-14 15:37:13.849 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_text_aggregation_metrics:387 - KokoroTTSService#1 text aggregation time: 9.918212890625e-05
+2026-12-14 15:37:13.849 | DEBUG    | pipecat.services.tts_service:_synthesize_text:2011 - KokoroTTSService#1: Generating TTS [You are holding up both of your hands with your palms open.]
+2026-12-14 15:37:14.162 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(960, 540)
+2026-12-14 15:37:14.784 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_ttfb_metrics:175 - KokoroTTSService#1 TTFB: 0.935s
+2026-12-14 15:37:14.786 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:process_ttfa_metrics:228 - KokoroTTSService#1 TTFA: 0.991s (0.056s leading silence)
+2026-12-14 15:37:14.786 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_processing_metrics:308 - KokoroTTSService#1 processing time: 0.937s
+2026-12-14 15:37:14.786 | DEBUG    | pipecat.services.tts_service:_finish_tts_context:1644 - KokoroTTSService#1 cleaning up TTS context ab8fa567-4ca6-45e2-9666-5ce805fac7fe
+2026-12-14 15:37:14.787 | DEBUG    | pipecat.transports.base_output:_bot_started_speaking:768 - Bot started speaking
+2026-12-14 15:37:15.166 | DEBUG    | __main__:process_frame:197 - VIDEO: 30 frames/s, size=(960, 540)
+2026-12-14 15:37:16.196 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(960, 540)
+2026-12-14 15:37:17.198 | DEBUG    | __main__:process_frame:197 - VIDEO: 30 frames/s, size=(960, 540)
+2026-12-14 15:37:17.743 | DEBUG    | pipecat.transports.base_output:_handle_frame:951 - Bot stopped speaking based on TTSStoppedFrame
+2026-12-14 15:37:17.743 | DEBUG    | pipecat.transports.base_output:_bot_stopped_speaking:885 - Bot stopped speaking
+2026-12-14 15:37:18.233 | DEBUG    | __main__:process_frame:197 - VIDEO: 25 frames/s, size=(960, 540)
+2026-12-14 15:37:19.296 | DEBUG    | __main__:process_frame:197 - VIDEO: 9 frames/s, size=(960, 540)
+2026-12-14 15:37:20.331 | DEBUG    | __main__:process_frame:197 - VIDEO: 12 frames/s, size=(960, 540)
+2026-12-14 15:37:21.362 | DEBUG    | __main__:process_frame:197 - VIDEO: 8 frames/s, size=(960, 540)
+2026-12-14 15:37:21.394 | DEBUG    | pipecat.processors.aggregators.llm_response_universal:_on_user_turn_started:1558 - LLMUserAggregator#1: User started speaking (strategy: VADUserTurnStartStrategy#1)
+2026-12-14 15:37:21.395 | DEBUG    | pipecat.processors.frame_processor:broadcast_interruption:1050 - LLMUserAggregator#1: broadcasting interruption
+2026-12-14 15:37:21.395 | INFO     | __main__:process_frame:176 - VAD: speech started
+2026-12-14 15:37:22.396 | DEBUG    | __main__:process_frame:197 - VIDEO: 28 frames/s, size=(640, 360)
+2026-12-14 15:37:23.218 | INFO     | __main__:process_frame:179 - VAD: speech stopped
+2026-12-14 15:37:23.324 | DEBUG    | pipecat.audio.turn.smart_turn.base_smart_turn:analyze_end_of_turn:167 - End of Turn result: EndOfTurnState.COMPLETE
+2026-12-14 15:37:23.385 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_processing_metrics:308 - WhisperSTTServiceMLX#1 processing time: 0.166s
+2026-12-14 15:37:23.385 | DEBUG    | pipecat.services.whisper.stt:run_stt:642 - Transcription: [ Am I still holding something? ]
+2026-12-14 15:37:23.386 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_ttfb_metrics:175 - WhisperSTTServiceMLX#1 TTFB: 0.369s
+2026-12-14 15:37:23.386 | INFO     | __main__:process_frame:342 - STT: ' Am I still holding something? '
+2026-12-14 15:37:23.387 | DEBUG    | pipecat.processors.aggregators.llm_response_universal:_on_user_turn_inference_triggered:1606 - LLMUserAggregator#1: User turn inference triggered (strategy: TurnAnalyzerUserTurnStopStrategy#1)
+2026-12-14 15:37:23.387 | DEBUG    | pipecat.processors.aggregators.llm_response_universal:_on_user_turn_stopped:1681 - LLMUserAggregator#1: User stopped speaking (strategy: TurnAnalyzerUserTurnStopStrategy#1)
+2026-12-14 15:37:23.388 | INFO     | __main__:process_frame:184 - TURN: stopped
+2026-12-14 15:37:23.391 | INFO     | __main__:process_frame:304 - KEYFRAMES mode=filter: camera_in=948, sampled=92, kept=30, sent_now=3 (16 KB b64, encode 0.5 ms, old images removed: 1)
+2026-12-14 15:37:23.392 | DEBUG    | pipecat.adapters.llm.services.gemini_adapter:_apply_thought_signatures_to_messages:850 - Thought signatures to apply: 2
+2026-12-14 15:37:23.392 | DEBUG    | pipecat.adapters.llm.services.gemini_adapter:_apply_thought_signatures_to_messages:901 - Applied 2 thought signatures.
+2026-12-14 15:37:23.392 | DEBUG    | pipecat.adapters.llm.services.gemini_adapter:_apply_thought_signatures_to_messages:850 - Thought signatures to apply: 2
+2026-12-14 15:37:23.392 | DEBUG    | pipecat.adapters.llm.services.gemini_adapter:_apply_thought_signatures_to_messages:901 - Applied 2 thought signatures.
+2026-12-14 15:37:23.392 | DEBUG    | pipecat.services.google.llm:_stream_content:580 - GoogleLLMService#1: Generating LLM response [{'parts': [{'text': 'What I am holding in my hand?'}], 'role': 'user'}, {'parts': [{'text': 'You are holding a white stylus or electronic pen.', 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'What is just I do?'}], 'role': 'user'}, {'parts': [{'text': 'You are holding up both of your hands with your palms open.', 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'Am I still holding something?'}], 'role': 'user'}, {'parts': [{'text': 'Camera frames, oldest to newest (the last one is the current view):'}, {'inline_data': {'data': '...', 'mime_type': 'image/jpeg'}}, {'inline_data': {'data': '...', 'mime_type': 'image/jpeg'}}, {'inline_data': {'data': '...', 'mime_type': 'image/jpeg'}}], 'role': 'user'}]
+2026-12-14 15:37:23.398 | DEBUG    | __main__:process_frame:197 - VIDEO: 30 frames/s, size=(640, 360)
+2026-12-14 15:37:24.425 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(640, 360)
+2026-12-14 15:37:25.457 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(640, 360)
+2026-12-14 15:37:25.517 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_ttfb_metrics:175 - GoogleLLMService#1 TTFB: 2.125s
+2026-12-14 15:37:25.517 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_ttfat_metrics:269 - GoogleLLMService#1 TTFAT: 2.125s (0.001s thinking)
+2026-12-14 15:37:25.620 | INFO     | __main__:process_frame:354 - BOT: "I can't see your hands right now, so I'm not sure."
+2026-12-14 15:37:25.621 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_text_aggregation_metrics:387 - KokoroTTSService#1 text aggregation time: 0.10098004341125488
+2026-12-14 15:37:25.621 | DEBUG    | pipecat.services.tts_service:_synthesize_text:2011 - KokoroTTSService#1: Generating TTS [I can't see your hands right now, so I'm not sure.]
+2026-12-14 15:37:26.412 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_ttfb_metrics:175 - KokoroTTSService#1 TTFB: 0.791s
+2026-12-14 15:37:26.413 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:process_ttfa_metrics:228 - KokoroTTSService#1 TTFA: 0.870s (0.079s leading silence)
+2026-12-14 15:37:26.413 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_processing_metrics:308 - KokoroTTSService#1 processing time: 0.792s
+2026-12-14 15:37:26.414 | DEBUG    | pipecat.services.tts_service:_finish_tts_context:1644 - KokoroTTSService#1 cleaning up TTS context 335c8e1a-beda-49be-96a6-0ca4fbfa1d9d
+2026-12-14 15:37:26.415 | DEBUG    | pipecat.transports.base_output:_bot_started_speaking:768 - Bot started speaking
+2026-12-14 15:37:26.489 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(640, 360)
+2026-12-14 15:37:27.489 | DEBUG    | __main__:process_frame:197 - VIDEO: 30 frames/s, size=(640, 360)
+2026-12-14 15:37:28.489 | DEBUG    | __main__:process_frame:197 - VIDEO: 30 frames/s, size=(640, 360)
+2026-12-14 15:37:29.011 | DEBUG    | pipecat.transports.base_output:_handle_frame:951 - Bot stopped speaking based on TTSStoppedFrame
+2026-12-14 15:37:29.011 | DEBUG    | pipecat.transports.base_output:_bot_stopped_speaking:885 - Bot stopped speaking
+2026-12-14 15:37:29.524 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(640, 360)
+2026-12-14 15:37:30.551 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(640, 360)
+2026-12-14 15:37:31.300 | WARNING  | pipecat.transports.smallwebrtc.transport:read_audio_frame:462 - Media stream error while reading the audio; clearing track.
+2026-12-14 15:37:31.301 | WARNING  | pipecat.transports.smallwebrtc.transport:read_video_frame:397 - Media stream error while reading the video; clearing track.
+2026-12-14 15:37:31.303 | DEBUG    | pipecat.transports.smallwebrtc.connection:on_ended:416 - Track audio ended
+2026-12-14 15:37:31.309 | DEBUG    | pipecat.transports.smallwebrtc.connection:on_ended:416 - Track video ended
+2026-12-14 15:37:31.331 | DEBUG    | pipecat.transports.smallwebrtc.connection:on_iceconnectionstatechange:401 - ICE connection state is closed, connection is closed
+2026-12-14 15:37:31.331 | DEBUG    | pipecat.transports.smallwebrtc.connection:_handle_new_connection_state:683 - Connection state changed to: closed
+2026-12-14 15:37:31.332 | INFO     | pipecat.transports.smallwebrtc.request_handler:handle_disconnected:212 - Discarding peer connection for pc_id: SmallWebRTCConnection#1-2008520daa834b9aa16df1caa980329b
+2026-12-14 15:37:31.332 | DEBUG    | pipecat.transports.smallwebrtc.transport:on_closed:289 - Client connection closed.
+2026-12-14 15:37:31.332 | INFO     | __main__:on_client_disconnected:401 - Client disconnected
+2026-12-14 15:37:31.334 | INFO     | __main__:write_summary:254 - FRAMES summary [filter]: in=1186, sampled=115, kept=30, requests=3, images_sent=9, 56 KB sent. Saved metrics/frames_acc_fb1.0_vs0.2_filter_20261214_153731.csv
+2026-12-14 15:37:31.335 | INFO     | metrics:close:130 - METRICS [acc_fb1.0_vs0.2_filter] utterances=3 | first_verdict_ms median=110.2, max=126.7 | complete=1, incomplete=2, fallback_hits=2 | turn_end_ms median=1000.9, max=1002.8
+2026-12-14 15:37:31.336 | INFO     | metrics:close:137 - METRICS saved: metrics/events_acc_fb1.0_vs0.2_filter_20261214_153644.csv and metrics/utterances_acc_fb1.0_vs0.2_filter_20261214_153644.csv
+2026-12-14 15:37:33.916 | DEBUG    | pipecat.transports.smallwebrtc.connection:_idle_watcher:224 - Disabling receiver for audio track after 2.64s idle
+2026-12-14 15:37:33.916 | DEBUG    | pipecat.transports.smallwebrtc.connection:discard_old_frames:193 - Discarding old frames
+2026-12-14 15:37:33.916 | DEBUG    | pipecat.transports.smallwebrtc.connection:_idle_watcher:224 - Disabling receiver for video track after 2.63s idle
+2026-12-14 15:37:33.916 | DEBUG    | pipecat.transports.smallwebrtc.connection:discard_old_frames:193 - Discarding old frames

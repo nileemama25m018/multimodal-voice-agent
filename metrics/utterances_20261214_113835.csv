@@ -1,0 +1,6 @@
+utterance_id,speech_ms,vad_stop_to_smart_turn_ms,smart_turn_result
+1,2319.3,96.9,INCOMPLETE
+2,2180.9,84.8,COMPLETE
+3,2618.8,3002.3,INCOMPLETE
+4,2038.1,2998.4,INCOMPLETE
+5,2556.3,79.5,COMPLETE

@@ -1,0 +1,9 @@
+utterance_id,speech_ms,first_verdict,first_verdict_ms,fallback_hit,turn_end_ms
+1,2078.7,COMPLETE,94.0,False,94.0
+2,2017.2,COMPLETE,82.4,False,82.4
+3,2343.3,COMPLETE,83.0,False,83.0
+4,1779.0,COMPLETE,93.8,False,93.8
+5,1703.0,COMPLETE,80.5,False,80.5
+6,1980.2,INCOMPLETE,82.8,True,1496.1
+7,2202.8,INCOMPLETE,83.2,True,1500.2
+8,2197.5,COMPLETE,87.9,False,87.9

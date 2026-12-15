@@ -1,0 +1,1015 @@
+2026-12-14 19:40:07.961 | INFO     | pipecat:<module>:54 - ᓚᘏᗢ Pipecat 1.18.0 (Python 3.13.5 (v3.13.5:6cb20a219a8, Jun 11 2025, 12:23:45) [Clang 16.0.0 (clang-1600.0.26.6)]) ᓚᘏᗢ
+2026-12-14 19:40:11.859 | DEBUG    | pipecat.transports.smallwebrtc.connection:<module>:80 - [SCTP] USERDATA_MAX_LENGTH set to 1100
+INFO:     Started server process [63773]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://localhost:7860 (Press CTRL+C to quit)
+
+╭─────────────────────────────────────────────────────╮
+│ ᓚᘏᗢ PIPECAT DEVELOPMENT RUNNER                      │
+│                                                     │
+│ Learn about running bots locally and in production: │
+│ https://docs.pipecat.ai/pipecat/deployment/overview │
+╰─────────────────────────────────────────────────────╯
+
+🚀 Bot ready! (WebRTC)
+   → Open: http://localhost:7860
+
+Looking for dist directory at: /Users/nileema_mahato/Desktop/Wipro Assesment/.venv/lib/python3.13/site-packages/pipecat_ai_prebuilt/client/dist
+INFO:     ::1:53992 - "GET /client/ HTTP/1.1" 304 Not Modified
+INFO:     ::1:53992 - "GET /client/assets/index-D93tnJYq.js HTTP/1.1" 304 Not Modified
+INFO:     ::1:53993 - "GET /client/assets/rolldown-runtime-COiEfhsA.js HTTP/1.1" 304 Not Modified
+INFO:     ::1:53994 - "GET /client/assets/index-BE0rBH8a.css HTTP/1.1" 304 Not Modified
+INFO:     ::1:53994 - "GET /status HTTP/1.1" 200 OK
+INFO:     ::1:53993 - "GET /client/assets/geist-latin-wght-normal-BgDaEnEv.woff2 HTTP/1.1" 304 Not Modified
+INFO:     ::1:53994 - "GET /client/assets/index.module-DKmA1Tar.js HTTP/1.1" 304 Not Modified
+INFO:     ::1:53993 - "GET /client/assets/daily-esm-BR52NgDZ.js HTTP/1.1" 304 Not Modified
+INFO:     ::1:53993 - "GET /client/favicon.svg HTTP/1.1" 304 Not Modified
+2026-12-14 19:40:43.282 | DEBUG    | pipecat.runner.run:start_agent:901 - Received request: {'createDailyRoom': False, 'enableDefaultIceServers': True, 'transport': 'webrtc'}
+INFO:     ::1:53997 - "POST /start HTTP/1.1" 200 OK
+2026-12-14 19:40:43.482 | DEBUG    | pipecat.transports.smallwebrtc.connection:_initialize:332 - Initializing new peer connection
+2026-12-14 19:40:43.534 | DEBUG    | pipecat.transports.smallwebrtc.connection:_create_answer:429 - Creating answer
+2026-12-14 19:40:43.535 | DEBUG    | pipecat.transports.smallwebrtc.connection:on_track:411 - Track audio received
+2026-12-14 19:40:43.535 | DEBUG    | pipecat.transports.smallwebrtc.connection:on_track:411 - Track video received
+2026-12-14 19:40:43.535 | DEBUG    | pipecat.transports.smallwebrtc.connection:on_track:411 - Track video received
+2026-12-14 19:40:43.537 | DEBUG    | pipecat.transports.smallwebrtc.connection:on_icegatheringstatechange:407 - ICE gathering state is gathering
+2026-12-14 19:40:43.544 | DEBUG    | pipecat.transports.smallwebrtc.connection:on_icegatheringstatechange:407 - ICE gathering state is complete
+2026-12-14 19:40:43.544 | DEBUG    | pipecat.transports.smallwebrtc.connection:_create_answer:432 - Setting the answer after the local description is created
+2026-12-14 19:40:43.544 | DEBUG    | pipecat.transports.smallwebrtc.request_handler:handle_web_request:218 - webrtc_connection_callback executed successfully for peer: SmallWebRTCConnection#0-fefb81820ea6405ebaec1f26f5985695
+INFO:     ::1:53997 - "POST /sessions/11116f44-0d66-4175-9c96-ea068b112790/api/offer HTTP/1.1" 200 OK
+2026-12-14 19:40:43.546 | DEBUG    | pipecat.runner.utils:_get_transport_params:540 - Using transport params for webrtc
+2026-12-14 19:40:43.560 | INFO     | __main__:run_bot:382 - CONFIG: scenario=bench1, fallback=1.0s, vad_start=0.2s, llm=gemini-3.5-flash-lite, whisper=TINY, voice=af_heart, image_max_side=256, reply_style=short, frame_mode=filter, sample_fps=3.0, diff_threshold=8.0, images_per_query=3
+2026-12-14 19:40:43.562 | DEBUG    | pipecat.services.llm_service:_compose_system_instruction:1083 - GoogleLLMService#0: System instruction composed: You are a real-time voice assistant that can see the user's camera. Recent camera frames are attached to each question, oldest first; the last frame is the current view. Answer in one short sentence of at most 15 words. Do not use lists, markdown, or emojis.
+2026-12-14 19:40:45.743 | DEBUG    | pipecat.audio.turn.smart_turn.local_smart_turn_v3:__init__:69 - Loading Local Smart Turn v3.x model from /Users/nileema_mahato/Desktop/Wipro Assesment/.venv/lib/python3.13/site-packages/pipecat/audio/turn/smart_turn/data/smart-turn-v3.2-cpu.onnx...
+2026-12-14 19:40:45.780 | DEBUG    | pipecat.audio.turn.smart_turn.local_smart_turn_v3:__init__:79 - Loaded Local Smart Turn v3.x
+2026-12-14 19:40:45.780 | DEBUG    | pipecat.audio.vad.silero:__init__:169 - Loading Silero VAD model...
+2026-12-14 19:40:45.811 | DEBUG    | pipecat.audio.vad.silero:__init__:194 - Loaded Silero VAD
+2026-12-14 19:40:45.817 | DEBUG    | pipecat.processors.frame_processor:link:705 - Linking Pipeline#0::Source -> SmallWebRTCInputTransport#0
+2026-12-14 19:40:45.817 | DEBUG    | pipecat.processors.frame_processor:link:705 - Linking SmallWebRTCInputTransport#0 -> WhisperSTTServiceMLX#0
+2026-12-14 19:40:45.817 | DEBUG    | pipecat.processors.frame_processor:link:705 - Linking WhisperSTTServiceMLX#0 -> StageTap#0
+2026-12-14 19:40:45.817 | DEBUG    | pipecat.processors.frame_processor:link:705 - Linking StageTap#0 -> LLMUserAggregator#0
+2026-12-14 19:40:45.817 | DEBUG    | pipecat.processors.frame_processor:link:705 - Linking LLMUserAggregator#0 -> EventLogger#0
+2026-12-14 19:40:45.817 | DEBUG    | pipecat.processors.frame_processor:link:705 - Linking EventLogger#0 -> VisionInjector#0
+2026-12-14 19:40:45.818 | DEBUG    | pipecat.processors.frame_processor:link:705 - Linking VisionInjector#0 -> GoogleLLMService#0
+2026-12-14 19:40:45.818 | DEBUG    | pipecat.processors.frame_processor:link:705 - Linking GoogleLLMService#0 -> StageTap#1
+2026-12-14 19:40:45.818 | DEBUG    | pipecat.processors.frame_processor:link:705 - Linking StageTap#1 -> KokoroTTSService#0
+2026-12-14 19:40:45.818 | DEBUG    | pipecat.processors.frame_processor:link:705 - Linking KokoroTTSService#0 -> StageTap#2
+2026-12-14 19:40:45.818 | DEBUG    | pipecat.processors.frame_processor:link:705 - Linking StageTap#2 -> SmallWebRTCOutputTransport#0
+2026-12-14 19:40:45.818 | DEBUG    | pipecat.processors.frame_processor:link:705 - Linking SmallWebRTCOutputTransport#0 -> LLMAssistantAggregator#0
+2026-12-14 19:40:45.818 | DEBUG    | pipecat.processors.frame_processor:link:705 - Linking LLMAssistantAggregator#0 -> Pipeline#0::Sink
+/Users/nileema_mahato/Desktop/Wipro Assesment/bot.py:452: DeprecationWarning: `PipelineTask` is deprecated since 1.3.0 and will be removed in 2.0.0. Use `PipelineWorker` instead.
+  task = PipelineTask(pipeline, params=PipelineParams(enable_metrics=True))
+2026-12-14 19:40:45.821 | DEBUG    | pipecat.processors.frame_processor:link:705 - Linking PipelineTask#0::Source -> RTVIProcessor#0
+2026-12-14 19:40:45.821 | DEBUG    | pipecat.processors.frame_processor:link:705 - Linking RTVIProcessor#0 -> Pipeline#0
+2026-12-14 19:40:45.821 | DEBUG    | pipecat.processors.frame_processor:link:705 - Linking Pipeline#0 -> PipelineTask#0::Sink
+/Users/nileema_mahato/Desktop/Wipro Assesment/bot.py:453: DeprecationWarning: `PipelineRunner` is deprecated since 1.3.0 and will be removed in 2.0.0. Use `WorkerRunner` instead.
+  runner = PipelineRunner(handle_sigint=runner_args.handle_sigint)
+/Users/nileema_mahato/Desktop/Wipro Assesment/bot.py:454: DeprecationWarning: `WorkerRunner.run(worker)` is deprecated since 1.3.0 and will be removed in 2.0.0. Use `WorkerRunner.add_workers()` before `run()` instead.
+  await runner.run(task)
+2026-12-14 19:40:45.821 | DEBUG    | pipecat.workers.runner:run:273 - WorkerRunner 'runner-957abf06': started running
+2026-12-14 19:40:45.821 | DEBUG    | pipecat.workers.runner:add_workers:230 - WorkerRunner 'runner-957abf06': added worker 'PipelineTask#0'
+2026-12-14 19:40:45.875 | DEBUG    | pipecat.workers.runner:_start_worker:459 - WorkerRunner 'runner-957abf06': starting worker 'PipelineTask#0'
+2026-12-14 19:40:45.876 | DEBUG    | pipecat.runner.run:ice_candidate:1304 - Received patch request: SmallWebRTCPatchRequest(pc_id='SmallWebRTCConnection#0-fefb81820ea6405ebaec1f26f5985695', candidates=[IceCandidate(candidate='candidate:2368028366 1 udp 2122194687 192.0.0.2 54806 typ host generation 0 ufrag WPZU network-id 1 network-cost 10', sdp_mid='0', sdp_mline_index=0), IceCandidate(candidate='candidate:2640782503 1 udp 2122262783 2409:40f4:2c:1928:707f:9684:cde3:c578 63296 typ host generation 0 ufrag WPZU network-id 2 network-cost 10', sdp_mid='0', sdp_mline_index=0), IceCandidate(candidate='candidate:2368028366 1 udp 2122194687 192.0.0.2 59449 typ host generation 0 ufrag WPZU network-id 1 network-cost 10', sdp_mid='1', sdp_mline_index=1), IceCandidate(candidate='candidate:2640782503 1 udp 2122262783 2409:40f4:2c:1928:707f:9684:cde3:c578 49849 typ host generation 0 ufrag WPZU network-id 2 network-cost 10', sdp_mid='1', sdp_mline_index=1), IceCandidate(candidate='candidate:2368028366 1 udp 2122194687 192.0.0.2 50865 typ host generation 0 ufrag WPZU network-id 1 network-cost 10', sdp_mid='2', sdp_mline_index=2), IceCandidate(candidate='candidate:2640782503 1 udp 2122262783 2409:40f4:2c:1928:707f:9684:cde3:c578 53308 typ host generation 0 ufrag WPZU network-id 2 network-cost 10', sdp_mid='2', sdp_mline_index=2), IceCandidate(candidate='candidate:2368028366 1 udp 2122194687 192.0.0.2 62999 typ host generation 0 ufrag WPZU network-id 1 network-cost 10', sdp_mid='3', sdp_mline_index=3), IceCandidate(candidate='candidate:2640782503 1 udp 2122262783 2409:40f4:2c:1928:707f:9684:cde3:c578 56426 typ host generation 0 ufrag WPZU network-id 2 network-cost 10', sdp_mid='3', sdp_mline_index=3), IceCandidate(candidate='candidate:3453613397 1 udp 1685987071 157.51.130.149 54806 typ srflx raddr 192.0.0.2 rport 54806 generation 0 ufrag WPZU network-id 1 network-cost 10', sdp_mid='0', sdp_mline_index=0), IceCandidate(candidate='candidate:3453613397 1 udp 1685987071 157.51.130.149 50865 typ srflx raddr 192.0.0.2 rport 50865 generation 0 ufrag WPZU network-id 1 network-cost 10', sdp_mid='2', sdp_mline_index=2), IceCandidate(candidate='candidate:3453613397 1 udp 1685987071 157.51.130.149 59449 typ srflx raddr 192.0.0.2 rport 59449 generation 0 ufrag WPZU network-id 1 network-cost 10', sdp_mid='1', sdp_mline_index=1), IceCandidate(candidate='candidate:3453613397 1 udp 1685987071 157.51.130.149 62999 typ srflx raddr 192.0.0.2 rport 62999 generation 0 ufrag WPZU network-id 1 network-cost 10', sdp_mid='3', sdp_mline_index=3), IceCandidate(candidate='candidate:2454046859 1 tcp 1518214911 192.0.0.2 9 typ host tcptype active generation 0 ufrag WPZU network-id 1 network-cost 10', sdp_mid='0', sdp_mline_index=0), IceCandidate(candidate='candidate:18188389 1 tcp 1518283007 2409:40f4:2c:1928:707f:9684:cde3:c578 9 typ host tcptype active generation 0 ufrag WPZU network-id 2 network-cost 10', sdp_mid='0', sdp_mline_index=0), IceCandidate(candidate='candidate:2454046859 1 tcp 1518214911 192.0.0.2 9 typ host tcptype active generation 0 ufrag WPZU network-id 1 network-cost 10', sdp_mid='1', sdp_mline_index=1), IceCandidate(candidate='candidate:18188389 1 tcp 1518283007 2409:40f4:2c:1928:707f:9684:cde3:c578 9 typ host tcptype active generation 0 ufrag WPZU network-id 2 network-cost 10', sdp_mid='1', sdp_mline_index=1), IceCandidate(candidate='candidate:2454046859 1 tcp 1518214911 192.0.0.2 9 typ host tcptype active generation 0 ufrag WPZU network-id 1 network-cost 10', sdp_mid='2', sdp_mline_index=2), IceCandidate(candidate='candidate:18188389 1 tcp 1518283007 2409:40f4:2c:1928:707f:9684:cde3:c578 9 typ host tcptype active generation 0 ufrag WPZU network-id 2 network-cost 10', sdp_mid='2', sdp_mline_index=2), IceCandidate(candidate='candidate:2454046859 1 tcp 1518214911 192.0.0.2 9 typ host tcptype active generation 0 ufrag WPZU network-id 1 network-cost 10', sdp_mid='3', sdp_mline_index=3), IceCandidate(candidate='candidate:18188389 1 tcp 1518283007 2409:40f4:2c:1928:707f:9684:cde3:c578 9 typ host tcptype active generation 0 ufrag WPZU network-id 2 network-cost 10', sdp_mid='3', sdp_mline_index=3)])
+2026-12-14 19:40:45.876 | DEBUG    | pipecat.transports.smallwebrtc.connection:add_ice_candidate:853 - Adding remote candidate: RTCIceCandidate(component=1, foundation='candidate:2368028366', ip='192.0.0.2', port=54806, priority=2122194687, protocol='udp', type='host', relatedAddress=None, relatedPort=None, sdpMid='0', sdpMLineIndex=0, tcpType=None)
+2026-12-14 19:40:45.876 | DEBUG    | pipecat.transports.smallwebrtc.connection:add_ice_candidate:853 - Adding remote candidate: RTCIceCandidate(component=1, foundation='candidate:2640782503', ip='2409:40f4:2c:1928:707f:9684:cde3:c578', port=63296, priority=2122262783, protocol='udp', type='host', relatedAddress=None, relatedPort=None, sdpMid='0', sdpMLineIndex=0, tcpType=None)
+2026-12-14 19:40:45.876 | DEBUG    | pipecat.transports.smallwebrtc.connection:add_ice_candidate:853 - Adding remote candidate: RTCIceCandidate(component=1, foundation='candidate:2368028366', ip='192.0.0.2', port=59449, priority=2122194687, protocol='udp', type='host', relatedAddress=None, relatedPort=None, sdpMid='1', sdpMLineIndex=1, tcpType=None)
+2026-12-14 19:40:45.876 | DEBUG    | pipecat.transports.smallwebrtc.connection:add_ice_candidate:853 - Adding remote candidate: RTCIceCandidate(component=1, foundation='candidate:2640782503', ip='2409:40f4:2c:1928:707f:9684:cde3:c578', port=49849, priority=2122262783, protocol='udp', type='host', relatedAddress=None, relatedPort=None, sdpMid='1', sdpMLineIndex=1, tcpType=None)
+2026-12-14 19:40:45.876 | DEBUG    | pipecat.transports.smallwebrtc.connection:add_ice_candidate:853 - Adding remote candidate: RTCIceCandidate(component=1, foundation='candidate:2368028366', ip='192.0.0.2', port=50865, priority=2122194687, protocol='udp', type='host', relatedAddress=None, relatedPort=None, sdpMid='2', sdpMLineIndex=2, tcpType=None)
+2026-12-14 19:40:45.876 | DEBUG    | pipecat.transports.smallwebrtc.connection:add_ice_candidate:853 - Adding remote candidate: RTCIceCandidate(component=1, foundation='candidate:2640782503', ip='2409:40f4:2c:1928:707f:9684:cde3:c578', port=53308, priority=2122262783, protocol='udp', type='host', relatedAddress=None, relatedPort=None, sdpMid='2', sdpMLineIndex=2, tcpType=None)
+2026-12-14 19:40:45.876 | DEBUG    | pipecat.transports.smallwebrtc.connection:add_ice_candidate:853 - Adding remote candidate: RTCIceCandidate(component=1, foundation='candidate:2368028366', ip='192.0.0.2', port=62999, priority=2122194687, protocol='udp', type='host', relatedAddress=None, relatedPort=None, sdpMid='3', sdpMLineIndex=3, tcpType=None)
+2026-12-14 19:40:45.876 | DEBUG    | pipecat.transports.smallwebrtc.connection:add_ice_candidate:853 - Adding remote candidate: RTCIceCandidate(component=1, foundation='candidate:2640782503', ip='2409:40f4:2c:1928:707f:9684:cde3:c578', port=56426, priority=2122262783, protocol='udp', type='host', relatedAddress=None, relatedPort=None, sdpMid='3', sdpMLineIndex=3, tcpType=None)
+2026-12-14 19:40:45.876 | DEBUG    | pipecat.transports.smallwebrtc.connection:add_ice_candidate:853 - Adding remote candidate: RTCIceCandidate(component=1, foundation='candidate:3453613397', ip='157.51.130.149', port=54806, priority=1685987071, protocol='udp', type='srflx', relatedAddress='192.0.0.2', relatedPort=54806, sdpMid='0', sdpMLineIndex=0, tcpType=None)
+2026-12-14 19:40:45.877 | DEBUG    | pipecat.transports.smallwebrtc.connection:add_ice_candidate:853 - Adding remote candidate: RTCIceCandidate(component=1, foundation='candidate:3453613397', ip='157.51.130.149', port=50865, priority=1685987071, protocol='udp', type='srflx', relatedAddress='192.0.0.2', relatedPort=50865, sdpMid='2', sdpMLineIndex=2, tcpType=None)
+2026-12-14 19:40:45.877 | DEBUG    | pipecat.transports.smallwebrtc.connection:add_ice_candidate:853 - Adding remote candidate: RTCIceCandidate(component=1, foundation='candidate:3453613397', ip='157.51.130.149', port=59449, priority=1685987071, protocol='udp', type='srflx', relatedAddress='192.0.0.2', relatedPort=59449, sdpMid='1', sdpMLineIndex=1, tcpType=None)
+2026-12-14 19:40:45.877 | DEBUG    | pipecat.transports.smallwebrtc.connection:add_ice_candidate:853 - Adding remote candidate: RTCIceCandidate(component=1, foundation='candidate:3453613397', ip='157.51.130.149', port=62999, priority=1685987071, protocol='udp', type='srflx', relatedAddress='192.0.0.2', relatedPort=62999, sdpMid='3', sdpMLineIndex=3, tcpType=None)
+2026-12-14 19:40:45.877 | DEBUG    | pipecat.transports.smallwebrtc.connection:add_ice_candidate:853 - Adding remote candidate: RTCIceCandidate(component=1, foundation='candidate:2454046859', ip='192.0.0.2', port=9, priority=1518214911, protocol='tcp', type='host', relatedAddress=None, relatedPort=None, sdpMid='0', sdpMLineIndex=0, tcpType='active')
+2026-12-14 19:40:45.877 | DEBUG    | pipecat.transports.smallwebrtc.connection:add_ice_candidate:853 - Adding remote candidate: RTCIceCandidate(component=1, foundation='candidate:18188389', ip='2409:40f4:2c:1928:707f:9684:cde3:c578', port=9, priority=1518283007, protocol='tcp', type='host', relatedAddress=None, relatedPort=None, sdpMid='0', sdpMLineIndex=0, tcpType='active')
+2026-12-14 19:40:45.877 | DEBUG    | pipecat.transports.smallwebrtc.connection:add_ice_candidate:853 - Adding remote candidate: RTCIceCandidate(component=1, foundation='candidate:2454046859', ip='192.0.0.2', port=9, priority=1518214911, protocol='tcp', type='host', relatedAddress=None, relatedPort=None, sdpMid='1', sdpMLineIndex=1, tcpType='active')
+2026-12-14 19:40:45.877 | DEBUG    | pipecat.transports.smallwebrtc.connection:add_ice_candidate:853 - Adding remote candidate: RTCIceCandidate(component=1, foundation='candidate:18188389', ip='2409:40f4:2c:1928:707f:9684:cde3:c578', port=9, priority=1518283007, protocol='tcp', type='host', relatedAddress=None, relatedPort=None, sdpMid='1', sdpMLineIndex=1, tcpType='active')
+2026-12-14 19:40:45.877 | DEBUG    | pipecat.transports.smallwebrtc.connection:add_ice_candidate:853 - Adding remote candidate: RTCIceCandidate(component=1, foundation='candidate:2454046859', ip='192.0.0.2', port=9, priority=1518214911, protocol='tcp', type='host', relatedAddress=None, relatedPort=None, sdpMid='2', sdpMLineIndex=2, tcpType='active')
+2026-12-14 19:40:45.877 | DEBUG    | pipecat.transports.smallwebrtc.connection:add_ice_candidate:853 - Adding remote candidate: RTCIceCandidate(component=1, foundation='candidate:18188389', ip='2409:40f4:2c:1928:707f:9684:cde3:c578', port=9, priority=1518283007, protocol='tcp', type='host', relatedAddress=None, relatedPort=None, sdpMid='2', sdpMLineIndex=2, tcpType='active')
+2026-12-14 19:40:45.877 | DEBUG    | pipecat.transports.smallwebrtc.connection:add_ice_candidate:853 - Adding remote candidate: RTCIceCandidate(component=1, foundation='candidate:2454046859', ip='192.0.0.2', port=9, priority=1518214911, protocol='tcp', type='host', relatedAddress=None, relatedPort=None, sdpMid='3', sdpMLineIndex=3, tcpType='active')
+2026-12-14 19:40:45.877 | DEBUG    | pipecat.transports.smallwebrtc.connection:add_ice_candidate:853 - Adding remote candidate: RTCIceCandidate(component=1, foundation='candidate:18188389', ip='2409:40f4:2c:1928:707f:9684:cde3:c578', port=9, priority=1518283007, protocol='tcp', type='host', relatedAddress=None, relatedPort=None, sdpMid='3', sdpMLineIndex=3, tcpType='active')
+INFO:     ::1:53997 - "PATCH /sessions/11116f44-0d66-4175-9c96-ea068b112790/api/offer HTTP/1.1" 200 OK
+2026-12-14 19:40:45.878 | DEBUG    | pipecat.transports.smallwebrtc.connection:on_iceconnectionstatechange:401 - ICE connection state is checking, connection is connecting
+2026-12-14 19:40:45.878 | DEBUG    | pipecat.transports.smallwebrtc.connection:_monitoring_connecting_state:607 - Monitoring connecting state
+2026-12-14 19:40:45.878 | DEBUG    | pipecat.transports.smallwebrtc.connection:_handle_new_connection_state:683 - Connection state changed to: connecting
+2026-12-14 19:40:45.882 | INFO     | pipecat.transports.smallwebrtc.transport:connect:553 - Connecting to Small WebRTC
+2026-12-14 19:40:45.882 | DEBUG    | pipecat.audio.vad.vad_analyzer:set_params:157 - Setting VAD params to: confidence=0.7 start_secs=0.2 stop_secs=0.2 min_volume=0.6
+2026-12-14 19:40:45.882 | DEBUG    | pipecat.services.tts_service:setup:617 - KokoroTTSService#0: TTS sample rate 24000 Hz (from pipeline)
+2026-12-14 19:40:45.882 | DEBUG    | pipecat.transports.base_output:setup:151 - SmallWebRTCOutputTransport#0: output audio sample rate 24000 Hz (from pipeline)
+2026-12-14 19:40:45.883 | DEBUG    | pipecat.pipeline.worker:_wait_for_pipeline_start:1364 - PipelineTask#0: Starting. Waiting for StartFrame#0 to reach the end of the pipeline...
+2026-12-14 19:40:45.884 | WARNING  | pipecat.services.stt_service:service_metadata_frame:889 - WhisperSTTServiceMLX#0: ttfs_p99_latency not set, using default 1.0s
+2026-12-14 19:40:45.887 | DEBUG    | pipecat.registry.registry:register:132 - Worker 'PipelineTask#0' ready (local)
+2026-12-14 19:40:45.887 | DEBUG    | pipecat.workers.runner:_send_registry:511 - WorkerRunner 'runner-957abf06': broadcasting registry: ['PipelineTask#0']
+2026-12-14 19:40:45.888 | DEBUG    | pipecat.workers.base_worker:_maybe_activate:1308 - Worker 'PipelineTask#0': activated
+2026-12-14 19:40:45.888 | DEBUG    | pipecat.pipeline.worker:_wait_for_pipeline_start:1381 - PipelineTask#0: StartFrame#0 reached the end of the pipeline, pipeline is now ready.
+2026-12-14 19:40:45.890 | DEBUG    | pipecat.transports.smallwebrtc.connection:send_app_message:800 - Data channel not ready, queuing message
+2026-12-14 19:40:45.918 | DEBUG    | pipecat.transports.smallwebrtc.connection:on_iceconnectionstatechange:401 - ICE connection state is completed, connection is connecting
+2026-12-14 19:40:45.932 | DEBUG    | pipecat.transports.smallwebrtc.connection:_cancel_monitoring_connecting_state:627 - Cancelling the connecting timeout task
+2026-12-14 19:40:45.932 | DEBUG    | pipecat.transports.smallwebrtc.connection:_handle_new_connection_state:683 - Connection state changed to: connected
+2026-12-14 19:40:45.933 | DEBUG    | pipecat.transports.smallwebrtc.transport:on_connected:279 - Peer connection established.
+2026-12-14 19:40:45.933 | DEBUG    | pipecat.transports.smallwebrtc.connection:replace_audio_track:522 - Replacing audio track audio
+2026-12-14 19:40:45.951 | INFO     | __main__:on_client_connected:393 - Client connected, starting camera capture
+2026-12-14 19:40:45.954 | DEBUG    | pipecat.transports.smallwebrtc.connection:_cancel_data_channel_timeout:665 - Cancelling the data channel timeout task
+2026-12-14 19:40:45.954 | DEBUG    | pipecat.transports.smallwebrtc.connection:_flush_message_queue:820 - Data channel is open, flushing queued messages
+2026-12-14 19:40:45.957 | DEBUG    | pipecat.transports.smallwebrtc.connection:_handle_signalling_message:837 - Signalling message received: {'type': 'trackStatus', 'receiver_index': 0, 'enabled': True}
+2026-12-14 19:40:45.957 | DEBUG    | pipecat.transports.smallwebrtc.connection:_handle_signalling_message:837 - Signalling message received: {'type': 'trackStatus', 'receiver_index': 1, 'enabled': True}
+2026-12-14 19:40:45.957 | DEBUG    | pipecat.transports.smallwebrtc.connection:_handle_signalling_message:837 - Signalling message received: {'type': 'trackStatus', 'receiver_index': 2, 'enabled': False}
+2026-12-14 19:40:45.959 | DEBUG    | pipecat.processors.frameworks.rtvi.processor:_handle_client_ready:409 - Received client-ready: version 2.4.0
+2026-12-14 19:40:45.959 | DEBUG    | pipecat.processors.frameworks.rtvi.processor:_handle_client_ready:446 - Client Details: library='@pipecat-ai/client-react' library_version='1.12.1' platform='macOS' platform_version='10.15.7' platform_details={'browser': 'Chrome', 'browser_version': '158.0.0.0', 'platform_type': 'desktop', 'engine': 'Blink'}
+2026-12-14 19:40:45.959 | DEBUG    | pipecat.processors.frameworks.rtvi.processor:set_client_ready:136 - RTVIProcessor#0: client is ready
+WARNING:aiortc.rtcrtpreceiver:RTCRtpReceiver(video) failed to decode VP8 frame: [Errno 1094995529] Invalid data found when processing input: 'avcodec_send_packet()'
+WARNING:aiortc.rtcrtpreceiver:RTCRtpReceiver(video) failed to decode VP8 frame: [Errno 1094995529] Invalid data found when processing input: 'avcodec_send_packet()'
+objc[63773]: Class AVFFrameReceiver is implemented in both /Users/nileema_mahato/Desktop/Wipro Assesment/.venv/lib/python3.13/site-packages/av/.dylibs/libavdevice.63.5.100.dylib (0x1118503e0) and /Users/nileema_mahato/Desktop/Wipro Assesment/.venv/lib/python3.13/site-packages/cv2/.dylibs/libavdevice.61.3.100.dylib (0x121fa43a8). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[63773]: Class AVFAudioReceiver is implemented in both /Users/nileema_mahato/Desktop/Wipro Assesment/.venv/lib/python3.13/site-packages/av/.dylibs/libavdevice.63.5.100.dylib (0x111850430) and /Users/nileema_mahato/Desktop/Wipro Assesment/.venv/lib/python3.13/site-packages/cv2/.dylibs/libavdevice.61.3.100.dylib (0x121fa43f8). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+2026-12-14 19:40:46.578 | DEBUG    | __main__:process_frame:197 - VIDEO: 1 frames/s, size=(640, 360)
+2026-12-14 19:40:47.634 | DEBUG    | __main__:process_frame:197 - VIDEO: 47 frames/s, size=(640, 360)
+2026-12-14 19:40:48.640 | DEBUG    | __main__:process_frame:197 - VIDEO: 32 frames/s, size=(640, 360)
+2026-12-14 19:40:49.649 | DEBUG    | __main__:process_frame:197 - VIDEO: 30 frames/s, size=(640, 360)
+2026-12-14 19:40:50.678 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(640, 360)
+2026-12-14 19:40:50.804 | DEBUG    | pipecat.processors.aggregators.llm_response_universal:_on_user_turn_started:1558 - LLMUserAggregator#0: User started speaking (strategy: VADUserTurnStartStrategy#0)
+2026-12-14 19:40:50.804 | DEBUG    | pipecat.processors.frame_processor:broadcast_interruption:1050 - LLMUserAggregator#0: broadcasting interruption
+2026-12-14 19:40:50.806 | INFO     | __main__:process_frame:176 - VAD: speech started
+2026-12-14 19:40:51.710 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(640, 360)
+2026-12-14 19:40:52.245 | INFO     | __main__:process_frame:179 - VAD: speech stopped
+2026-12-14 19:40:52.346 | DEBUG    | pipecat.audio.turn.smart_turn.base_smart_turn:analyze_end_of_turn:167 - End of Turn result: EndOfTurnState.COMPLETE
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files: 100%|██████████| 4/4 [00:00<00:00, 816.49it/s]
+2026-12-14 19:40:52.747 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(640, 360)
+2026-12-14 19:40:53.295 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_processing_metrics:308 - WhisperSTTServiceMLX#0 processing time: 1.048s
+2026-12-14 19:40:53.295 | DEBUG    | pipecat.services.whisper.stt:run_stt:642 - Transcription: [ What am I holding? ]
+2026-12-14 19:40:53.295 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_ttfb_metrics:175 - WhisperSTTServiceMLX#0 TTFB: 1.252s
+2026-12-14 19:40:53.298 | INFO     | __main__:process_frame:342 - STT: ' What am I holding? '
+2026-12-14 19:40:53.298 | DEBUG    | pipecat.processors.aggregators.llm_response_universal:_on_user_turn_inference_triggered:1606 - LLMUserAggregator#0: User turn inference triggered (strategy: TurnAnalyzerUserTurnStopStrategy#0)
+2026-12-14 19:40:53.298 | DEBUG    | pipecat.processors.aggregators.llm_response_universal:_on_user_turn_stopped:1681 - LLMUserAggregator#0: User stopped speaking (strategy: TurnAnalyzerUserTurnStopStrategy#0)
+2026-12-14 19:40:53.299 | INFO     | __main__:process_frame:184 - TURN: stopped
+2026-12-14 19:40:53.319 | INFO     | __main__:process_frame:304 - KEYFRAMES mode=filter: camera_in=219, sampled=20, kept=12, sent_now=3 (20 KB b64, encode 17.3 ms, old images removed: 0)
+2026-12-14 19:40:53.331 | DEBUG    | pipecat.services.google.llm:_stream_content:580 - GoogleLLMService#0: Generating LLM response [{'parts': [{'text': 'What am I holding?'}], 'role': 'user'}, {'parts': [{'text': 'Camera frames, oldest to newest (the last one is the current view):'}, {'inline_data': {'data': '...', 'mime_type': 'image/jpeg'}}, {'inline_data': {'data': '...', 'mime_type': 'image/jpeg'}}, {'inline_data': {'data': '...', 'mime_type': 'image/jpeg'}}], 'role': 'user'}]
+2026-12-14 19:40:53.333 | INFO     | pipecat.services.llm_service:_apply_thinking_default:727 - GoogleLLMService#0: sending thinking_config={'thinking_level': 'minimal'} to gemini-3.5-flash-lite, Pipecat's low-latency thinking default for it. If your bot needs multistep reasoning, set `thinking` in GoogleLLMService.Settings.
+2026-12-14 19:40:53.778 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(640, 360)
+2026-12-14 19:40:54.805 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(640, 360)
+2026-12-14 19:40:55.809 | DEBUG    | __main__:process_frame:197 - VIDEO: 30 frames/s, size=(640, 360)
+2026-12-14 19:40:56.842 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(640, 360)
+2026-12-14 19:40:57.845 | DEBUG    | __main__:process_frame:197 - VIDEO: 30 frames/s, size=(640, 360)
+2026-12-14 19:40:58.877 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(640, 360)
+2026-12-14 19:40:59.905 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(640, 360)
+2026-12-14 19:41:00.064 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_ttfb_metrics:175 - GoogleLLMService#0 TTFB: 6.740s
+2026-12-14 19:41:00.064 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_ttfat_metrics:269 - GoogleLLMService#0 TTFAT: 6.740s (0.000s thinking)
+2026-12-14 19:41:00.081 | INFO     | __main__:process_frame:354 - BOT: "You're holding a white stylus or electronic pen."
+2026-12-14 19:41:00.083 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_text_aggregation_metrics:387 - KokoroTTSService#0 text aggregation time: 8.916854858398438e-05
+2026-12-14 19:41:00.083 | DEBUG    | pipecat.services.tts_service:_synthesize_text:2011 - KokoroTTSService#0: Generating TTS [You're holding a white stylus or electronic pen.]
+2026-12-14 19:41:01.919 | DEBUG    | __main__:process_frame:197 - VIDEO: 5 frames/s, size=(640, 360)
+2026-12-14 19:41:02.837 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_ttfb_metrics:175 - KokoroTTSService#0 TTFB: 2.754s
+2026-12-14 19:41:02.840 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:process_ttfa_metrics:228 - KokoroTTSService#0 TTFA: 2.824s (0.070s leading silence)
+2026-12-14 19:41:02.843 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_processing_metrics:308 - KokoroTTSService#0 processing time: 2.760s
+2026-12-14 19:41:02.844 | DEBUG    | pipecat.services.tts_service:_finish_tts_context:1644 - KokoroTTSService#0 cleaning up TTS context e30a11f0-e386-4d7d-8ee0-3ee9fd2afd9e
+2026-12-14 19:41:02.846 | DEBUG    | pipecat.transports.base_output:_bot_started_speaking:768 - Bot started speaking
+2026-12-14 19:41:02.938 | DEBUG    | __main__:process_frame:197 - VIDEO: 86 frames/s, size=(640, 360)
+2026-12-14 19:41:03.968 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(640, 360)
+2026-12-14 19:41:05.002 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(640, 360)
+2026-12-14 19:41:05.564 | DEBUG    | pipecat.transports.base_output:_handle_frame:951 - Bot stopped speaking based on TTSStoppedFrame
+2026-12-14 19:41:05.564 | DEBUG    | pipecat.transports.base_output:_bot_stopped_speaking:885 - Bot stopped speaking
+2026-12-14 19:41:06.006 | DEBUG    | __main__:process_frame:197 - VIDEO: 30 frames/s, size=(640, 360)
+2026-12-14 19:41:07.007 | DEBUG    | __main__:process_frame:197 - VIDEO: 30 frames/s, size=(640, 360)
+2026-12-14 19:41:08.040 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(640, 360)
+2026-12-14 19:41:09.071 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(640, 360)
+2026-12-14 19:41:10.102 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(640, 360)
+2026-12-14 19:41:11.022 | DEBUG    | pipecat.processors.aggregators.llm_response_universal:_on_user_turn_started:1558 - LLMUserAggregator#0: User started speaking (strategy: VADUserTurnStartStrategy#0)
+2026-12-14 19:41:11.022 | DEBUG    | pipecat.processors.frame_processor:broadcast_interruption:1050 - LLMUserAggregator#0: broadcasting interruption
+2026-12-14 19:41:11.023 | INFO     | __main__:process_frame:176 - VAD: speech started
+2026-12-14 19:41:11.105 | DEBUG    | __main__:process_frame:197 - VIDEO: 30 frames/s, size=(640, 360)
+2026-12-14 19:41:12.105 | DEBUG    | __main__:process_frame:197 - VIDEO: 30 frames/s, size=(640, 360)
+2026-12-14 19:41:12.144 | INFO     | __main__:process_frame:179 - VAD: speech stopped
+2026-12-14 19:41:12.290 | DEBUG    | pipecat.audio.turn.smart_turn.base_smart_turn:analyze_end_of_turn:167 - End of Turn result: EndOfTurnState.COMPLETE
+2026-12-14 19:41:12.329 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_processing_metrics:308 - WhisperSTTServiceMLX#0 processing time: 0.184s
+2026-12-14 19:41:12.330 | DEBUG    | pipecat.services.whisper.stt:run_stt:642 - Transcription: [ What color is it? ]
+2026-12-14 19:41:12.330 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_ttfb_metrics:175 - WhisperSTTServiceMLX#0 TTFB: 0.388s
+2026-12-14 19:41:12.330 | INFO     | __main__:process_frame:342 - STT: ' What color is it? '
+2026-12-14 19:41:12.331 | DEBUG    | pipecat.processors.aggregators.llm_response_universal:_on_user_turn_inference_triggered:1606 - LLMUserAggregator#0: User turn inference triggered (strategy: TurnAnalyzerUserTurnStopStrategy#0)
+2026-12-14 19:41:12.332 | DEBUG    | pipecat.processors.aggregators.llm_response_universal:_on_user_turn_stopped:1681 - LLMUserAggregator#0: User stopped speaking (strategy: TurnAnalyzerUserTurnStopStrategy#0)
+2026-12-14 19:41:12.332 | INFO     | __main__:process_frame:184 - TURN: stopped
+2026-12-14 19:41:12.335 | INFO     | __main__:process_frame:304 - KEYFRAMES mode=filter: camera_in=791, sampled=69, kept=47, sent_now=3 (23 KB b64, encode 0.7 ms, old images removed: 1)
+2026-12-14 19:41:12.337 | DEBUG    | pipecat.adapters.llm.services.gemini_adapter:_apply_thought_signatures_to_messages:850 - Thought signatures to apply: 1
+2026-12-14 19:41:12.337 | DEBUG    | pipecat.adapters.llm.services.gemini_adapter:_apply_thought_signatures_to_messages:901 - Applied 1 thought signatures.
+2026-12-14 19:41:12.338 | DEBUG    | pipecat.adapters.llm.services.gemini_adapter:_apply_thought_signatures_to_messages:850 - Thought signatures to apply: 1
+2026-12-14 19:41:12.338 | DEBUG    | pipecat.adapters.llm.services.gemini_adapter:_apply_thought_signatures_to_messages:901 - Applied 1 thought signatures.
+2026-12-14 19:41:12.337 | DEBUG    | pipecat.services.google.llm:_stream_content:580 - GoogleLLMService#0: Generating LLM response [{'parts': [{'text': 'What am I holding?'}], 'role': 'user'}, {'parts': [{'text': "You're holding a white stylus or electronic pen.", 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'What color is it?'}], 'role': 'user'}, {'parts': [{'text': 'Camera frames, oldest to newest (the last one is the current view):'}, {'inline_data': {'data': '...', 'mime_type': 'image/jpeg'}}, {'inline_data': {'data': '...', 'mime_type': 'image/jpeg'}}, {'inline_data': {'data': '...', 'mime_type': 'image/jpeg'}}], 'role': 'user'}]
+2026-12-14 19:41:13.138 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(640, 360)
+2026-12-14 19:41:14.169 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(640, 360)
+2026-12-14 19:41:15.103 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_ttfb_metrics:175 - GoogleLLMService#0 TTFB: 2.767s
+2026-12-14 19:41:15.104 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_ttfat_metrics:269 - GoogleLLMService#0 TTFAT: 2.767s (0.000s thinking)
+2026-12-14 19:41:15.106 | INFO     | __main__:process_frame:354 - BOT: 'It is white.'
+2026-12-14 19:41:15.106 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_text_aggregation_metrics:387 - KokoroTTSService#0 text aggregation time: 0.00011396408081054688
+2026-12-14 19:41:15.107 | DEBUG    | pipecat.services.tts_service:_synthesize_text:2011 - KokoroTTSService#0: Generating TTS [It is white.]
+2026-12-14 19:41:15.195 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(640, 360)
+2026-12-14 19:41:15.660 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_ttfb_metrics:175 - KokoroTTSService#0 TTFB: 0.553s
+2026-12-14 19:41:15.660 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:process_ttfa_metrics:228 - KokoroTTSService#0 TTFA: 0.590s (0.037s leading silence)
+2026-12-14 19:41:15.661 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_processing_metrics:308 - KokoroTTSService#0 processing time: 0.554s
+2026-12-14 19:41:15.662 | DEBUG    | pipecat.services.tts_service:_finish_tts_context:1644 - KokoroTTSService#0 cleaning up TTS context 6f34f5f7-67d3-42c0-a4c5-e5b092135f11
+2026-12-14 19:41:15.664 | DEBUG    | pipecat.transports.base_output:_bot_started_speaking:768 - Bot started speaking
+2026-12-14 19:41:16.198 | DEBUG    | __main__:process_frame:197 - VIDEO: 30 frames/s, size=(640, 360)
+2026-12-14 19:41:16.664 | DEBUG    | pipecat.transports.base_output:_handle_frame:951 - Bot stopped speaking based on TTSStoppedFrame
+2026-12-14 19:41:16.664 | DEBUG    | pipecat.transports.base_output:_bot_stopped_speaking:885 - Bot stopped speaking
+2026-12-14 19:41:17.202 | DEBUG    | __main__:process_frame:197 - VIDEO: 30 frames/s, size=(640, 360)
+2026-12-14 19:41:18.203 | DEBUG    | __main__:process_frame:197 - VIDEO: 30 frames/s, size=(960, 540)
+2026-12-14 19:41:18.581 | DEBUG    | pipecat.processors.aggregators.llm_response_universal:_on_user_turn_started:1558 - LLMUserAggregator#0: User started speaking (strategy: VADUserTurnStartStrategy#0)
+2026-12-14 19:41:18.582 | DEBUG    | pipecat.processors.frame_processor:broadcast_interruption:1050 - LLMUserAggregator#0: broadcasting interruption
+2026-12-14 19:41:18.583 | INFO     | __main__:process_frame:176 - VAD: speech started
+2026-12-14 19:41:19.203 | DEBUG    | __main__:process_frame:197 - VIDEO: 30 frames/s, size=(960, 540)
+2026-12-14 19:41:20.234 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(960, 540)
+2026-12-14 19:41:20.464 | INFO     | __main__:process_frame:179 - VAD: speech stopped
+2026-12-14 19:41:20.568 | DEBUG    | pipecat.audio.turn.smart_turn.base_smart_turn:analyze_end_of_turn:167 - End of Turn result: EndOfTurnState.COMPLETE
+2026-12-14 19:41:20.637 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_processing_metrics:308 - WhisperSTTServiceMLX#0 processing time: 0.172s
+2026-12-14 19:41:20.637 | DEBUG    | pipecat.services.whisper.stt:run_stt:642 - Transcription: [ Am I still holding something? ]
+2026-12-14 19:41:20.637 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_ttfb_metrics:175 - WhisperSTTServiceMLX#0 TTFB: 0.375s
+2026-12-14 19:41:20.638 | INFO     | __main__:process_frame:342 - STT: ' Am I still holding something? '
+2026-12-14 19:41:20.639 | DEBUG    | pipecat.processors.aggregators.llm_response_universal:_on_user_turn_inference_triggered:1606 - LLMUserAggregator#0: User turn inference triggered (strategy: TurnAnalyzerUserTurnStopStrategy#0)
+2026-12-14 19:41:20.639 | DEBUG    | pipecat.processors.aggregators.llm_response_universal:_on_user_turn_stopped:1681 - LLMUserAggregator#0: User stopped speaking (strategy: TurnAnalyzerUserTurnStopStrategy#0)
+2026-12-14 19:41:20.639 | INFO     | __main__:process_frame:184 - TURN: stopped
+2026-12-14 19:41:20.642 | INFO     | __main__:process_frame:304 - KEYFRAMES mode=filter: camera_in=1040, sampled=93, kept=55, sent_now=3 (19 KB b64, encode 0.5 ms, old images removed: 1)
+2026-12-14 19:41:20.644 | DEBUG    | pipecat.adapters.llm.services.gemini_adapter:_apply_thought_signatures_to_messages:850 - Thought signatures to apply: 2
+2026-12-14 19:41:20.644 | DEBUG    | pipecat.adapters.llm.services.gemini_adapter:_apply_thought_signatures_to_messages:901 - Applied 2 thought signatures.
+2026-12-14 19:41:20.644 | DEBUG    | pipecat.adapters.llm.services.gemini_adapter:_apply_thought_signatures_to_messages:850 - Thought signatures to apply: 2
+2026-12-14 19:41:20.644 | DEBUG    | pipecat.adapters.llm.services.gemini_adapter:_apply_thought_signatures_to_messages:901 - Applied 2 thought signatures.
+2026-12-14 19:41:20.644 | DEBUG    | pipecat.services.google.llm:_stream_content:580 - GoogleLLMService#0: Generating LLM response [{'parts': [{'text': 'What am I holding?'}], 'role': 'user'}, {'parts': [{'text': "You're holding a white stylus or electronic pen.", 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'What color is it?'}], 'role': 'user'}, {'parts': [{'text': 'It is white.', 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'Am I still holding something?'}], 'role': 'user'}, {'parts': [{'text': 'Camera frames, oldest to newest (the last one is the current view):'}, {'inline_data': {'data': '...', 'mime_type': 'image/jpeg'}}, {'inline_data': {'data': '...', 'mime_type': 'image/jpeg'}}, {'inline_data': {'data': '...', 'mime_type': 'image/jpeg'}}], 'role': 'user'}]
+2026-12-14 19:41:21.235 | DEBUG    | __main__:process_frame:197 - VIDEO: 30 frames/s, size=(960, 540)
+2026-12-14 19:41:22.266 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(960, 540)
+2026-12-14 19:41:23.266 | DEBUG    | __main__:process_frame:197 - VIDEO: 30 frames/s, size=(960, 540)
+2026-12-14 19:41:23.912 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_ttfb_metrics:175 - GoogleLLMService#0 TTFB: 3.269s
+2026-12-14 19:41:23.913 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_ttfat_metrics:269 - GoogleLLMService#0 TTFAT: 3.269s (0.000s thinking)
+2026-12-14 19:41:23.975 | INFO     | __main__:process_frame:354 - BOT: "No, you aren't holding anything now."
+2026-12-14 19:41:23.976 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_text_aggregation_metrics:387 - KokoroTTSService#0 text aggregation time: 0.060708045959472656
+2026-12-14 19:41:23.976 | DEBUG    | pipecat.services.tts_service:_synthesize_text:2011 - KokoroTTSService#0: Generating TTS [No, you aren't holding anything now.]
+2026-12-14 19:41:24.296 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(960, 540)
+2026-12-14 19:41:24.694 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_ttfb_metrics:175 - KokoroTTSService#0 TTFB: 0.718s
+2026-12-14 19:41:24.695 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:process_ttfa_metrics:228 - KokoroTTSService#0 TTFA: 0.781s (0.063s leading silence)
+2026-12-14 19:41:24.695 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_processing_metrics:308 - KokoroTTSService#0 processing time: 0.719s
+2026-12-14 19:41:24.696 | DEBUG    | pipecat.services.tts_service:_finish_tts_context:1644 - KokoroTTSService#0 cleaning up TTS context 7cb80250-66c4-4824-b102-2b8a8bc1e0e6
+2026-12-14 19:41:24.698 | DEBUG    | pipecat.transports.base_output:_bot_started_speaking:768 - Bot started speaking
+2026-12-14 19:41:25.301 | DEBUG    | __main__:process_frame:197 - VIDEO: 30 frames/s, size=(960, 540)
+2026-12-14 19:41:26.324 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(960, 540)
+2026-12-14 19:41:26.692 | DEBUG    | pipecat.transports.base_output:_handle_frame:951 - Bot stopped speaking based on TTSStoppedFrame
+2026-12-14 19:41:26.692 | DEBUG    | pipecat.transports.base_output:_bot_stopped_speaking:885 - Bot stopped speaking
+2026-12-14 19:41:27.331 | DEBUG    | __main__:process_frame:197 - VIDEO: 30 frames/s, size=(960, 540)
+2026-12-14 19:41:28.363 | DEBUG    | pipecat.processors.aggregators.llm_response_universal:_on_user_turn_started:1558 - LLMUserAggregator#0: User started speaking (strategy: VADUserTurnStartStrategy#0)
+2026-12-14 19:41:28.363 | DEBUG    | pipecat.processors.frame_processor:broadcast_interruption:1050 - LLMUserAggregator#0: broadcasting interruption
+2026-12-14 19:41:28.364 | INFO     | __main__:process_frame:176 - VAD: speech started
+2026-12-14 19:41:28.365 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(960, 540)
+2026-12-14 19:41:29.391 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(960, 540)
+2026-12-14 19:41:30.062 | INFO     | __main__:process_frame:179 - VAD: speech stopped
+2026-12-14 19:41:30.171 | DEBUG    | pipecat.audio.turn.smart_turn.base_smart_turn:analyze_end_of_turn:167 - End of Turn result: EndOfTurnState.INCOMPLETE
+2026-12-14 19:41:30.210 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_processing_metrics:308 - WhisperSTTServiceMLX#0 processing time: 0.147s
+2026-12-14 19:41:30.210 | DEBUG    | pipecat.services.whisper.stt:run_stt:642 - Transcription: [ What object is this? ]
+2026-12-14 19:41:30.210 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_ttfb_metrics:175 - WhisperSTTServiceMLX#0 TTFB: 0.349s
+2026-12-14 19:41:30.211 | INFO     | __main__:process_frame:342 - STT: ' What object is this? '
+2026-12-14 19:41:30.395 | DEBUG    | __main__:process_frame:197 - VIDEO: 30 frames/s, size=(960, 540)
+2026-12-14 19:41:31.061 | DEBUG    | pipecat.audio.turn.smart_turn.base_smart_turn:append_audio:134 - End of Turn complete due to stop_secs. Silence in ms: 1000.0
+2026-12-14 19:41:31.062 | DEBUG    | pipecat.audio.turn.smart_turn.base_smart_turn:analyze_end_of_turn:167 - End of Turn result: EndOfTurnState.INCOMPLETE
+2026-12-14 19:41:31.062 | DEBUG    | pipecat.processors.aggregators.llm_response_universal:_on_user_turn_inference_triggered:1606 - LLMUserAggregator#0: User turn inference triggered (strategy: TurnAnalyzerUserTurnStopStrategy#0)
+2026-12-14 19:41:31.063 | DEBUG    | pipecat.processors.aggregators.llm_response_universal:_on_user_turn_stopped:1681 - LLMUserAggregator#0: User stopped speaking (strategy: TurnAnalyzerUserTurnStopStrategy#0)
+2026-12-14 19:41:31.064 | INFO     | __main__:process_frame:184 - TURN: stopped
+2026-12-14 19:41:31.067 | INFO     | __main__:process_frame:304 - KEYFRAMES mode=filter: camera_in=1352, sampled=123, kept=72, sent_now=3 (21 KB b64, encode 1.1 ms, old images removed: 1)
+2026-12-14 19:41:31.069 | DEBUG    | pipecat.adapters.llm.services.gemini_adapter:_apply_thought_signatures_to_messages:850 - Thought signatures to apply: 3
+2026-12-14 19:41:31.069 | DEBUG    | pipecat.adapters.llm.services.gemini_adapter:_apply_thought_signatures_to_messages:901 - Applied 3 thought signatures.
+2026-12-14 19:41:31.070 | DEBUG    | pipecat.adapters.llm.services.gemini_adapter:_apply_thought_signatures_to_messages:850 - Thought signatures to apply: 3
+2026-12-14 19:41:31.070 | DEBUG    | pipecat.adapters.llm.services.gemini_adapter:_apply_thought_signatures_to_messages:901 - Applied 3 thought signatures.
+2026-12-14 19:41:31.069 | DEBUG    | pipecat.services.google.llm:_stream_content:580 - GoogleLLMService#0: Generating LLM response [{'parts': [{'text': 'What am I holding?'}], 'role': 'user'}, {'parts': [{'text': "You're holding a white stylus or electronic pen.", 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'What color is it?'}], 'role': 'user'}, {'parts': [{'text': 'It is white.', 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'Am I still holding something?'}], 'role': 'user'}, {'parts': [{'text': "No, you aren't holding anything now.", 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'What object is this?'}], 'role': 'user'}, {'parts': [{'text': 'Camera frames, oldest to newest (the last one is the current view):'}, {'inline_data': {'data': '...', 'mime_type': 'image/jpeg'}}, {'inline_data': {'data': '...', 'mime_type': 'image/jpeg'}}, {'inline_data': {'data': '...', 'mime_type': 'image/jpeg'}}], 'role': 'user'}]
+2026-12-14 19:41:31.395 | DEBUG    | __main__:process_frame:197 - VIDEO: 30 frames/s, size=(960, 540)
+2026-12-14 19:41:32.427 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(960, 540)
+2026-12-14 19:41:33.428 | DEBUG    | __main__:process_frame:197 - VIDEO: 30 frames/s, size=(960, 540)
+2026-12-14 19:41:34.459 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(960, 540)
+2026-12-14 19:41:35.239 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_ttfb_metrics:175 - GoogleLLMService#0 TTFB: 4.171s
+2026-12-14 19:41:35.239 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_ttfat_metrics:269 - GoogleLLMService#0 TTFAT: 4.172s (0.000s thinking)
+2026-12-14 19:41:35.243 | INFO     | __main__:process_frame:354 - BOT: 'You are holding a black smartphone.'
+2026-12-14 19:41:35.245 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_text_aggregation_metrics:387 - KokoroTTSService#0 text aggregation time: 0.0009038448333740234
+2026-12-14 19:41:35.247 | DEBUG    | pipecat.services.tts_service:_synthesize_text:2011 - KokoroTTSService#0: Generating TTS [You are holding a black smartphone.]
+2026-12-14 19:41:35.492 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(960, 540)
+2026-12-14 19:41:35.995 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_ttfb_metrics:175 - KokoroTTSService#0 TTFB: 0.749s
+2026-12-14 19:41:35.997 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:process_ttfa_metrics:228 - KokoroTTSService#0 TTFA: 0.795s (0.046s leading silence)
+2026-12-14 19:41:35.997 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_processing_metrics:308 - KokoroTTSService#0 processing time: 0.751s
+2026-12-14 19:41:35.997 | DEBUG    | pipecat.services.tts_service:_finish_tts_context:1644 - KokoroTTSService#0 cleaning up TTS context 64a1bb2a-de85-4edb-9917-c9540f1b60a5
+2026-12-14 19:41:35.998 | DEBUG    | pipecat.transports.base_output:_bot_started_speaking:768 - Bot started speaking
+2026-12-14 19:41:36.494 | DEBUG    | __main__:process_frame:197 - VIDEO: 30 frames/s, size=(960, 540)
+2026-12-14 19:41:37.494 | DEBUG    | __main__:process_frame:197 - VIDEO: 30 frames/s, size=(960, 540)
+2026-12-14 19:41:37.714 | DEBUG    | pipecat.transports.base_output:_handle_frame:951 - Bot stopped speaking based on TTSStoppedFrame
+2026-12-14 19:41:37.714 | DEBUG    | pipecat.transports.base_output:_bot_stopped_speaking:885 - Bot stopped speaking
+2026-12-14 19:41:38.527 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(1280, 720)
+2026-12-14 19:41:39.559 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(1280, 720)
+2026-12-14 19:41:40.562 | DEBUG    | __main__:process_frame:197 - VIDEO: 30 frames/s, size=(1280, 720)
+2026-12-14 19:41:41.563 | DEBUG    | __main__:process_frame:197 - VIDEO: 30 frames/s, size=(1280, 720)
+2026-12-14 19:41:42.593 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(1280, 720)
+2026-12-14 19:41:43.541 | DEBUG    | pipecat.processors.aggregators.llm_response_universal:_on_user_turn_started:1558 - LLMUserAggregator#0: User started speaking (strategy: VADUserTurnStartStrategy#0)
+2026-12-14 19:41:43.541 | DEBUG    | pipecat.processors.frame_processor:broadcast_interruption:1050 - LLMUserAggregator#0: broadcasting interruption
+2026-12-14 19:41:43.542 | INFO     | __main__:process_frame:176 - VAD: speech started
+2026-12-14 19:41:43.596 | DEBUG    | __main__:process_frame:197 - VIDEO: 30 frames/s, size=(1280, 720)
+2026-12-14 19:41:44.141 | INFO     | __main__:process_frame:179 - VAD: speech stopped
+2026-12-14 19:41:44.241 | DEBUG    | pipecat.audio.turn.smart_turn.base_smart_turn:analyze_end_of_turn:167 - End of Turn result: EndOfTurnState.COMPLETE
+2026-12-14 19:41:44.309 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_processing_metrics:308 - WhisperSTTServiceMLX#0 processing time: 0.167s
+2026-12-14 19:41:44.309 | DEBUG    | pipecat.services.whisper.stt:run_stt:642 - Transcription: [ Is it tough? ]
+2026-12-14 19:41:44.309 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_ttfb_metrics:175 - WhisperSTTServiceMLX#0 TTFB: 0.369s
+2026-12-14 19:41:44.310 | INFO     | __main__:process_frame:342 - STT: ' Is it tough? '
+2026-12-14 19:41:44.312 | DEBUG    | pipecat.processors.aggregators.llm_response_universal:_on_user_turn_inference_triggered:1606 - LLMUserAggregator#0: User turn inference triggered (strategy: TurnAnalyzerUserTurnStopStrategy#0)
+2026-12-14 19:41:44.312 | DEBUG    | pipecat.processors.aggregators.llm_response_universal:_on_user_turn_stopped:1681 - LLMUserAggregator#0: User stopped speaking (strategy: TurnAnalyzerUserTurnStopStrategy#0)
+2026-12-14 19:41:44.313 | INFO     | __main__:process_frame:184 - TURN: stopped
+2026-12-14 19:41:44.319 | INFO     | __main__:process_frame:304 - KEYFRAMES mode=filter: camera_in=1750, sampled=160, kept=91, sent_now=3 (22 KB b64, encode 0.8 ms, old images removed: 1)
+2026-12-14 19:41:44.323 | DEBUG    | pipecat.adapters.llm.services.gemini_adapter:_apply_thought_signatures_to_messages:850 - Thought signatures to apply: 4
+2026-12-14 19:41:44.323 | DEBUG    | pipecat.adapters.llm.services.gemini_adapter:_apply_thought_signatures_to_messages:901 - Applied 4 thought signatures.
+2026-12-14 19:41:44.324 | DEBUG    | pipecat.adapters.llm.services.gemini_adapter:_apply_thought_signatures_to_messages:850 - Thought signatures to apply: 4
+2026-12-14 19:41:44.324 | DEBUG    | pipecat.adapters.llm.services.gemini_adapter:_apply_thought_signatures_to_messages:901 - Applied 4 thought signatures.
+2026-12-14 19:41:44.323 | DEBUG    | pipecat.services.google.llm:_stream_content:580 - GoogleLLMService#0: Generating LLM response [{'parts': [{'text': 'What am I holding?'}], 'role': 'user'}, {'parts': [{'text': "You're holding a white stylus or electronic pen.", 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'What color is it?'}], 'role': 'user'}, {'parts': [{'text': 'It is white.', 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'Am I still holding something?'}], 'role': 'user'}, {'parts': [{'text': "No, you aren't holding anything now.", 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'What object is this?'}], 'role': 'user'}, {'parts': [{'text': 'You are holding a black smartphone.', 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'Is it tough?'}], 'role': 'user'}, {'parts': [{'text': 'Camera frames, oldest to newest (the last one is the current view):'}, {'inline_data': {'data': '...', 'mime_type': 'image/jpeg'}}, {'inline_data': {'data': '...', 'mime_type': 'image/jpeg'}}, {'inline_data': {'data': '...', 'mime_type': 'image/jpeg'}}], 'role': 'user'}]
+2026-12-14 19:41:44.459 | INFO     | __main__:process_frame:176 - VAD: speech started
+2026-12-14 19:41:44.459 | DEBUG    | pipecat.processors.aggregators.llm_response_universal:_on_user_turn_started:1558 - LLMUserAggregator#0: User started speaking (strategy: VADUserTurnStartStrategy#0)
+2026-12-14 19:41:44.460 | DEBUG    | pipecat.processors.frame_processor:broadcast_interruption:1050 - LLMUserAggregator#0: broadcasting interruption
+2026-12-14 19:41:44.462 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_ttfb_metrics:175 - GoogleLLMService#0 TTFB: 0.139s
+2026-12-14 19:41:44.462 | INFO     | __main__:process_frame:354 - BOT: ''
+2026-12-14 19:41:44.626 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(1280, 720)
+2026-12-14 19:41:45.660 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(1280, 720)
+2026-12-14 19:41:46.123 | INFO     | __main__:process_frame:179 - VAD: speech stopped
+2026-12-14 19:41:46.232 | DEBUG    | pipecat.audio.turn.smart_turn.base_smart_turn:analyze_end_of_turn:167 - End of Turn result: EndOfTurnState.COMPLETE
+2026-12-14 19:41:46.238 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_processing_metrics:308 - WhisperSTTServiceMLX#0 processing time: 0.114s
+2026-12-14 19:41:46.238 | DEBUG    | pipecat.services.whisper.stt:run_stt:642 - Transcription: [ Is it a phone all pen? ]
+2026-12-14 19:41:46.238 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_ttfb_metrics:175 - WhisperSTTServiceMLX#0 TTFB: 0.316s
+2026-12-14 19:41:46.239 | INFO     | __main__:process_frame:342 - STT: ' Is it a phone all pen? '
+2026-12-14 19:41:46.240 | DEBUG    | pipecat.processors.aggregators.llm_response_universal:_on_user_turn_inference_triggered:1606 - LLMUserAggregator#0: User turn inference triggered (strategy: TurnAnalyzerUserTurnStopStrategy#0)
+2026-12-14 19:41:46.240 | DEBUG    | pipecat.processors.aggregators.llm_response_universal:_on_user_turn_stopped:1681 - LLMUserAggregator#0: User stopped speaking (strategy: TurnAnalyzerUserTurnStopStrategy#0)
+2026-12-14 19:41:46.240 | INFO     | __main__:process_frame:184 - TURN: stopped
+2026-12-14 19:41:46.243 | INFO     | __main__:process_frame:304 - KEYFRAMES mode=filter: camera_in=1808, sampled=166, kept=96, sent_now=3 (21 KB b64, encode 0.5 ms, old images removed: 1)
+2026-12-14 19:41:46.247 | DEBUG    | pipecat.adapters.llm.services.gemini_adapter:_apply_thought_signatures_to_messages:850 - Thought signatures to apply: 4
+2026-12-14 19:41:46.247 | DEBUG    | pipecat.adapters.llm.services.gemini_adapter:_apply_thought_signatures_to_messages:901 - Applied 4 thought signatures.
+2026-12-14 19:41:46.247 | DEBUG    | pipecat.adapters.llm.services.gemini_adapter:_apply_thought_signatures_to_messages:850 - Thought signatures to apply: 4
+2026-12-14 19:41:46.247 | DEBUG    | pipecat.adapters.llm.services.gemini_adapter:_apply_thought_signatures_to_messages:901 - Applied 4 thought signatures.
+2026-12-14 19:41:46.247 | DEBUG    | pipecat.services.google.llm:_stream_content:580 - GoogleLLMService#0: Generating LLM response [{'parts': [{'text': 'What am I holding?'}], 'role': 'user'}, {'parts': [{'text': "You're holding a white stylus or electronic pen.", 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'What color is it?'}], 'role': 'user'}, {'parts': [{'text': 'It is white.', 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'Am I still holding something?'}], 'role': 'user'}, {'parts': [{'text': "No, you aren't holding anything now.", 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'What object is this?'}], 'role': 'user'}, {'parts': [{'text': 'You are holding a black smartphone.', 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'Is it tough?'}], 'role': 'user'}, {'parts': [{'text': 'Is it a phone all pen?'}], 'role': 'user'}, {'parts': [{'text': 'Camera frames, oldest to newest (the last one is the current view):'}, {'inline_data': {'data': '...', 'mime_type': 'image/jpeg'}}, {'inline_data': {'data': '...', 'mime_type': 'image/jpeg'}}, {'inline_data': {'data': '...', 'mime_type': 'image/jpeg'}}], 'role': 'user'}]
+2026-12-14 19:41:46.695 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(1280, 720)
+2026-12-14 19:41:47.727 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(1280, 720)
+2026-12-14 19:41:48.759 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(1280, 720)
+2026-12-14 19:41:48.883 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_ttfb_metrics:175 - GoogleLLMService#0 TTFB: 2.637s
+2026-12-14 19:41:48.884 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_ttfat_metrics:269 - GoogleLLMService#0 TTFAT: 2.637s (0.000s thinking)
+2026-12-14 19:41:48.959 | INFO     | __main__:process_frame:354 - BOT: "That's a smartphone in a protective case, not a pen."
+2026-12-14 19:41:48.960 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_text_aggregation_metrics:387 - KokoroTTSService#0 text aggregation time: 0.07235193252563477
+2026-12-14 19:41:48.960 | DEBUG    | pipecat.services.tts_service:_synthesize_text:2011 - KokoroTTSService#0: Generating TTS [That's a smartphone in a protective case, not a pen.]
+WARNING:phonemizer:words count mismatch on 100.0% of the lines (1/1)
+2026-12-14 19:41:49.784 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(1280, 720)
+2026-12-14 19:41:50.024 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_ttfb_metrics:175 - KokoroTTSService#0 TTFB: 1.064s
+2026-12-14 19:41:50.026 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:process_ttfa_metrics:228 - KokoroTTSService#0 TTFA: 1.115s (0.051s leading silence)
+2026-12-14 19:41:50.026 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_processing_metrics:308 - KokoroTTSService#0 processing time: 1.066s
+2026-12-14 19:41:50.026 | DEBUG    | pipecat.services.tts_service:_finish_tts_context:1644 - KokoroTTSService#0 cleaning up TTS context 50c0251f-6c6a-4cca-ba71-0368fec4d164
+2026-12-14 19:41:50.028 | DEBUG    | pipecat.transports.base_output:_bot_started_speaking:768 - Bot started speaking
+2026-12-14 19:41:50.792 | DEBUG    | __main__:process_frame:197 - VIDEO: 30 frames/s, size=(1280, 720)
+2026-12-14 19:41:51.824 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(1280, 720)
+2026-12-14 19:41:52.825 | DEBUG    | __main__:process_frame:197 - VIDEO: 30 frames/s, size=(1280, 720)
+2026-12-14 19:41:52.863 | DEBUG    | pipecat.transports.base_output:_handle_frame:951 - Bot stopped speaking based on TTSStoppedFrame
+2026-12-14 19:41:52.863 | DEBUG    | pipecat.transports.base_output:_bot_stopped_speaking:885 - Bot stopped speaking
+2026-12-14 19:41:53.856 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(1280, 720)
+2026-12-14 19:41:54.520 | DEBUG    | pipecat.processors.aggregators.llm_response_universal:_on_user_turn_started:1558 - LLMUserAggregator#0: User started speaking (strategy: VADUserTurnStartStrategy#0)
+2026-12-14 19:41:54.520 | DEBUG    | pipecat.processors.frame_processor:broadcast_interruption:1050 - LLMUserAggregator#0: broadcasting interruption
+2026-12-14 19:41:54.521 | INFO     | __main__:process_frame:176 - VAD: speech started
+2026-12-14 19:41:54.887 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(1280, 720)
+2026-12-14 19:41:55.889 | DEBUG    | __main__:process_frame:197 - VIDEO: 30 frames/s, size=(1280, 720)
+2026-12-14 19:41:56.042 | INFO     | __main__:process_frame:179 - VAD: speech stopped
+2026-12-14 19:41:56.171 | DEBUG    | pipecat.audio.turn.smart_turn.base_smart_turn:analyze_end_of_turn:167 - End of Turn result: EndOfTurnState.COMPLETE
+2026-12-14 19:41:56.204 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_processing_metrics:308 - WhisperSTTServiceMLX#0 processing time: 0.161s
+2026-12-14 19:41:56.205 | DEBUG    | pipecat.services.whisper.stt:run_stt:642 - Transcription: [ Did something disappear? ]
+2026-12-14 19:41:56.205 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_ttfb_metrics:175 - WhisperSTTServiceMLX#0 TTFB: 0.364s
+2026-12-14 19:41:56.208 | INFO     | __main__:process_frame:342 - STT: ' Did something disappear? '
+2026-12-14 19:41:56.208 | DEBUG    | pipecat.processors.aggregators.llm_response_universal:_on_user_turn_inference_triggered:1606 - LLMUserAggregator#0: User turn inference triggered (strategy: TurnAnalyzerUserTurnStopStrategy#0)
+2026-12-14 19:41:56.208 | DEBUG    | pipecat.processors.aggregators.llm_response_universal:_on_user_turn_stopped:1681 - LLMUserAggregator#0: User stopped speaking (strategy: TurnAnalyzerUserTurnStopStrategy#0)
+2026-12-14 19:41:56.209 | INFO     | __main__:process_frame:184 - TURN: stopped
+2026-12-14 19:41:56.212 | INFO     | __main__:process_frame:304 - KEYFRAMES mode=filter: camera_in=2107, sampled=194, kept=115, sent_now=3 (19 KB b64, encode 0.6 ms, old images removed: 1)
+2026-12-14 19:41:56.215 | DEBUG    | pipecat.adapters.llm.services.gemini_adapter:_apply_thought_signatures_to_messages:850 - Thought signatures to apply: 5
+2026-12-14 19:41:56.215 | DEBUG    | pipecat.adapters.llm.services.gemini_adapter:_apply_thought_signatures_to_messages:901 - Applied 5 thought signatures.
+2026-12-14 19:41:56.215 | DEBUG    | pipecat.adapters.llm.services.gemini_adapter:_apply_thought_signatures_to_messages:850 - Thought signatures to apply: 5
+2026-12-14 19:41:56.216 | DEBUG    | pipecat.adapters.llm.services.gemini_adapter:_apply_thought_signatures_to_messages:901 - Applied 5 thought signatures.
+2026-12-14 19:41:56.215 | DEBUG    | pipecat.services.google.llm:_stream_content:580 - GoogleLLMService#0: Generating LLM response [{'parts': [{'text': 'What am I holding?'}], 'role': 'user'}, {'parts': [{'text': "You're holding a white stylus or electronic pen.", 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'What color is it?'}], 'role': 'user'}, {'parts': [{'text': 'It is white.', 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'Am I still holding something?'}], 'role': 'user'}, {'parts': [{'text': "No, you aren't holding anything now.", 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'What object is this?'}], 'role': 'user'}, {'parts': [{'text': 'You are holding a black smartphone.', 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'Is it tough?'}], 'role': 'user'}, {'parts': [{'text': 'Is it a phone all pen?'}], 'role': 'user'}, {'parts': [{'text': "That's a smartphone in a protective case, not a pen.", 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'Did something disappear?'}], 'role': 'user'}, {'parts': [{'text': 'Camera frames, oldest to newest (the last one is the current view):'}, {'inline_data': {'data': '...', 'mime_type': 'image/jpeg'}}, {'inline_data': {'data': '...', 'mime_type': 'image/jpeg'}}, {'inline_data': {'data': '...', 'mime_type': 'image/jpeg'}}], 'role': 'user'}]
+2026-12-14 19:41:56.921 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(1280, 720)
+2026-12-14 19:41:57.953 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(1280, 720)
+2026-12-14 19:41:58.987 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(1280, 720)
+2026-12-14 19:41:59.032 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_ttfb_metrics:175 - GoogleLLMService#0 TTFB: 2.818s
+2026-12-14 19:41:59.033 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_ttfat_metrics:269 - GoogleLLMService#0 TTFAT: 2.818s (0.000s thinking)
+2026-12-14 19:41:59.037 | INFO     | __main__:process_frame:354 - BOT: 'The light switch on the wall disappeared between the first and last frames.'
+2026-12-14 19:41:59.039 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_text_aggregation_metrics:387 - KokoroTTSService#0 text aggregation time: 0.0002651214599609375
+2026-12-14 19:41:59.040 | DEBUG    | pipecat.services.tts_service:_synthesize_text:2011 - KokoroTTSService#0: Generating TTS [The light switch on the wall disappeared between the first and last frames.]
+WARNING:phonemizer:words count mismatch on 100.0% of the lines (1/1)
+2026-12-14 19:42:00.021 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(1280, 720)
+2026-12-14 19:42:00.454 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_ttfb_metrics:175 - KokoroTTSService#0 TTFB: 1.415s
+2026-12-14 19:42:00.456 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:process_ttfa_metrics:228 - KokoroTTSService#0 TTFA: 1.471s (0.056s leading silence)
+2026-12-14 19:42:00.456 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_processing_metrics:308 - KokoroTTSService#0 processing time: 1.417s
+2026-12-14 19:42:00.457 | DEBUG    | pipecat.services.tts_service:_finish_tts_context:1644 - KokoroTTSService#0 cleaning up TTS context 34bf9b99-e1df-4008-909a-efbade377b0f
+2026-12-14 19:42:00.458 | DEBUG    | pipecat.transports.base_output:_bot_started_speaking:768 - Bot started speaking
+2026-12-14 19:42:01.022 | DEBUG    | __main__:process_frame:197 - VIDEO: 30 frames/s, size=(1280, 720)
+2026-12-14 19:42:02.048 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(1280, 720)
+2026-12-14 19:42:03.051 | DEBUG    | __main__:process_frame:197 - VIDEO: 30 frames/s, size=(1280, 720)
+2026-12-14 19:42:04.051 | DEBUG    | __main__:process_frame:197 - VIDEO: 30 frames/s, size=(1280, 720)
+2026-12-14 19:42:04.413 | DEBUG    | pipecat.transports.base_output:_handle_frame:951 - Bot stopped speaking based on TTSStoppedFrame
+2026-12-14 19:42:04.414 | DEBUG    | pipecat.transports.base_output:_bot_stopped_speaking:885 - Bot stopped speaking
+2026-12-14 19:42:05.051 | DEBUG    | __main__:process_frame:197 - VIDEO: 30 frames/s, size=(1280, 720)
+2026-12-14 19:42:06.084 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(1280, 720)
+2026-12-14 19:42:07.084 | DEBUG    | __main__:process_frame:197 - VIDEO: 30 frames/s, size=(1280, 720)
+2026-12-14 19:42:07.981 | DEBUG    | pipecat.processors.aggregators.llm_response_universal:_on_user_turn_started:1558 - LLMUserAggregator#0: User started speaking (strategy: VADUserTurnStartStrategy#0)
+2026-12-14 19:42:07.981 | DEBUG    | pipecat.processors.frame_processor:broadcast_interruption:1050 - LLMUserAggregator#0: broadcasting interruption
+2026-12-14 19:42:07.982 | INFO     | __main__:process_frame:176 - VAD: speech started
+2026-12-14 19:42:08.117 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(1280, 720)
+2026-12-14 19:42:09.080 | INFO     | __main__:process_frame:179 - VAD: speech stopped
+2026-12-14 19:42:09.190 | DEBUG    | pipecat.audio.turn.smart_turn.base_smart_turn:analyze_end_of_turn:167 - End of Turn result: EndOfTurnState.INCOMPLETE
+2026-12-14 19:42:09.191 | DEBUG    | __main__:process_frame:197 - VIDEO: 30 frames/s, size=(1280, 720)
+2026-12-14 19:42:09.232 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_processing_metrics:308 - WhisperSTTServiceMLX#0 processing time: 0.152s
+2026-12-14 19:42:09.232 | DEBUG    | pipecat.services.whisper.stt:run_stt:642 - Transcription: [ Okay, thank you again. ]
+2026-12-14 19:42:09.233 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_ttfb_metrics:175 - WhisperSTTServiceMLX#0 TTFB: 0.354s
+2026-12-14 19:42:09.235 | INFO     | __main__:process_frame:342 - STT: ' Okay, thank you again. '
+2026-12-14 19:42:09.299 | INFO     | __main__:process_frame:176 - VAD: speech started
+2026-12-14 19:42:10.215 | DEBUG    | __main__:process_frame:197 - VIDEO: 33 frames/s, size=(1280, 720)
+2026-12-14 19:42:10.802 | INFO     | __main__:process_frame:179 - VAD: speech stopped
+2026-12-14 19:42:10.897 | DEBUG    | pipecat.audio.turn.smart_turn.base_smart_turn:analyze_end_of_turn:167 - End of Turn result: EndOfTurnState.COMPLETE
+2026-12-14 19:42:10.929 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_processing_metrics:308 - WhisperSTTServiceMLX#0 processing time: 0.126s
+2026-12-14 19:42:10.929 | DEBUG    | pipecat.services.whisper.stt:run_stt:642 - Transcription: [ Did something disappear? ]
+2026-12-14 19:42:10.930 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_ttfb_metrics:175 - WhisperSTTServiceMLX#0 TTFB: 0.329s
+2026-12-14 19:42:10.930 | INFO     | __main__:process_frame:342 - STT: ' Did something disappear? '
+2026-12-14 19:42:10.931 | DEBUG    | pipecat.processors.aggregators.llm_response_universal:_on_user_turn_inference_triggered:1606 - LLMUserAggregator#0: User turn inference triggered (strategy: TurnAnalyzerUserTurnStopStrategy#0)
+2026-12-14 19:42:10.931 | DEBUG    | pipecat.processors.aggregators.llm_response_universal:_on_user_turn_stopped:1681 - LLMUserAggregator#0: User stopped speaking (strategy: TurnAnalyzerUserTurnStopStrategy#0)
+2026-12-14 19:42:10.931 | INFO     | __main__:process_frame:184 - TURN: stopped
+2026-12-14 19:42:10.934 | INFO     | __main__:process_frame:304 - KEYFRAMES mode=filter: camera_in=2549, sampled=236, kept=128, sent_now=3 (20 KB b64, encode 0.6 ms, old images removed: 1)
+2026-12-14 19:42:10.937 | DEBUG    | pipecat.adapters.llm.services.gemini_adapter:_apply_thought_signatures_to_messages:850 - Thought signatures to apply: 6
+2026-12-14 19:42:10.937 | DEBUG    | pipecat.adapters.llm.services.gemini_adapter:_apply_thought_signatures_to_messages:901 - Applied 6 thought signatures.
+2026-12-14 19:42:10.938 | DEBUG    | pipecat.adapters.llm.services.gemini_adapter:_apply_thought_signatures_to_messages:850 - Thought signatures to apply: 6
+2026-12-14 19:42:10.938 | DEBUG    | pipecat.adapters.llm.services.gemini_adapter:_apply_thought_signatures_to_messages:901 - Applied 6 thought signatures.
+2026-12-14 19:42:10.937 | DEBUG    | pipecat.services.google.llm:_stream_content:580 - GoogleLLMService#0: Generating LLM response [{'parts': [{'text': 'What am I holding?'}], 'role': 'user'}, {'parts': [{'text': "You're holding a white stylus or electronic pen.", 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'What color is it?'}], 'role': 'user'}, {'parts': [{'text': 'It is white.', 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'Am I still holding something?'}], 'role': 'user'}, {'parts': [{'text': "No, you aren't holding anything now.", 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'What object is this?'}], 'role': 'user'}, {'parts': [{'text': 'You are holding a black smartphone.', 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'Is it tough?'}], 'role': 'user'}, {'parts': [{'text': 'Is it a phone all pen?'}], 'role': 'user'}, {'parts': [{'text': "That's a smartphone in a protective case, not a pen.", 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'Did something disappear?'}], 'role': 'user'}, {'parts': [{'text': 'The light switch on the wall disappeared between the first and last frames.', 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'Okay, thank you again.   Did something disappear?'}], 'role': 'user'}, {'parts': [{'text': 'Camera frames, oldest to newest (the last one is the current view):'}, {'inline_data': {'data': '...', 'mime_type': 'image/jpeg'}}, {'inline_data': {'data': '...', 'mime_type': 'image/jpeg'}}, {'inline_data': {'data': '...', 'mime_type': 'image/jpeg'}}], 'role': 'user'}]
+2026-12-14 19:42:11.215 | DEBUG    | __main__:process_frame:197 - VIDEO: 30 frames/s, size=(1280, 720)
+2026-12-14 19:42:12.215 | DEBUG    | __main__:process_frame:197 - VIDEO: 30 frames/s, size=(1280, 720)
+2026-12-14 19:42:13.247 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(1280, 720)
+2026-12-14 19:42:13.474 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_ttfb_metrics:175 - GoogleLLMService#0 TTFB: 2.538s
+2026-12-14 19:42:13.474 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_ttfat_metrics:269 - GoogleLLMService#0 TTFAT: 2.538s (0.000s thinking)
+2026-12-14 19:42:13.489 | INFO     | __main__:process_frame:354 - BOT: 'Nothing seems to have changed between those frames.'
+2026-12-14 19:42:13.489 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_text_aggregation_metrics:387 - KokoroTTSService#0 text aggregation time: 0.009868860244750977
+2026-12-14 19:42:13.490 | DEBUG    | pipecat.services.tts_service:_synthesize_text:2011 - KokoroTTSService#0: Generating TTS [Nothing seems to have changed between those frames.]
+2026-12-14 19:42:14.281 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(1280, 720)
+2026-12-14 19:42:14.524 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_ttfb_metrics:175 - KokoroTTSService#0 TTFB: 1.034s
+2026-12-14 19:42:14.525 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:process_ttfa_metrics:228 - KokoroTTSService#0 TTFA: 1.078s (0.044s leading silence)
+2026-12-14 19:42:14.525 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_processing_metrics:308 - KokoroTTSService#0 processing time: 1.036s
+2026-12-14 19:42:14.525 | DEBUG    | pipecat.services.tts_service:_finish_tts_context:1644 - KokoroTTSService#0 cleaning up TTS context 891fe717-3cd2-4a27-b29f-ca7465b1537d
+2026-12-14 19:42:14.526 | DEBUG    | pipecat.transports.base_output:_bot_started_speaking:768 - Bot started speaking
+2026-12-14 19:42:15.281 | DEBUG    | __main__:process_frame:197 - VIDEO: 30 frames/s, size=(1280, 720)
+2026-12-14 19:42:16.310 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(1280, 720)
+2026-12-14 19:42:16.964 | DEBUG    | pipecat.transports.base_output:_handle_frame:951 - Bot stopped speaking based on TTSStoppedFrame
+2026-12-14 19:42:16.964 | DEBUG    | pipecat.transports.base_output:_bot_stopped_speaking:885 - Bot stopped speaking
+2026-12-14 19:42:17.312 | DEBUG    | __main__:process_frame:197 - VIDEO: 30 frames/s, size=(1280, 720)
+2026-12-14 19:42:18.344 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(1280, 720)
+2026-12-14 19:42:19.375 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(1280, 720)
+2026-12-14 19:42:19.881 | DEBUG    | pipecat.processors.aggregators.llm_response_universal:_on_user_turn_started:1558 - LLMUserAggregator#0: User started speaking (strategy: VADUserTurnStartStrategy#0)
+2026-12-14 19:42:19.881 | DEBUG    | pipecat.processors.frame_processor:broadcast_interruption:1050 - LLMUserAggregator#0: broadcasting interruption
+2026-12-14 19:42:19.882 | INFO     | __main__:process_frame:176 - VAD: speech started
+2026-12-14 19:42:20.379 | DEBUG    | __main__:process_frame:197 - VIDEO: 30 frames/s, size=(1280, 720)
+2026-12-14 19:42:20.761 | INFO     | __main__:process_frame:179 - VAD: speech stopped
+2026-12-14 19:42:20.938 | DEBUG    | pipecat.audio.turn.smart_turn.base_smart_turn:analyze_end_of_turn:167 - End of Turn result: EndOfTurnState.COMPLETE
+2026-12-14 19:42:20.976 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_processing_metrics:308 - WhisperSTTServiceMLX#0 processing time: 0.214s
+2026-12-14 19:42:20.976 | DEBUG    | pipecat.services.whisper.stt:run_stt:642 - Transcription: [ What is this? ]
+2026-12-14 19:42:20.976 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_ttfb_metrics:175 - WhisperSTTServiceMLX#0 TTFB: 0.416s
+2026-12-14 19:42:20.977 | INFO     | __main__:process_frame:342 - STT: ' What is this? '
+2026-12-14 19:42:20.978 | DEBUG    | pipecat.processors.aggregators.llm_response_universal:_on_user_turn_inference_triggered:1606 - LLMUserAggregator#0: User turn inference triggered (strategy: TurnAnalyzerUserTurnStopStrategy#0)
+2026-12-14 19:42:20.978 | DEBUG    | pipecat.processors.aggregators.llm_response_universal:_on_user_turn_stopped:1681 - LLMUserAggregator#0: User stopped speaking (strategy: TurnAnalyzerUserTurnStopStrategy#0)
+2026-12-14 19:42:20.978 | INFO     | __main__:process_frame:184 - TURN: stopped
+2026-12-14 19:42:20.982 | INFO     | __main__:process_frame:304 - KEYFRAMES mode=filter: camera_in=2851, sampled=265, kept=139, sent_now=3 (22 KB b64, encode 1.1 ms, old images removed: 1)
+2026-12-14 19:42:20.984 | DEBUG    | pipecat.adapters.llm.services.gemini_adapter:_apply_thought_signatures_to_messages:850 - Thought signatures to apply: 7
+2026-12-14 19:42:20.984 | DEBUG    | pipecat.adapters.llm.services.gemini_adapter:_apply_thought_signatures_to_messages:901 - Applied 7 thought signatures.
+2026-12-14 19:42:20.984 | DEBUG    | pipecat.adapters.llm.services.gemini_adapter:_apply_thought_signatures_to_messages:850 - Thought signatures to apply: 7
+2026-12-14 19:42:20.984 | DEBUG    | pipecat.adapters.llm.services.gemini_adapter:_apply_thought_signatures_to_messages:901 - Applied 7 thought signatures.
+2026-12-14 19:42:20.984 | DEBUG    | pipecat.services.google.llm:_stream_content:580 - GoogleLLMService#0: Generating LLM response [{'parts': [{'text': 'What am I holding?'}], 'role': 'user'}, {'parts': [{'text': "You're holding a white stylus or electronic pen.", 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'What color is it?'}], 'role': 'user'}, {'parts': [{'text': 'It is white.', 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'Am I still holding something?'}], 'role': 'user'}, {'parts': [{'text': "No, you aren't holding anything now.", 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'What object is this?'}], 'role': 'user'}, {'parts': [{'text': 'You are holding a black smartphone.', 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'Is it tough?'}], 'role': 'user'}, {'parts': [{'text': 'Is it a phone all pen?'}], 'role': 'user'}, {'parts': [{'text': "That's a smartphone in a protective case, not a pen.", 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'Did something disappear?'}], 'role': 'user'}, {'parts': [{'text': 'The light switch on the wall disappeared between the first and last frames.', 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'Okay, thank you again.   Did something disappear?'}], 'role': 'user'}, {'parts': [{'text': 'Nothing seems to have changed between those frames.', 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'What is this?'}], 'role': 'user'}, {'parts': [{'text': 'Camera frames, oldest to newest (the last one is the current view):'}, {'inline_data': {'data': '...', 'mime_type': 'image/jpeg'}}, {'inline_data': {'data': '...', 'mime_type': 'image/jpeg'}}, {'inline_data': {'data': '...', 'mime_type': 'image/jpeg'}}], 'role': 'user'}]
+2026-12-14 19:42:21.411 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(1280, 720)
+2026-12-14 19:42:22.411 | DEBUG    | __main__:process_frame:197 - VIDEO: 30 frames/s, size=(1280, 720)
+2026-12-14 19:42:23.445 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(1280, 720)
+2026-12-14 19:42:24.475 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(1280, 720)
+2026-12-14 19:42:24.838 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_ttfb_metrics:175 - GoogleLLMService#0 TTFB: 3.855s
+2026-12-14 19:42:24.838 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_ttfat_metrics:269 - GoogleLLMService#0 TTFAT: 3.855s (0.000s thinking)
+2026-12-14 19:42:24.851 | INFO     | __main__:process_frame:354 - BOT: 'You are holding a black water bottle.'
+2026-12-14 19:42:24.853 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_text_aggregation_metrics:387 - KokoroTTSService#0 text aggregation time: 0.0001087188720703125
+2026-12-14 19:42:24.853 | DEBUG    | pipecat.services.tts_service:_synthesize_text:2011 - KokoroTTSService#0: Generating TTS [You are holding a black water bottle.]
+2026-12-14 19:42:25.505 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(1280, 720)
+2026-12-14 19:42:25.595 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_ttfb_metrics:175 - KokoroTTSService#0 TTFB: 0.743s
+2026-12-14 19:42:25.596 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:process_ttfa_metrics:228 - KokoroTTSService#0 TTFA: 0.813s (0.070s leading silence)
+2026-12-14 19:42:25.597 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_processing_metrics:308 - KokoroTTSService#0 processing time: 0.745s
+2026-12-14 19:42:25.598 | DEBUG    | pipecat.services.tts_service:_finish_tts_context:1644 - KokoroTTSService#0 cleaning up TTS context 554b6715-3804-4a62-a4d0-c44204525222
+2026-12-14 19:42:25.602 | DEBUG    | pipecat.transports.base_output:_bot_started_speaking:768 - Bot started speaking
+2026-12-14 19:42:26.511 | DEBUG    | __main__:process_frame:197 - VIDEO: 30 frames/s, size=(1280, 720)
+2026-12-14 19:42:27.434 | DEBUG    | pipecat.transports.base_output:_handle_frame:951 - Bot stopped speaking based on TTSStoppedFrame
+2026-12-14 19:42:27.434 | DEBUG    | pipecat.transports.base_output:_bot_stopped_speaking:885 - Bot stopped speaking
+2026-12-14 19:42:27.544 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(1280, 720)
+2026-12-14 19:42:28.561 | DEBUG    | pipecat.processors.aggregators.llm_response_universal:_on_user_turn_started:1558 - LLMUserAggregator#0: User started speaking (strategy: VADUserTurnStartStrategy#0)
+2026-12-14 19:42:28.561 | DEBUG    | pipecat.processors.frame_processor:broadcast_interruption:1050 - LLMUserAggregator#0: broadcasting interruption
+2026-12-14 19:42:28.562 | INFO     | __main__:process_frame:176 - VAD: speech started
+2026-12-14 19:42:28.573 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(1280, 720)
+2026-12-14 19:42:29.605 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(1280, 720)
+2026-12-14 19:42:30.281 | INFO     | __main__:process_frame:179 - VAD: speech stopped
+2026-12-14 19:42:30.384 | DEBUG    | pipecat.audio.turn.smart_turn.base_smart_turn:analyze_end_of_turn:167 - End of Turn result: EndOfTurnState.COMPLETE
+2026-12-14 19:42:30.391 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_processing_metrics:308 - WhisperSTTServiceMLX#0 processing time: 0.110s
+2026-12-14 19:42:30.391 | DEBUG    | pipecat.services.whisper.stt:run_stt:642 - Transcription: [ Is the bottle still there? ]
+2026-12-14 19:42:30.391 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_ttfb_metrics:175 - WhisperSTTServiceMLX#0 TTFB: 0.311s
+2026-12-14 19:42:30.392 | INFO     | __main__:process_frame:342 - STT: ' Is the bottle still there? '
+2026-12-14 19:42:30.393 | DEBUG    | pipecat.processors.aggregators.llm_response_universal:_on_user_turn_inference_triggered:1606 - LLMUserAggregator#0: User turn inference triggered (strategy: TurnAnalyzerUserTurnStopStrategy#0)
+2026-12-14 19:42:30.393 | DEBUG    | pipecat.processors.aggregators.llm_response_universal:_on_user_turn_stopped:1681 - LLMUserAggregator#0: User stopped speaking (strategy: TurnAnalyzerUserTurnStopStrategy#0)
+2026-12-14 19:42:30.397 | INFO     | __main__:process_frame:184 - TURN: stopped
+2026-12-14 19:42:30.403 | INFO     | __main__:process_frame:304 - KEYFRAMES mode=filter: camera_in=3133, sampled=292, kept=149, sent_now=3 (20 KB b64, encode 0.5 ms, old images removed: 1)
+2026-12-14 19:42:30.404 | DEBUG    | pipecat.adapters.llm.services.gemini_adapter:_apply_thought_signatures_to_messages:850 - Thought signatures to apply: 8
+2026-12-14 19:42:30.404 | DEBUG    | pipecat.adapters.llm.services.gemini_adapter:_apply_thought_signatures_to_messages:901 - Applied 8 thought signatures.
+2026-12-14 19:42:30.405 | DEBUG    | pipecat.adapters.llm.services.gemini_adapter:_apply_thought_signatures_to_messages:850 - Thought signatures to apply: 8
+2026-12-14 19:42:30.405 | DEBUG    | pipecat.adapters.llm.services.gemini_adapter:_apply_thought_signatures_to_messages:901 - Applied 8 thought signatures.
+2026-12-14 19:42:30.404 | DEBUG    | pipecat.services.google.llm:_stream_content:580 - GoogleLLMService#0: Generating LLM response [{'parts': [{'text': 'What am I holding?'}], 'role': 'user'}, {'parts': [{'text': "You're holding a white stylus or electronic pen.", 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'What color is it?'}], 'role': 'user'}, {'parts': [{'text': 'It is white.', 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'Am I still holding something?'}], 'role': 'user'}, {'parts': [{'text': "No, you aren't holding anything now.", 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'What object is this?'}], 'role': 'user'}, {'parts': [{'text': 'You are holding a black smartphone.', 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'Is it tough?'}], 'role': 'user'}, {'parts': [{'text': 'Is it a phone all pen?'}], 'role': 'user'}, {'parts': [{'text': "That's a smartphone in a protective case, not a pen.", 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'Did something disappear?'}], 'role': 'user'}, {'parts': [{'text': 'The light switch on the wall disappeared between the first and last frames.', 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'Okay, thank you again.   Did something disappear?'}], 'role': 'user'}, {'parts': [{'text': 'Nothing seems to have changed between those frames.', 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'What is this?'}], 'role': 'user'}, {'parts': [{'text': 'You are holding a black water bottle.', 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'Is the bottle still there?'}], 'role': 'user'}, {'parts': [{'text': 'Camera frames, oldest to newest (the last one is the current view):'}, {'inline_data': {'data': '...', 'mime_type': 'image/jpeg'}}, {'inline_data': {'data': '...', 'mime_type': 'image/jpeg'}}, {'inline_data': {'data': '...', 'mime_type': 'image/jpeg'}}], 'role': 'user'}]
+2026-12-14 19:42:30.636 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(1280, 720)
+2026-12-14 19:42:31.641 | DEBUG    | __main__:process_frame:197 - VIDEO: 30 frames/s, size=(1280, 720)
+2026-12-14 19:42:32.673 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(1280, 720)
+2026-12-14 19:42:33.706 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(1280, 720)
+2026-12-14 19:42:34.706 | DEBUG    | __main__:process_frame:197 - VIDEO: 30 frames/s, size=(1280, 720)
+2026-12-14 19:42:35.738 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(1280, 720)
+2026-12-14 19:42:36.771 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(1280, 720)
+2026-12-14 19:42:37.802 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(1280, 720)
+2026-12-14 19:42:38.804 | DEBUG    | __main__:process_frame:197 - VIDEO: 30 frames/s, size=(1280, 720)
+2026-12-14 19:42:39.836 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(1280, 720)
+2026-12-14 19:42:40.869 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(1280, 720)
+2026-12-14 19:42:41.901 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(1280, 720)
+2026-12-14 19:42:42.902 | DEBUG    | __main__:process_frame:197 - VIDEO: 30 frames/s, size=(1280, 720)
+2026-12-14 19:42:43.934 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(1280, 720)
+2026-12-14 19:42:44.966 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(1280, 720)
+2026-12-14 19:42:45.967 | DEBUG    | __main__:process_frame:197 - VIDEO: 30 frames/s, size=(1280, 720)
+2026-12-14 19:42:46.420 | DEBUG    | pipecat.processors.aggregators.llm_response_universal:_on_user_turn_started:1558 - LLMUserAggregator#0: User started speaking (strategy: VADUserTurnStartStrategy#0)
+2026-12-14 19:42:46.421 | DEBUG    | pipecat.processors.frame_processor:broadcast_interruption:1050 - LLMUserAggregator#0: broadcasting interruption
+2026-12-14 19:42:46.423 | INFO     | __main__:process_frame:176 - VAD: speech started
+2026-12-14 19:42:46.433 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_ttfb_metrics:175 - GoogleLLMService#0 TTFB: 16.029s
+2026-12-14 19:42:46.434 | INFO     | __main__:process_frame:354 - BOT: ''
+2026-12-14 19:42:47.000 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(1280, 720)
+2026-12-14 19:42:48.031 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(1280, 720)
+2026-12-14 19:42:48.440 | INFO     | __main__:process_frame:179 - VAD: speech stopped
+2026-12-14 19:42:48.588 | DEBUG    | pipecat.audio.turn.smart_turn.base_smart_turn:analyze_end_of_turn:167 - End of Turn result: EndOfTurnState.COMPLETE
+2026-12-14 19:42:48.614 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_processing_metrics:308 - WhisperSTTServiceMLX#0 processing time: 0.173s
+2026-12-14 19:42:48.614 | DEBUG    | pipecat.services.whisper.stt:run_stt:642 - Transcription: [ Is the bottle still there? ]
+2026-12-14 19:42:48.615 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_ttfb_metrics:175 - WhisperSTTServiceMLX#0 TTFB: 0.376s
+2026-12-14 19:42:48.617 | INFO     | __main__:process_frame:342 - STT: ' Is the bottle still there? '
+2026-12-14 19:42:48.618 | DEBUG    | pipecat.processors.aggregators.llm_response_universal:_on_user_turn_inference_triggered:1606 - LLMUserAggregator#0: User turn inference triggered (strategy: TurnAnalyzerUserTurnStopStrategy#0)
+2026-12-14 19:42:48.618 | DEBUG    | pipecat.processors.aggregators.llm_response_universal:_on_user_turn_stopped:1681 - LLMUserAggregator#0: User stopped speaking (strategy: TurnAnalyzerUserTurnStopStrategy#0)
+2026-12-14 19:42:48.619 | INFO     | __main__:process_frame:184 - TURN: stopped
+2026-12-14 19:42:48.623 | INFO     | __main__:process_frame:304 - KEYFRAMES mode=filter: camera_in=3680, sampled=343, kept=168, sent_now=3 (20 KB b64, encode 0.6 ms, old images removed: 1)
+2026-12-14 19:42:48.626 | DEBUG    | pipecat.adapters.llm.services.gemini_adapter:_apply_thought_signatures_to_messages:850 - Thought signatures to apply: 8
+2026-12-14 19:42:48.626 | DEBUG    | pipecat.adapters.llm.services.gemini_adapter:_apply_thought_signatures_to_messages:901 - Applied 8 thought signatures.
+2026-12-14 19:42:48.627 | DEBUG    | pipecat.adapters.llm.services.gemini_adapter:_apply_thought_signatures_to_messages:850 - Thought signatures to apply: 8
+2026-12-14 19:42:48.627 | DEBUG    | pipecat.adapters.llm.services.gemini_adapter:_apply_thought_signatures_to_messages:901 - Applied 8 thought signatures.
+2026-12-14 19:42:48.626 | DEBUG    | pipecat.services.google.llm:_stream_content:580 - GoogleLLMService#0: Generating LLM response [{'parts': [{'text': 'What am I holding?'}], 'role': 'user'}, {'parts': [{'text': "You're holding a white stylus or electronic pen.", 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'What color is it?'}], 'role': 'user'}, {'parts': [{'text': 'It is white.', 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'Am I still holding something?'}], 'role': 'user'}, {'parts': [{'text': "No, you aren't holding anything now.", 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'What object is this?'}], 'role': 'user'}, {'parts': [{'text': 'You are holding a black smartphone.', 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'Is it tough?'}], 'role': 'user'}, {'parts': [{'text': 'Is it a phone all pen?'}], 'role': 'user'}, {'parts': [{'text': "That's a smartphone in a protective case, not a pen.", 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'Did something disappear?'}], 'role': 'user'}, {'parts': [{'text': 'The light switch on the wall disappeared between the first and last frames.', 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'Okay, thank you again.   Did something disappear?'}], 'role': 'user'}, {'parts': [{'text': 'Nothing seems to have changed between those frames.', 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'What is this?'}], 'role': 'user'}, {'parts': [{'text': 'You are holding a black water bottle.', 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'Is the bottle still there?'}], 'role': 'user'}, {'parts': [{'text': 'Is the bottle still there?'}], 'role': 'user'}, {'parts': [{'text': 'Camera frames, oldest to newest (the last one is the current view):'}, {'inline_data': {'data': '...', 'mime_type': 'image/jpeg'}}, {'inline_data': {'data': '...', 'mime_type': 'image/jpeg'}}, {'inline_data': {'data': '...', 'mime_type': 'image/jpeg'}}], 'role': 'user'}]
+2026-12-14 19:42:49.031 | DEBUG    | __main__:process_frame:197 - VIDEO: 30 frames/s, size=(1280, 720)
+2026-12-14 19:42:50.032 | DEBUG    | __main__:process_frame:197 - VIDEO: 30 frames/s, size=(1280, 720)
+2026-12-14 19:42:51.064 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(1280, 720)
+2026-12-14 19:42:51.956 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_ttfb_metrics:175 - GoogleLLMService#0 TTFB: 3.331s
+2026-12-14 19:42:51.957 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_ttfat_metrics:269 - GoogleLLMService#0 TTFAT: 3.331s (0.000s thinking)
+2026-12-14 19:42:51.961 | INFO     | __main__:process_frame:354 - BOT: "No, you aren't holding the bottle anymore."
+2026-12-14 19:42:51.962 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_text_aggregation_metrics:387 - KokoroTTSService#0 text aggregation time: 0.00011801719665527344
+2026-12-14 19:42:51.962 | DEBUG    | pipecat.services.tts_service:_synthesize_text:2011 - KokoroTTSService#0: Generating TTS [No, you aren't holding the bottle anymore.]
+2026-12-14 19:42:52.090 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(1280, 720)
+2026-12-14 19:42:52.930 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_ttfb_metrics:175 - KokoroTTSService#0 TTFB: 0.967s
+2026-12-14 19:42:52.931 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:process_ttfa_metrics:228 - KokoroTTSService#0 TTFA: 1.033s (0.066s leading silence)
+2026-12-14 19:42:52.931 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_processing_metrics:308 - KokoroTTSService#0 processing time: 0.969s
+2026-12-14 19:42:52.932 | DEBUG    | pipecat.services.tts_service:_finish_tts_context:1644 - KokoroTTSService#0 cleaning up TTS context 9c134af0-0d96-4fb1-8a13-919b1a666098
+2026-12-14 19:42:52.934 | DEBUG    | pipecat.transports.base_output:_bot_started_speaking:768 - Bot started speaking
+2026-12-14 19:42:53.090 | DEBUG    | __main__:process_frame:197 - VIDEO: 30 frames/s, size=(1280, 720)
+2026-12-14 19:42:54.096 | DEBUG    | __main__:process_frame:197 - VIDEO: 30 frames/s, size=(1280, 720)
+2026-12-14 19:42:55.097 | DEBUG    | __main__:process_frame:197 - VIDEO: 30 frames/s, size=(1280, 720)
+2026-12-14 19:42:55.174 | DEBUG    | pipecat.transports.base_output:_handle_frame:951 - Bot stopped speaking based on TTSStoppedFrame
+2026-12-14 19:42:55.174 | DEBUG    | pipecat.transports.base_output:_bot_stopped_speaking:885 - Bot stopped speaking
+2026-12-14 19:42:56.098 | DEBUG    | __main__:process_frame:197 - VIDEO: 30 frames/s, size=(1280, 720)
+2026-12-14 19:42:56.339 | DEBUG    | pipecat.processors.aggregators.llm_response_universal:_on_user_turn_started:1558 - LLMUserAggregator#0: User started speaking (strategy: VADUserTurnStartStrategy#0)
+2026-12-14 19:42:56.339 | DEBUG    | pipecat.processors.frame_processor:broadcast_interruption:1050 - LLMUserAggregator#0: broadcasting interruption
+2026-12-14 19:42:56.340 | INFO     | __main__:process_frame:176 - VAD: speech started
+2026-12-14 19:42:57.129 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(1280, 720)
+2026-12-14 19:42:58.129 | DEBUG    | __main__:process_frame:197 - VIDEO: 30 frames/s, size=(1280, 720)
+2026-12-14 19:42:58.421 | INFO     | __main__:process_frame:179 - VAD: speech stopped
+2026-12-14 19:42:58.513 | DEBUG    | pipecat.audio.turn.smart_turn.base_smart_turn:analyze_end_of_turn:167 - End of Turn result: EndOfTurnState.COMPLETE
+2026-12-14 19:42:58.576 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_processing_metrics:308 - WhisperSTTServiceMLX#0 processing time: 0.154s
+2026-12-14 19:42:58.576 | DEBUG    | pipecat.services.whisper.stt:run_stt:642 - Transcription: [ How many people are in the picture? ]
+2026-12-14 19:42:58.576 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_ttfb_metrics:175 - WhisperSTTServiceMLX#0 TTFB: 0.356s
+2026-12-14 19:42:58.577 | INFO     | __main__:process_frame:342 - STT: ' How many people are in the picture? '
+2026-12-14 19:42:58.578 | DEBUG    | pipecat.processors.aggregators.llm_response_universal:_on_user_turn_inference_triggered:1606 - LLMUserAggregator#0: User turn inference triggered (strategy: TurnAnalyzerUserTurnStopStrategy#0)
+2026-12-14 19:42:58.578 | DEBUG    | pipecat.processors.aggregators.llm_response_universal:_on_user_turn_stopped:1681 - LLMUserAggregator#0: User stopped speaking (strategy: TurnAnalyzerUserTurnStopStrategy#0)
+2026-12-14 19:42:58.578 | INFO     | __main__:process_frame:184 - TURN: stopped
+2026-12-14 19:42:58.582 | INFO     | __main__:process_frame:304 - KEYFRAMES mode=filter: camera_in=3979, sampled=372, kept=172, sent_now=3 (19 KB b64, encode 1.0 ms, old images removed: 1)
+2026-12-14 19:42:58.585 | DEBUG    | pipecat.adapters.llm.services.gemini_adapter:_apply_thought_signatures_to_messages:850 - Thought signatures to apply: 9
+2026-12-14 19:42:58.585 | DEBUG    | pipecat.adapters.llm.services.gemini_adapter:_apply_thought_signatures_to_messages:901 - Applied 9 thought signatures.
+2026-12-14 19:42:58.585 | DEBUG    | pipecat.adapters.llm.services.gemini_adapter:_apply_thought_signatures_to_messages:850 - Thought signatures to apply: 9
+2026-12-14 19:42:58.585 | DEBUG    | pipecat.adapters.llm.services.gemini_adapter:_apply_thought_signatures_to_messages:901 - Applied 9 thought signatures.
+2026-12-14 19:42:58.585 | DEBUG    | pipecat.services.google.llm:_stream_content:580 - GoogleLLMService#0: Generating LLM response [{'parts': [{'text': 'What am I holding?'}], 'role': 'user'}, {'parts': [{'text': "You're holding a white stylus or electronic pen.", 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'What color is it?'}], 'role': 'user'}, {'parts': [{'text': 'It is white.', 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'Am I still holding something?'}], 'role': 'user'}, {'parts': [{'text': "No, you aren't holding anything now.", 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'What object is this?'}], 'role': 'user'}, {'parts': [{'text': 'You are holding a black smartphone.', 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'Is it tough?'}], 'role': 'user'}, {'parts': [{'text': 'Is it a phone all pen?'}], 'role': 'user'}, {'parts': [{'text': "That's a smartphone in a protective case, not a pen.", 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'Did something disappear?'}], 'role': 'user'}, {'parts': [{'text': 'The light switch on the wall disappeared between the first and last frames.', 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'Okay, thank you again.   Did something disappear?'}], 'role': 'user'}, {'parts': [{'text': 'Nothing seems to have changed between those frames.', 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'What is this?'}], 'role': 'user'}, {'parts': [{'text': 'You are holding a black water bottle.', 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'Is the bottle still there?'}], 'role': 'user'}, {'parts': [{'text': 'Is the bottle still there?'}], 'role': 'user'}, {'parts': [{'text': "No, you aren't holding the bottle anymore.", 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'How many people are in the picture?'}], 'role': 'user'}, {'parts': [{'text': 'Camera frames, oldest to newest (the last one is the current view):'}, {'inline_data': {'data': '...', 'mime_type': 'image/jpeg'}}, {'inline_data': {'data': '...', 'mime_type': 'image/jpeg'}}, {'inline_data': {'data': '...', 'mime_type': 'image/jpeg'}}], 'role': 'user'}]
+2026-12-14 19:42:59.162 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(1280, 720)
+2026-12-14 19:43:00.162 | DEBUG    | __main__:process_frame:197 - VIDEO: 30 frames/s, size=(1280, 720)
+2026-12-14 19:43:01.193 | DEBUG    | __main__:process_frame:197 - VIDEO: 30 frames/s, size=(1280, 720)
+2026-12-14 19:43:02.193 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(1280, 720)
+2026-12-14 19:43:03.195 | DEBUG    | __main__:process_frame:197 - VIDEO: 30 frames/s, size=(1280, 720)
+2026-12-14 19:43:03.545 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_ttfb_metrics:175 - GoogleLLMService#0 TTFB: 4.961s
+2026-12-14 19:43:03.546 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_ttfat_metrics:269 - GoogleLLMService#0 TTFAT: 4.962s (0.000s thinking)
+2026-12-14 19:43:03.550 | INFO     | __main__:process_frame:354 - BOT: 'There is only one person in the picture.'
+2026-12-14 19:43:03.551 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_text_aggregation_metrics:387 - KokoroTTSService#0 text aggregation time: 0.00017189979553222656
+2026-12-14 19:43:03.552 | DEBUG    | pipecat.services.tts_service:_synthesize_text:2011 - KokoroTTSService#0: Generating TTS [There is only one person in the picture.]
+WARNING:phonemizer:words count mismatch on 100.0% of the lines (1/1)
+2026-12-14 19:43:04.228 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(1280, 720)
+2026-12-14 19:43:04.424 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_ttfb_metrics:175 - KokoroTTSService#0 TTFB: 0.872s
+2026-12-14 19:43:04.425 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:process_ttfa_metrics:228 - KokoroTTSService#0 TTFA: 0.929s (0.057s leading silence)
+2026-12-14 19:43:04.425 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_processing_metrics:308 - KokoroTTSService#0 processing time: 0.873s
+2026-12-14 19:43:04.425 | DEBUG    | pipecat.services.tts_service:_finish_tts_context:1644 - KokoroTTSService#0 cleaning up TTS context 5ea5a22c-baa0-434a-849d-3ad4e3b900b6
+2026-12-14 19:43:04.426 | DEBUG    | pipecat.transports.base_output:_bot_started_speaking:768 - Bot started speaking
+2026-12-14 19:43:05.261 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(1280, 720)
+2026-12-14 19:43:06.291 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(1280, 720)
+2026-12-14 19:43:06.464 | DEBUG    | pipecat.transports.base_output:_handle_frame:951 - Bot stopped speaking based on TTSStoppedFrame
+2026-12-14 19:43:06.464 | DEBUG    | pipecat.transports.base_output:_bot_stopped_speaking:885 - Bot stopped speaking
+2026-12-14 19:43:07.295 | DEBUG    | __main__:process_frame:197 - VIDEO: 30 frames/s, size=(1280, 720)
+2026-12-14 19:43:08.296 | DEBUG    | __main__:process_frame:197 - VIDEO: 30 frames/s, size=(1280, 720)
+2026-12-14 19:43:09.326 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(1280, 720)
+2026-12-14 19:43:09.558 | DEBUG    | pipecat.processors.aggregators.llm_response_universal:_on_user_turn_started:1558 - LLMUserAggregator#0: User started speaking (strategy: VADUserTurnStartStrategy#0)
+2026-12-14 19:43:09.558 | DEBUG    | pipecat.processors.frame_processor:broadcast_interruption:1050 - LLMUserAggregator#0: broadcasting interruption
+2026-12-14 19:43:09.559 | INFO     | __main__:process_frame:176 - VAD: speech started
+2026-12-14 19:43:10.358 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(1280, 720)
+2026-12-14 19:43:10.960 | INFO     | __main__:process_frame:179 - VAD: speech stopped
+2026-12-14 19:43:11.093 | DEBUG    | pipecat.audio.turn.smart_turn.base_smart_turn:analyze_end_of_turn:167 - End of Turn result: EndOfTurnState.COMPLETE
+2026-12-14 19:43:11.134 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_processing_metrics:308 - WhisperSTTServiceMLX#0 processing time: 0.173s
+2026-12-14 19:43:11.134 | DEBUG    | pipecat.services.whisper.stt:run_stt:642 - Transcription: [ What did I just do? ]
+2026-12-14 19:43:11.134 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_ttfb_metrics:175 - WhisperSTTServiceMLX#0 TTFB: 0.375s
+2026-12-14 19:43:11.136 | INFO     | __main__:process_frame:342 - STT: ' What did I just do? '
+2026-12-14 19:43:11.137 | DEBUG    | pipecat.processors.aggregators.llm_response_universal:_on_user_turn_inference_triggered:1606 - LLMUserAggregator#0: User turn inference triggered (strategy: TurnAnalyzerUserTurnStopStrategy#0)
+2026-12-14 19:43:11.137 | DEBUG    | pipecat.processors.aggregators.llm_response_universal:_on_user_turn_stopped:1681 - LLMUserAggregator#0: User stopped speaking (strategy: TurnAnalyzerUserTurnStopStrategy#0)
+2026-12-14 19:43:11.137 | INFO     | __main__:process_frame:184 - TURN: stopped
+2026-12-14 19:43:11.141 | INFO     | __main__:process_frame:304 - KEYFRAMES mode=filter: camera_in=4356, sampled=407, kept=189, sent_now=3 (20 KB b64, encode 0.5 ms, old images removed: 1)
+2026-12-14 19:43:11.142 | DEBUG    | pipecat.adapters.llm.services.gemini_adapter:_apply_thought_signatures_to_messages:850 - Thought signatures to apply: 10
+2026-12-14 19:43:11.142 | DEBUG    | pipecat.adapters.llm.services.gemini_adapter:_apply_thought_signatures_to_messages:901 - Applied 10 thought signatures.
+2026-12-14 19:43:11.143 | DEBUG    | pipecat.adapters.llm.services.gemini_adapter:_apply_thought_signatures_to_messages:850 - Thought signatures to apply: 10
+2026-12-14 19:43:11.143 | DEBUG    | pipecat.adapters.llm.services.gemini_adapter:_apply_thought_signatures_to_messages:901 - Applied 10 thought signatures.
+2026-12-14 19:43:11.142 | DEBUG    | pipecat.services.google.llm:_stream_content:580 - GoogleLLMService#0: Generating LLM response [{'parts': [{'text': 'What am I holding?'}], 'role': 'user'}, {'parts': [{'text': "You're holding a white stylus or electronic pen.", 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'What color is it?'}], 'role': 'user'}, {'parts': [{'text': 'It is white.', 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'Am I still holding something?'}], 'role': 'user'}, {'parts': [{'text': "No, you aren't holding anything now.", 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'What object is this?'}], 'role': 'user'}, {'parts': [{'text': 'You are holding a black smartphone.', 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'Is it tough?'}], 'role': 'user'}, {'parts': [{'text': 'Is it a phone all pen?'}], 'role': 'user'}, {'parts': [{'text': "That's a smartphone in a protective case, not a pen.", 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'Did something disappear?'}], 'role': 'user'}, {'parts': [{'text': 'The light switch on the wall disappeared between the first and last frames.', 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'Okay, thank you again.   Did something disappear?'}], 'role': 'user'}, {'parts': [{'text': 'Nothing seems to have changed between those frames.', 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'What is this?'}], 'role': 'user'}, {'parts': [{'text': 'You are holding a black water bottle.', 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'Is the bottle still there?'}], 'role': 'user'}, {'parts': [{'text': 'Is the bottle still there?'}], 'role': 'user'}, {'parts': [{'text': "No, you aren't holding the bottle anymore.", 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'How many people are in the picture?'}], 'role': 'user'}, {'parts': [{'text': 'There is only one person in the picture.', 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'What did I just do?'}], 'role': 'user'}, {'parts': [{'text': 'Camera frames, oldest to newest (the last one is the current view):'}, {'inline_data': {'data': '...', 'mime_type': 'image/jpeg'}}, {'inline_data': {'data': '...', 'mime_type': 'image/jpeg'}}, {'inline_data': {'data': '...', 'mime_type': 'image/jpeg'}}], 'role': 'user'}]
+2026-12-14 19:43:11.390 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(1280, 720)
+2026-12-14 19:43:12.393 | DEBUG    | __main__:process_frame:197 - VIDEO: 30 frames/s, size=(1280, 720)
+2026-12-14 19:43:13.425 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(1280, 720)
+2026-12-14 19:43:14.333 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_ttfb_metrics:175 - GoogleLLMService#0 TTFB: 3.191s
+2026-12-14 19:43:14.333 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_ttfat_metrics:269 - GoogleLLMService#0 TTFAT: 3.192s (0.000s thinking)
+2026-12-14 19:43:14.336 | INFO     | __main__:process_frame:354 - BOT: 'You blinked and adjusted your expression.'
+2026-12-14 19:43:14.337 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_text_aggregation_metrics:387 - KokoroTTSService#0 text aggregation time: 9.393692016601562e-05
+2026-12-14 19:43:14.337 | DEBUG    | pipecat.services.tts_service:_synthesize_text:2011 - KokoroTTSService#0: Generating TTS [You blinked and adjusted your expression.]
+2026-12-14 19:43:14.450 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(1280, 720)
+2026-12-14 19:43:15.109 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_ttfb_metrics:175 - KokoroTTSService#0 TTFB: 0.773s
+2026-12-14 19:43:15.112 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:process_ttfa_metrics:228 - KokoroTTSService#0 TTFA: 0.816s (0.043s leading silence)
+2026-12-14 19:43:15.112 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_processing_metrics:308 - KokoroTTSService#0 processing time: 0.776s
+2026-12-14 19:43:15.113 | DEBUG    | pipecat.services.tts_service:_finish_tts_context:1644 - KokoroTTSService#0 cleaning up TTS context 8bb5047e-4c8e-4289-ba1a-7fe1224f9b43
+2026-12-14 19:43:15.118 | DEBUG    | pipecat.transports.base_output:_bot_started_speaking:768 - Bot started speaking
+2026-12-14 19:43:15.484 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(1280, 720)
+2026-12-14 19:43:16.489 | DEBUG    | __main__:process_frame:197 - VIDEO: 30 frames/s, size=(1280, 720)
+2026-12-14 19:43:17.273 | DEBUG    | pipecat.transports.base_output:_handle_frame:951 - Bot stopped speaking based on TTSStoppedFrame
+2026-12-14 19:43:17.273 | DEBUG    | pipecat.transports.base_output:_bot_stopped_speaking:885 - Bot stopped speaking
+2026-12-14 19:43:17.489 | DEBUG    | __main__:process_frame:197 - VIDEO: 30 frames/s, size=(1280, 720)
+2026-12-14 19:43:18.523 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(1280, 720)
+2026-12-14 19:43:18.859 | DEBUG    | pipecat.processors.aggregators.llm_response_universal:_on_user_turn_started:1558 - LLMUserAggregator#0: User started speaking (strategy: VADUserTurnStartStrategy#0)
+2026-12-14 19:43:18.859 | DEBUG    | pipecat.processors.frame_processor:broadcast_interruption:1050 - LLMUserAggregator#0: broadcasting interruption
+2026-12-14 19:43:18.860 | INFO     | __main__:process_frame:176 - VAD: speech started
+2026-12-14 19:43:19.552 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(1280, 720)
+2026-12-14 19:43:20.587 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(1280, 720)
+2026-12-14 19:43:20.620 | INFO     | __main__:process_frame:179 - VAD: speech stopped
+2026-12-14 19:43:20.737 | DEBUG    | pipecat.audio.turn.smart_turn.base_smart_turn:analyze_end_of_turn:167 - End of Turn result: EndOfTurnState.INCOMPLETE
+2026-12-14 19:43:20.853 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_processing_metrics:308 - WhisperSTTServiceMLX#0 processing time: 0.233s
+2026-12-14 19:43:20.853 | DEBUG    | pipecat.services.whisper.stt:run_stt:642 - Transcription: [ What did I just do? ]
+2026-12-14 19:43:20.853 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_ttfb_metrics:175 - WhisperSTTServiceMLX#0 TTFB: 0.434s
+2026-12-14 19:43:20.854 | INFO     | __main__:process_frame:342 - STT: ' What did I just do? '
+2026-12-14 19:43:21.619 | DEBUG    | pipecat.audio.turn.smart_turn.base_smart_turn:append_audio:134 - End of Turn complete due to stop_secs. Silence in ms: 1000.0
+2026-12-14 19:43:21.619 | DEBUG    | pipecat.audio.turn.smart_turn.base_smart_turn:analyze_end_of_turn:167 - End of Turn result: EndOfTurnState.INCOMPLETE
+2026-12-14 19:43:21.619 | DEBUG    | pipecat.processors.aggregators.llm_response_universal:_on_user_turn_inference_triggered:1606 - LLMUserAggregator#0: User turn inference triggered (strategy: TurnAnalyzerUserTurnStopStrategy#0)
+2026-12-14 19:43:21.620 | DEBUG    | pipecat.processors.aggregators.llm_response_universal:_on_user_turn_stopped:1681 - LLMUserAggregator#0: User stopped speaking (strategy: TurnAnalyzerUserTurnStopStrategy#0)
+2026-12-14 19:43:21.621 | INFO     | __main__:process_frame:184 - TURN: stopped
+2026-12-14 19:43:21.623 | INFO     | __main__:process_frame:304 - KEYFRAMES mode=filter: camera_in=4670, sampled=437, kept=205, sent_now=3 (19 KB b64, encode 0.9 ms, old images removed: 1)
+2026-12-14 19:43:21.623 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(1280, 720)
+2026-12-14 19:43:21.625 | DEBUG    | pipecat.adapters.llm.services.gemini_adapter:_apply_thought_signatures_to_messages:850 - Thought signatures to apply: 11
+2026-12-14 19:43:21.625 | DEBUG    | pipecat.adapters.llm.services.gemini_adapter:_apply_thought_signatures_to_messages:901 - Applied 11 thought signatures.
+2026-12-14 19:43:21.625 | DEBUG    | pipecat.adapters.llm.services.gemini_adapter:_apply_thought_signatures_to_messages:850 - Thought signatures to apply: 11
+2026-12-14 19:43:21.626 | DEBUG    | pipecat.adapters.llm.services.gemini_adapter:_apply_thought_signatures_to_messages:901 - Applied 11 thought signatures.
+2026-12-14 19:43:21.625 | DEBUG    | pipecat.services.google.llm:_stream_content:580 - GoogleLLMService#0: Generating LLM response [{'parts': [{'text': 'What am I holding?'}], 'role': 'user'}, {'parts': [{'text': "You're holding a white stylus or electronic pen.", 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'What color is it?'}], 'role': 'user'}, {'parts': [{'text': 'It is white.', 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'Am I still holding something?'}], 'role': 'user'}, {'parts': [{'text': "No, you aren't holding anything now.", 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'What object is this?'}], 'role': 'user'}, {'parts': [{'text': 'You are holding a black smartphone.', 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'Is it tough?'}], 'role': 'user'}, {'parts': [{'text': 'Is it a phone all pen?'}], 'role': 'user'}, {'parts': [{'text': "That's a smartphone in a protective case, not a pen.", 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'Did something disappear?'}], 'role': 'user'}, {'parts': [{'text': 'The light switch on the wall disappeared between the first and last frames.', 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'Okay, thank you again.   Did something disappear?'}], 'role': 'user'}, {'parts': [{'text': 'Nothing seems to have changed between those frames.', 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'What is this?'}], 'role': 'user'}, {'parts': [{'text': 'You are holding a black water bottle.', 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'Is the bottle still there?'}], 'role': 'user'}, {'parts': [{'text': 'Is the bottle still there?'}], 'role': 'user'}, {'parts': [{'text': "No, you aren't holding the bottle anymore.", 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'How many people are in the picture?'}], 'role': 'user'}, {'parts': [{'text': 'There is only one person in the picture.', 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'What did I just do?'}], 'role': 'user'}, {'parts': [{'text': 'You blinked and adjusted your expression.', 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'What did I just do?'}], 'role': 'user'}, {'parts': [{'text': 'Camera frames, oldest to newest (the last one is the current view):'}, {'inline_data': {'data': '...', 'mime_type': 'image/jpeg'}}, {'inline_data': {'data': '...', 'mime_type': 'image/jpeg'}}, {'inline_data': {'data': '...', 'mime_type': 'image/jpeg'}}], 'role': 'user'}]
+2026-12-14 19:43:22.651 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(1280, 720)
+2026-12-14 19:43:23.684 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(1280, 720)
+2026-12-14 19:43:24.685 | DEBUG    | __main__:process_frame:197 - VIDEO: 30 frames/s, size=(1280, 720)
+2026-12-14 19:43:25.351 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_ttfb_metrics:175 - GoogleLLMService#0 TTFB: 3.727s
+2026-12-14 19:43:25.351 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_ttfat_metrics:269 - GoogleLLMService#0 TTFAT: 3.728s (0.000s thinking)
+2026-12-14 19:43:25.352 | INFO     | __main__:process_frame:354 - BOT: 'You waved your hand in front of the camera.'
+2026-12-14 19:43:25.353 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_text_aggregation_metrics:387 - KokoroTTSService#0 text aggregation time: 0.0001270771026611328
+2026-12-14 19:43:25.353 | DEBUG    | pipecat.services.tts_service:_synthesize_text:2011 - KokoroTTSService#0: Generating TTS [You waved your hand in front of the camera.]
+WARNING:phonemizer:words count mismatch on 100.0% of the lines (1/1)
+2026-12-14 19:43:25.715 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(1280, 720)
+2026-12-14 19:43:26.259 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_ttfb_metrics:175 - KokoroTTSService#0 TTFB: 0.906s
+2026-12-14 19:43:26.260 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:process_ttfa_metrics:228 - KokoroTTSService#0 TTFA: 0.964s (0.058s leading silence)
+2026-12-14 19:43:26.260 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_processing_metrics:308 - KokoroTTSService#0 processing time: 0.907s
+2026-12-14 19:43:26.261 | DEBUG    | pipecat.services.tts_service:_finish_tts_context:1644 - KokoroTTSService#0 cleaning up TTS context 5033ef27-b8a8-47c3-be77-f2e8f9158687
+2026-12-14 19:43:26.261 | DEBUG    | pipecat.transports.base_output:_bot_started_speaking:768 - Bot started speaking
+2026-12-14 19:43:26.715 | DEBUG    | __main__:process_frame:197 - VIDEO: 30 frames/s, size=(1280, 720)
+2026-12-14 19:43:27.748 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(1280, 720)
+2026-12-14 19:43:28.374 | DEBUG    | pipecat.transports.base_output:_handle_frame:951 - Bot stopped speaking based on TTSStoppedFrame
+2026-12-14 19:43:28.374 | DEBUG    | pipecat.transports.base_output:_bot_stopped_speaking:885 - Bot stopped speaking
+2026-12-14 19:43:28.751 | DEBUG    | __main__:process_frame:197 - VIDEO: 30 frames/s, size=(1280, 720)
+2026-12-14 19:43:29.785 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(1280, 720)
+2026-12-14 19:43:30.000 | DEBUG    | pipecat.processors.aggregators.llm_response_universal:_on_user_turn_started:1558 - LLMUserAggregator#0: User started speaking (strategy: VADUserTurnStartStrategy#0)
+2026-12-14 19:43:30.000 | DEBUG    | pipecat.processors.frame_processor:broadcast_interruption:1050 - LLMUserAggregator#0: broadcasting interruption
+2026-12-14 19:43:30.001 | INFO     | __main__:process_frame:176 - VAD: speech started
+2026-12-14 19:43:30.814 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(1280, 720)
+2026-12-14 19:43:31.816 | DEBUG    | __main__:process_frame:197 - VIDEO: 30 frames/s, size=(1280, 720)
+2026-12-14 19:43:31.860 | INFO     | __main__:process_frame:179 - VAD: speech stopped
+2026-12-14 19:43:31.983 | DEBUG    | pipecat.audio.turn.smart_turn.base_smart_turn:analyze_end_of_turn:167 - End of Turn result: EndOfTurnState.COMPLETE
+2026-12-14 19:43:32.023 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_processing_metrics:308 - WhisperSTTServiceMLX#0 processing time: 0.162s
+2026-12-14 19:43:32.023 | DEBUG    | pipecat.services.whisper.stt:run_stt:642 - Transcription: [ What color is my shirt? ]
+2026-12-14 19:43:32.023 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_ttfb_metrics:175 - WhisperSTTServiceMLX#0 TTFB: 0.364s
+2026-12-14 19:43:32.024 | INFO     | __main__:process_frame:342 - STT: ' What color is my shirt? '
+2026-12-14 19:43:32.025 | DEBUG    | pipecat.processors.aggregators.llm_response_universal:_on_user_turn_inference_triggered:1606 - LLMUserAggregator#0: User turn inference triggered (strategy: TurnAnalyzerUserTurnStopStrategy#0)
+2026-12-14 19:43:32.025 | DEBUG    | pipecat.processors.aggregators.llm_response_universal:_on_user_turn_stopped:1681 - LLMUserAggregator#0: User stopped speaking (strategy: TurnAnalyzerUserTurnStopStrategy#0)
+2026-12-14 19:43:32.025 | INFO     | __main__:process_frame:184 - TURN: stopped
+2026-12-14 19:43:32.028 | INFO     | __main__:process_frame:304 - KEYFRAMES mode=filter: camera_in=4983, sampled=467, kept=217, sent_now=3 (19 KB b64, encode 0.6 ms, old images removed: 1)
+2026-12-14 19:43:32.030 | DEBUG    | pipecat.adapters.llm.services.gemini_adapter:_apply_thought_signatures_to_messages:850 - Thought signatures to apply: 12
+2026-12-14 19:43:32.030 | DEBUG    | pipecat.adapters.llm.services.gemini_adapter:_apply_thought_signatures_to_messages:901 - Applied 12 thought signatures.
+2026-12-14 19:43:32.030 | DEBUG    | pipecat.adapters.llm.services.gemini_adapter:_apply_thought_signatures_to_messages:850 - Thought signatures to apply: 12
+2026-12-14 19:43:32.030 | DEBUG    | pipecat.adapters.llm.services.gemini_adapter:_apply_thought_signatures_to_messages:901 - Applied 12 thought signatures.
+2026-12-14 19:43:32.030 | DEBUG    | pipecat.services.google.llm:_stream_content:580 - GoogleLLMService#0: Generating LLM response [{'parts': [{'text': 'What am I holding?'}], 'role': 'user'}, {'parts': [{'text': "You're holding a white stylus or electronic pen.", 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'What color is it?'}], 'role': 'user'}, {'parts': [{'text': 'It is white.', 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'Am I still holding something?'}], 'role': 'user'}, {'parts': [{'text': "No, you aren't holding anything now.", 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'What object is this?'}], 'role': 'user'}, {'parts': [{'text': 'You are holding a black smartphone.', 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'Is it tough?'}], 'role': 'user'}, {'parts': [{'text': 'Is it a phone all pen?'}], 'role': 'user'}, {'parts': [{'text': "That's a smartphone in a protective case, not a pen.", 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'Did something disappear?'}], 'role': 'user'}, {'parts': [{'text': 'The light switch on the wall disappeared between the first and last frames.', 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'Okay, thank you again.   Did something disappear?'}], 'role': 'user'}, {'parts': [{'text': 'Nothing seems to have changed between those frames.', 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'What is this?'}], 'role': 'user'}, {'parts': [{'text': 'You are holding a black water bottle.', 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'Is the bottle still there?'}], 'role': 'user'}, {'parts': [{'text': 'Is the bottle still there?'}], 'role': 'user'}, {'parts': [{'text': "No, you aren't holding the bottle anymore.", 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'How many people are in the picture?'}], 'role': 'user'}, {'parts': [{'text': 'There is only one person in the picture.', 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'What did I just do?'}], 'role': 'user'}, {'parts': [{'text': 'You blinked and adjusted your expression.', 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'What did I just do?'}], 'role': 'user'}, {'parts': [{'text': 'You waved your hand in front of the camera.', 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'What color is my shirt?'}], 'role': 'user'}, {'parts': [{'text': 'Camera frames, oldest to newest (the last one is the current view):'}, {'inline_data': {'data': '...', 'mime_type': 'image/jpeg'}}, {'inline_data': {'data': '...', 'mime_type': 'image/jpeg'}}, {'inline_data': {'data': '...', 'mime_type': 'image/jpeg'}}], 'role': 'user'}]
+2026-12-14 19:43:32.817 | DEBUG    | __main__:process_frame:197 - VIDEO: 30 frames/s, size=(1280, 720)
+2026-12-14 19:43:33.847 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(1280, 720)
+2026-12-14 19:43:34.878 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(1280, 720)
+2026-12-14 19:43:35.089 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_ttfb_metrics:175 - GoogleLLMService#0 TTFB: 3.060s
+2026-12-14 19:43:35.089 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_ttfat_metrics:269 - GoogleLLMService#0 TTFAT: 3.060s (0.000s thinking)
+2026-12-14 19:43:35.101 | INFO     | __main__:process_frame:354 - BOT: 'Your shirt is beige.'
+2026-12-14 19:43:35.101 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_text_aggregation_metrics:387 - KokoroTTSService#0 text aggregation time: 0.011077880859375
+2026-12-14 19:43:35.102 | DEBUG    | pipecat.services.tts_service:_synthesize_text:2011 - KokoroTTSService#0: Generating TTS [Your shirt is beige.]
+2026-12-14 19:43:35.684 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_ttfb_metrics:175 - KokoroTTSService#0 TTFB: 0.582s
+2026-12-14 19:43:35.685 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:process_ttfa_metrics:228 - KokoroTTSService#0 TTFA: 0.618s (0.036s leading silence)
+2026-12-14 19:43:35.686 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_processing_metrics:308 - KokoroTTSService#0 processing time: 0.584s
+2026-12-14 19:43:35.686 | DEBUG    | pipecat.services.tts_service:_finish_tts_context:1644 - KokoroTTSService#0 cleaning up TTS context 6b40fa47-d487-4149-9eda-35e34b223fab
+2026-12-14 19:43:35.687 | DEBUG    | pipecat.transports.base_output:_bot_started_speaking:768 - Bot started speaking
+2026-12-14 19:43:35.909 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(1280, 720)
+2026-12-14 19:43:36.911 | DEBUG    | __main__:process_frame:197 - VIDEO: 30 frames/s, size=(1280, 720)
+2026-12-14 19:43:36.923 | DEBUG    | pipecat.transports.base_output:_handle_frame:951 - Bot stopped speaking based on TTSStoppedFrame
+2026-12-14 19:43:36.924 | DEBUG    | pipecat.transports.base_output:_bot_stopped_speaking:885 - Bot stopped speaking
+2026-12-14 19:43:37.942 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(1280, 720)
+2026-12-14 19:43:38.944 | DEBUG    | __main__:process_frame:197 - VIDEO: 30 frames/s, size=(1280, 720)
+2026-12-14 19:43:38.960 | DEBUG    | pipecat.processors.aggregators.llm_response_universal:_on_user_turn_started:1558 - LLMUserAggregator#0: User started speaking (strategy: VADUserTurnStartStrategy#0)
+2026-12-14 19:43:38.960 | DEBUG    | pipecat.processors.frame_processor:broadcast_interruption:1050 - LLMUserAggregator#0: broadcasting interruption
+2026-12-14 19:43:38.961 | INFO     | __main__:process_frame:176 - VAD: speech started
+2026-12-14 19:43:39.947 | DEBUG    | __main__:process_frame:197 - VIDEO: 30 frames/s, size=(1280, 720)
+2026-12-14 19:43:40.880 | INFO     | __main__:process_frame:179 - VAD: speech stopped
+2026-12-14 19:43:40.991 | DEBUG    | pipecat.audio.turn.smart_turn.base_smart_turn:analyze_end_of_turn:167 - End of Turn result: EndOfTurnState.COMPLETE
+2026-12-14 19:43:40.992 | DEBUG    | __main__:process_frame:197 - VIDEO: 29 frames/s, size=(1280, 720)
+2026-12-14 19:43:41.039 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_processing_metrics:308 - WhisperSTTServiceMLX#0 processing time: 0.158s
+2026-12-14 19:43:41.040 | DEBUG    | pipecat.services.whisper.stt:run_stt:642 - Transcription: [ Is the Dhum Bright or Dark? ]
+2026-12-14 19:43:41.040 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_ttfb_metrics:175 - WhisperSTTServiceMLX#0 TTFB: 0.361s
+2026-12-14 19:43:41.042 | INFO     | __main__:process_frame:342 - STT: ' Is the Dhum Bright or Dark? '
+2026-12-14 19:43:41.043 | DEBUG    | pipecat.processors.aggregators.llm_response_universal:_on_user_turn_inference_triggered:1606 - LLMUserAggregator#0: User turn inference triggered (strategy: TurnAnalyzerUserTurnStopStrategy#0)
+2026-12-14 19:43:41.043 | DEBUG    | pipecat.processors.aggregators.llm_response_universal:_on_user_turn_stopped:1681 - LLMUserAggregator#0: User stopped speaking (strategy: TurnAnalyzerUserTurnStopStrategy#0)
+2026-12-14 19:43:41.044 | INFO     | __main__:process_frame:184 - TURN: stopped
+2026-12-14 19:43:41.048 | INFO     | __main__:process_frame:304 - KEYFRAMES mode=filter: camera_in=5254, sampled=492, kept=222, sent_now=3 (19 KB b64, encode 1.0 ms, old images removed: 1)
+2026-12-14 19:43:41.053 | DEBUG    | pipecat.adapters.llm.services.gemini_adapter:_apply_thought_signatures_to_messages:850 - Thought signatures to apply: 13
+2026-12-14 19:43:41.053 | DEBUG    | pipecat.adapters.llm.services.gemini_adapter:_apply_thought_signatures_to_messages:901 - Applied 13 thought signatures.
+2026-12-14 19:43:41.054 | DEBUG    | pipecat.adapters.llm.services.gemini_adapter:_apply_thought_signatures_to_messages:850 - Thought signatures to apply: 13
+2026-12-14 19:43:41.054 | DEBUG    | pipecat.adapters.llm.services.gemini_adapter:_apply_thought_signatures_to_messages:901 - Applied 13 thought signatures.
+2026-12-14 19:43:41.053 | DEBUG    | pipecat.services.google.llm:_stream_content:580 - GoogleLLMService#0: Generating LLM response [{'parts': [{'text': 'What am I holding?'}], 'role': 'user'}, {'parts': [{'text': "You're holding a white stylus or electronic pen.", 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'What color is it?'}], 'role': 'user'}, {'parts': [{'text': 'It is white.', 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'Am I still holding something?'}], 'role': 'user'}, {'parts': [{'text': "No, you aren't holding anything now.", 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'What object is this?'}], 'role': 'user'}, {'parts': [{'text': 'You are holding a black smartphone.', 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'Is it tough?'}], 'role': 'user'}, {'parts': [{'text': 'Is it a phone all pen?'}], 'role': 'user'}, {'parts': [{'text': "That's a smartphone in a protective case, not a pen.", 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'Did something disappear?'}], 'role': 'user'}, {'parts': [{'text': 'The light switch on the wall disappeared between the first and last frames.', 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'Okay, thank you again.   Did something disappear?'}], 'role': 'user'}, {'parts': [{'text': 'Nothing seems to have changed between those frames.', 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'What is this?'}], 'role': 'user'}, {'parts': [{'text': 'You are holding a black water bottle.', 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'Is the bottle still there?'}], 'role': 'user'}, {'parts': [{'text': 'Is the bottle still there?'}], 'role': 'user'}, {'parts': [{'text': "No, you aren't holding the bottle anymore.", 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'How many people are in the picture?'}], 'role': 'user'}, {'parts': [{'text': 'There is only one person in the picture.', 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'What did I just do?'}], 'role': 'user'}, {'parts': [{'text': 'You blinked and adjusted your expression.', 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'What did I just do?'}], 'role': 'user'}, {'parts': [{'text': 'You waved your hand in front of the camera.', 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'What color is my shirt?'}], 'role': 'user'}, {'parts': [{'text': 'Your shirt is beige.', 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'Is the Dhum Bright or Dark?'}], 'role': 'user'}, {'parts': [{'text': 'Camera frames, oldest to newest (the last one is the current view):'}, {'inline_data': {'data': '...', 'mime_type': 'image/jpeg'}}, {'inline_data': {'data': '...', 'mime_type': 'image/jpeg'}}, {'inline_data': {'data': '...', 'mime_type': 'image/jpeg'}}], 'role': 'user'}]
+2026-12-14 19:43:42.010 | DEBUG    | __main__:process_frame:197 - VIDEO: 33 frames/s, size=(1280, 720)
+2026-12-14 19:43:43.012 | DEBUG    | __main__:process_frame:197 - VIDEO: 30 frames/s, size=(1280, 720)
+2026-12-14 19:43:44.044 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(1280, 720)
+2026-12-14 19:43:44.093 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_ttfb_metrics:175 - GoogleLLMService#0 TTFB: 3.042s
+2026-12-14 19:43:44.093 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_ttfat_metrics:269 - GoogleLLMService#0 TTFAT: 3.042s (0.000s thinking)
+2026-12-14 19:43:44.098 | INFO     | __main__:process_frame:354 - BOT: 'The room is reasonably bright, lit by indoor lighting.'
+2026-12-14 19:43:44.100 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_text_aggregation_metrics:387 - KokoroTTSService#0 text aggregation time: 0.0003178119659423828
+2026-12-14 19:43:44.100 | DEBUG    | pipecat.services.tts_service:_synthesize_text:2011 - KokoroTTSService#0: Generating TTS [The room is reasonably bright, lit by indoor lighting.]
+2026-12-14 19:43:45.079 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(1280, 720)
+2026-12-14 19:43:45.251 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_ttfb_metrics:175 - KokoroTTSService#0 TTFB: 1.150s
+2026-12-14 19:43:45.252 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:process_ttfa_metrics:228 - KokoroTTSService#0 TTFA: 1.195s (0.045s leading silence)
+2026-12-14 19:43:45.252 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_processing_metrics:308 - KokoroTTSService#0 processing time: 1.152s
+2026-12-14 19:43:45.253 | DEBUG    | pipecat.services.tts_service:_finish_tts_context:1644 - KokoroTTSService#0 cleaning up TTS context 350bc461-2118-4bee-80b6-69a55ed8f462
+2026-12-14 19:43:45.255 | DEBUG    | pipecat.transports.base_output:_bot_started_speaking:768 - Bot started speaking
+2026-12-14 19:43:46.109 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(1280, 720)
+2026-12-14 19:43:47.144 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(1280, 720)
+2026-12-14 19:43:48.175 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(1280, 720)
+2026-12-14 19:43:48.334 | DEBUG    | pipecat.transports.base_output:_handle_frame:951 - Bot stopped speaking based on TTSStoppedFrame
+2026-12-14 19:43:48.334 | DEBUG    | pipecat.transports.base_output:_bot_stopped_speaking:885 - Bot stopped speaking
+2026-12-14 19:43:49.206 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(1280, 720)
+2026-12-14 19:43:50.237 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(1280, 720)
+2026-12-14 19:43:51.157 | DEBUG    | pipecat.processors.aggregators.llm_response_universal:_on_user_turn_started:1558 - LLMUserAggregator#0: User started speaking (strategy: VADUserTurnStartStrategy#0)
+2026-12-14 19:43:51.157 | DEBUG    | pipecat.processors.frame_processor:broadcast_interruption:1050 - LLMUserAggregator#0: broadcasting interruption
+2026-12-14 19:43:51.158 | INFO     | __main__:process_frame:176 - VAD: speech started
+2026-12-14 19:43:51.271 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(1280, 720)
+2026-12-14 19:43:52.275 | DEBUG    | __main__:process_frame:197 - VIDEO: 30 frames/s, size=(1280, 720)
+2026-12-14 19:43:52.838 | INFO     | __main__:process_frame:179 - VAD: speech stopped
+2026-12-14 19:43:52.949 | DEBUG    | pipecat.audio.turn.smart_turn.base_smart_turn:analyze_end_of_turn:167 - End of Turn result: EndOfTurnState.COMPLETE
+2026-12-14 19:43:53.000 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_processing_metrics:308 - WhisperSTTServiceMLX#0 processing time: 0.162s
+2026-12-14 19:43:53.000 | DEBUG    | pipecat.services.whisper.stt:run_stt:642 - Transcription: [ What I am holding now. ]
+2026-12-14 19:43:53.000 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_ttfb_metrics:175 - WhisperSTTServiceMLX#0 TTFB: 0.363s
+2026-12-14 19:43:53.001 | INFO     | __main__:process_frame:342 - STT: ' What I am holding now. '
+2026-12-14 19:43:53.002 | DEBUG    | pipecat.processors.aggregators.llm_response_universal:_on_user_turn_inference_triggered:1606 - LLMUserAggregator#0: User turn inference triggered (strategy: TurnAnalyzerUserTurnStopStrategy#0)
+2026-12-14 19:43:53.002 | DEBUG    | pipecat.processors.aggregators.llm_response_universal:_on_user_turn_stopped:1681 - LLMUserAggregator#0: User stopped speaking (strategy: TurnAnalyzerUserTurnStopStrategy#0)
+2026-12-14 19:43:53.003 | INFO     | __main__:process_frame:184 - TURN: stopped
+2026-12-14 19:43:53.006 | INFO     | __main__:process_frame:304 - KEYFRAMES mode=filter: camera_in=5613, sampled=527, kept=234, sent_now=3 (20 KB b64, encode 0.6 ms, old images removed: 1)
+2026-12-14 19:43:53.008 | DEBUG    | pipecat.adapters.llm.services.gemini_adapter:_apply_thought_signatures_to_messages:850 - Thought signatures to apply: 14
+2026-12-14 19:43:53.008 | DEBUG    | pipecat.adapters.llm.services.gemini_adapter:_apply_thought_signatures_to_messages:901 - Applied 14 thought signatures.
+2026-12-14 19:43:53.009 | DEBUG    | pipecat.adapters.llm.services.gemini_adapter:_apply_thought_signatures_to_messages:850 - Thought signatures to apply: 14
+2026-12-14 19:43:53.009 | DEBUG    | pipecat.adapters.llm.services.gemini_adapter:_apply_thought_signatures_to_messages:901 - Applied 14 thought signatures.
+2026-12-14 19:43:53.008 | DEBUG    | pipecat.services.google.llm:_stream_content:580 - GoogleLLMService#0: Generating LLM response [{'parts': [{'text': 'What am I holding?'}], 'role': 'user'}, {'parts': [{'text': "You're holding a white stylus or electronic pen.", 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'What color is it?'}], 'role': 'user'}, {'parts': [{'text': 'It is white.', 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'Am I still holding something?'}], 'role': 'user'}, {'parts': [{'text': "No, you aren't holding anything now.", 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'What object is this?'}], 'role': 'user'}, {'parts': [{'text': 'You are holding a black smartphone.', 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'Is it tough?'}], 'role': 'user'}, {'parts': [{'text': 'Is it a phone all pen?'}], 'role': 'user'}, {'parts': [{'text': "That's a smartphone in a protective case, not a pen.", 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'Did something disappear?'}], 'role': 'user'}, {'parts': [{'text': 'The light switch on the wall disappeared between the first and last frames.', 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'Okay, thank you again.   Did something disappear?'}], 'role': 'user'}, {'parts': [{'text': 'Nothing seems to have changed between those frames.', 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'What is this?'}], 'role': 'user'}, {'parts': [{'text': 'You are holding a black water bottle.', 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'Is the bottle still there?'}], 'role': 'user'}, {'parts': [{'text': 'Is the bottle still there?'}], 'role': 'user'}, {'parts': [{'text': "No, you aren't holding the bottle anymore.", 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'How many people are in the picture?'}], 'role': 'user'}, {'parts': [{'text': 'There is only one person in the picture.', 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'What did I just do?'}], 'role': 'user'}, {'parts': [{'text': 'You blinked and adjusted your expression.', 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'What did I just do?'}], 'role': 'user'}, {'parts': [{'text': 'You waved your hand in front of the camera.', 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'What color is my shirt?'}], 'role': 'user'}, {'parts': [{'text': 'Your shirt is beige.', 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'Is the Dhum Bright or Dark?'}], 'role': 'user'}, {'parts': [{'text': 'The room is reasonably bright, lit by indoor lighting.', 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'What I am holding now.'}], 'role': 'user'}, {'parts': [{'text': 'Camera frames, oldest to newest (the last one is the current view):'}, {'inline_data': {'data': '...', 'mime_type': 'image/jpeg'}}, {'inline_data': {'data': '...', 'mime_type': 'image/jpeg'}}, {'inline_data': {'data': '...', 'mime_type': 'image/jpeg'}}], 'role': 'user'}]
+2026-12-14 19:43:53.275 | DEBUG    | __main__:process_frame:197 - VIDEO: 30 frames/s, size=(1280, 720)
+2026-12-14 19:43:54.305 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(1280, 720)
+2026-12-14 19:43:55.308 | DEBUG    | __main__:process_frame:197 - VIDEO: 30 frames/s, size=(1280, 720)
+2026-12-14 19:43:56.074 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_ttfb_metrics:175 - GoogleLLMService#0 TTFB: 3.067s
+2026-12-14 19:43:56.074 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_ttfat_metrics:269 - GoogleLLMService#0 TTFAT: 3.067s (0.000s thinking)
+2026-12-14 19:43:56.077 | INFO     | __main__:process_frame:354 - BOT: "You aren't holding anything in this view."
+2026-12-14 19:43:56.086 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_text_aggregation_metrics:387 - KokoroTTSService#0 text aggregation time: 0.0001690387725830078
+2026-12-14 19:43:56.086 | DEBUG    | pipecat.services.tts_service:_synthesize_text:2011 - KokoroTTSService#0: Generating TTS [You aren't holding anything in this view.]
+2026-12-14 19:43:56.334 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(1280, 720)
+2026-12-14 19:43:56.857 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_ttfb_metrics:175 - KokoroTTSService#0 TTFB: 0.771s
+2026-12-14 19:43:56.859 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:process_ttfa_metrics:228 - KokoroTTSService#0 TTFA: 0.824s (0.053s leading silence)
+2026-12-14 19:43:56.860 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_processing_metrics:308 - KokoroTTSService#0 processing time: 0.774s
+2026-12-14 19:43:56.861 | DEBUG    | pipecat.services.tts_service:_finish_tts_context:1644 - KokoroTTSService#0 cleaning up TTS context 0d7ecc16-0bc1-4efe-ade7-c5b009c2cb49
+2026-12-14 19:43:56.865 | DEBUG    | pipecat.transports.base_output:_bot_started_speaking:768 - Bot started speaking
+2026-12-14 19:43:57.338 | DEBUG    | __main__:process_frame:197 - VIDEO: 30 frames/s, size=(1280, 720)
+2026-12-14 19:43:58.371 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(1280, 720)
+2026-12-14 19:43:58.665 | DEBUG    | pipecat.transports.base_output:_handle_frame:951 - Bot stopped speaking based on TTSStoppedFrame
+2026-12-14 19:43:58.665 | DEBUG    | pipecat.transports.base_output:_bot_stopped_speaking:885 - Bot stopped speaking
+2026-12-14 19:43:59.398 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(1280, 720)
+2026-12-14 19:43:59.959 | DEBUG    | pipecat.processors.aggregators.llm_response_universal:_on_user_turn_started:1558 - LLMUserAggregator#0: User started speaking (strategy: VADUserTurnStartStrategy#0)
+2026-12-14 19:43:59.959 | DEBUG    | pipecat.processors.frame_processor:broadcast_interruption:1050 - LLMUserAggregator#0: broadcasting interruption
+2026-12-14 19:43:59.960 | INFO     | __main__:process_frame:176 - VAD: speech started
+2026-12-14 19:44:00.403 | DEBUG    | __main__:process_frame:197 - VIDEO: 30 frames/s, size=(1280, 720)
+2026-12-14 19:44:01.363 | INFO     | __main__:process_frame:179 - VAD: speech stopped
+2026-12-14 19:44:01.543 | DEBUG    | pipecat.audio.turn.smart_turn.base_smart_turn:analyze_end_of_turn:167 - End of Turn result: EndOfTurnState.COMPLETE
+2026-12-14 19:44:01.544 | DEBUG    | __main__:process_frame:197 - VIDEO: 29 frames/s, size=(1280, 720)
+2026-12-14 19:44:01.607 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_processing_metrics:308 - WhisperSTTServiceMLX#0 processing time: 0.241s
+2026-12-14 19:44:01.607 | DEBUG    | pipecat.services.whisper.stt:run_stt:642 - Transcription: [ What I am holding now. ]
+2026-12-14 19:44:01.607 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_ttfb_metrics:175 - WhisperSTTServiceMLX#0 TTFB: 0.446s
+2026-12-14 19:44:01.608 | INFO     | __main__:process_frame:342 - STT: ' What I am holding now. '
+2026-12-14 19:44:01.609 | DEBUG    | pipecat.processors.aggregators.llm_response_universal:_on_user_turn_inference_triggered:1606 - LLMUserAggregator#0: User turn inference triggered (strategy: TurnAnalyzerUserTurnStopStrategy#0)
+2026-12-14 19:44:01.609 | DEBUG    | pipecat.processors.aggregators.llm_response_universal:_on_user_turn_stopped:1681 - LLMUserAggregator#0: User stopped speaking (strategy: TurnAnalyzerUserTurnStopStrategy#0)
+2026-12-14 19:44:01.610 | INFO     | __main__:process_frame:184 - TURN: stopped
+2026-12-14 19:44:01.613 | INFO     | __main__:process_frame:304 - KEYFRAMES mode=filter: camera_in=5871, sampled=551, kept=251, sent_now=3 (24 KB b64, encode 1.1 ms, old images removed: 1)
+2026-12-14 19:44:01.618 | DEBUG    | pipecat.adapters.llm.services.gemini_adapter:_apply_thought_signatures_to_messages:850 - Thought signatures to apply: 15
+2026-12-14 19:44:01.618 | DEBUG    | pipecat.adapters.llm.services.gemini_adapter:_apply_thought_signatures_to_messages:901 - Applied 15 thought signatures.
+2026-12-14 19:44:01.618 | DEBUG    | pipecat.adapters.llm.services.gemini_adapter:_apply_thought_signatures_to_messages:850 - Thought signatures to apply: 15
+2026-12-14 19:44:01.618 | DEBUG    | pipecat.adapters.llm.services.gemini_adapter:_apply_thought_signatures_to_messages:901 - Applied 15 thought signatures.
+2026-12-14 19:44:01.618 | DEBUG    | pipecat.services.google.llm:_stream_content:580 - GoogleLLMService#0: Generating LLM response [{'parts': [{'text': 'What am I holding?'}], 'role': 'user'}, {'parts': [{'text': "You're holding a white stylus or electronic pen.", 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'What color is it?'}], 'role': 'user'}, {'parts': [{'text': 'It is white.', 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'Am I still holding something?'}], 'role': 'user'}, {'parts': [{'text': "No, you aren't holding anything now.", 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'What object is this?'}], 'role': 'user'}, {'parts': [{'text': 'You are holding a black smartphone.', 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'Is it tough?'}], 'role': 'user'}, {'parts': [{'text': 'Is it a phone all pen?'}], 'role': 'user'}, {'parts': [{'text': "That's a smartphone in a protective case, not a pen.", 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'Did something disappear?'}], 'role': 'user'}, {'parts': [{'text': 'The light switch on the wall disappeared between the first and last frames.', 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'Okay, thank you again.   Did something disappear?'}], 'role': 'user'}, {'parts': [{'text': 'Nothing seems to have changed between those frames.', 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'What is this?'}], 'role': 'user'}, {'parts': [{'text': 'You are holding a black water bottle.', 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'Is the bottle still there?'}], 'role': 'user'}, {'parts': [{'text': 'Is the bottle still there?'}], 'role': 'user'}, {'parts': [{'text': "No, you aren't holding the bottle anymore.", 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'How many people are in the picture?'}], 'role': 'user'}, {'parts': [{'text': 'There is only one person in the picture.', 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'What did I just do?'}], 'role': 'user'}, {'parts': [{'text': 'You blinked and adjusted your expression.', 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'What did I just do?'}], 'role': 'user'}, {'parts': [{'text': 'You waved your hand in front of the camera.', 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'What color is my shirt?'}], 'role': 'user'}, {'parts': [{'text': 'Your shirt is beige.', 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'Is the Dhum Bright or Dark?'}], 'role': 'user'}, {'parts': [{'text': 'The room is reasonably bright, lit by indoor lighting.', 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'What I am holding now.'}], 'role': 'user'}, {'parts': [{'text': "You aren't holding anything in this view.", 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'What I am holding now.'}], 'role': 'user'}, {'parts': [{'text': 'Camera frames, oldest to newest (the last one is the current view):'}, {'inline_data': {'data': '...', 'mime_type': 'image/jpeg'}}, {'inline_data': {'data': '...', 'mime_type': 'image/jpeg'}}, {'inline_data': {'data': '...', 'mime_type': 'image/jpeg'}}], 'role': 'user'}]
+2026-12-14 19:44:02.568 | DEBUG    | __main__:process_frame:197 - VIDEO: 36 frames/s, size=(1280, 720)
+2026-12-14 19:44:03.569 | DEBUG    | __main__:process_frame:197 - VIDEO: 30 frames/s, size=(1280, 720)
+2026-12-14 19:44:04.601 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(1280, 720)
+2026-12-14 19:44:04.916 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_ttfb_metrics:175 - GoogleLLMService#0 TTFB: 3.300s
+2026-12-14 19:44:04.917 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_ttfat_metrics:269 - GoogleLLMService#0 TTFAT: 3.300s (0.000s thinking)
+2026-12-14 19:44:04.921 | INFO     | __main__:process_frame:354 - BOT: 'You are holding a white stylus.'
+2026-12-14 19:44:04.923 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_text_aggregation_metrics:387 - KokoroTTSService#0 text aggregation time: 0.00024199485778808594
+2026-12-14 19:44:04.924 | DEBUG    | pipecat.services.tts_service:_synthesize_text:2011 - KokoroTTSService#0: Generating TTS [You are holding a white stylus.]
+2026-12-14 19:44:05.631 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(1280, 720)
+2026-12-14 19:44:05.674 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_ttfb_metrics:175 - KokoroTTSService#0 TTFB: 0.751s
+2026-12-14 19:44:05.675 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:process_ttfa_metrics:228 - KokoroTTSService#0 TTFA: 0.824s (0.073s leading silence)
+2026-12-14 19:44:05.676 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_processing_metrics:308 - KokoroTTSService#0 processing time: 0.752s
+2026-12-14 19:44:05.676 | DEBUG    | pipecat.services.tts_service:_finish_tts_context:1644 - KokoroTTSService#0 cleaning up TTS context d34a36c4-1486-44b8-b335-ed21141f6224
+2026-12-14 19:44:05.678 | DEBUG    | pipecat.transports.base_output:_bot_started_speaking:768 - Bot started speaking
+2026-12-14 19:44:06.634 | DEBUG    | __main__:process_frame:197 - VIDEO: 30 frames/s, size=(1280, 720)
+2026-12-14 19:44:07.395 | DEBUG    | pipecat.transports.base_output:_handle_frame:951 - Bot stopped speaking based on TTSStoppedFrame
+2026-12-14 19:44:07.395 | DEBUG    | pipecat.transports.base_output:_bot_stopped_speaking:885 - Bot stopped speaking
+2026-12-14 19:44:07.666 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(1280, 720)
+2026-12-14 19:44:08.666 | DEBUG    | __main__:process_frame:197 - VIDEO: 30 frames/s, size=(1280, 720)
+2026-12-14 19:44:09.698 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(1280, 720)
+2026-12-14 19:44:10.699 | DEBUG    | __main__:process_frame:197 - VIDEO: 30 frames/s, size=(1280, 720)
+2026-12-14 19:44:11.730 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(1280, 720)
+2026-12-14 19:44:12.731 | DEBUG    | __main__:process_frame:197 - VIDEO: 30 frames/s, size=(1280, 720)
+2026-12-14 19:44:13.763 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(1280, 720)
+2026-12-14 19:44:14.799 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(1280, 720)
+2026-12-14 19:44:14.999 | DEBUG    | pipecat.processors.aggregators.llm_response_universal:_on_user_turn_started:1558 - LLMUserAggregator#0: User started speaking (strategy: VADUserTurnStartStrategy#0)
+2026-12-14 19:44:14.999 | DEBUG    | pipecat.processors.frame_processor:broadcast_interruption:1050 - LLMUserAggregator#0: broadcasting interruption
+2026-12-14 19:44:15.000 | INFO     | __main__:process_frame:176 - VAD: speech started
+2026-12-14 19:44:15.829 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(1280, 720)
+2026-12-14 19:44:15.878 | INFO     | __main__:process_frame:179 - VAD: speech stopped
+2026-12-14 19:44:15.996 | DEBUG    | pipecat.audio.turn.smart_turn.base_smart_turn:analyze_end_of_turn:167 - End of Turn result: EndOfTurnState.INCOMPLETE
+2026-12-14 19:44:16.053 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_processing_metrics:308 - WhisperSTTServiceMLX#0 processing time: 0.174s
+2026-12-14 19:44:16.053 | DEBUG    | pipecat.services.whisper.stt:run_stt:642 - Transcription: [ What change? ]
+2026-12-14 19:44:16.053 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_ttfb_metrics:175 - WhisperSTTServiceMLX#0 TTFB: 0.375s
+2026-12-14 19:44:16.054 | INFO     | __main__:process_frame:342 - STT: ' What change? '
+2026-12-14 19:44:16.829 | DEBUG    | __main__:process_frame:197 - VIDEO: 30 frames/s, size=(1280, 720)
+2026-12-14 19:44:16.878 | DEBUG    | pipecat.audio.turn.smart_turn.base_smart_turn:append_audio:134 - End of Turn complete due to stop_secs. Silence in ms: 1000.0
+2026-12-14 19:44:16.879 | DEBUG    | pipecat.audio.turn.smart_turn.base_smart_turn:analyze_end_of_turn:167 - End of Turn result: EndOfTurnState.INCOMPLETE
+2026-12-14 19:44:16.879 | DEBUG    | pipecat.processors.aggregators.llm_response_universal:_on_user_turn_inference_triggered:1606 - LLMUserAggregator#0: User turn inference triggered (strategy: TurnAnalyzerUserTurnStopStrategy#0)
+2026-12-14 19:44:16.879 | DEBUG    | pipecat.processors.aggregators.llm_response_universal:_on_user_turn_stopped:1681 - LLMUserAggregator#0: User stopped speaking (strategy: TurnAnalyzerUserTurnStopStrategy#0)
+2026-12-14 19:44:16.880 | INFO     | __main__:process_frame:184 - TURN: stopped
+2026-12-14 19:44:16.883 | INFO     | __main__:process_frame:304 - KEYFRAMES mode=filter: camera_in=6329, sampled=594, kept=278, sent_now=3 (22 KB b64, encode 1.5 ms, old images removed: 1)
+2026-12-14 19:44:16.889 | DEBUG    | pipecat.adapters.llm.services.gemini_adapter:_apply_thought_signatures_to_messages:850 - Thought signatures to apply: 16
+2026-12-14 19:44:16.890 | DEBUG    | pipecat.adapters.llm.services.gemini_adapter:_apply_thought_signatures_to_messages:901 - Applied 16 thought signatures.
+2026-12-14 19:44:16.891 | DEBUG    | pipecat.adapters.llm.services.gemini_adapter:_apply_thought_signatures_to_messages:850 - Thought signatures to apply: 16
+2026-12-14 19:44:16.891 | DEBUG    | pipecat.adapters.llm.services.gemini_adapter:_apply_thought_signatures_to_messages:901 - Applied 16 thought signatures.
+2026-12-14 19:44:16.890 | DEBUG    | pipecat.services.google.llm:_stream_content:580 - GoogleLLMService#0: Generating LLM response [{'parts': [{'text': 'What am I holding?'}], 'role': 'user'}, {'parts': [{'text': "You're holding a white stylus or electronic pen.", 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'What color is it?'}], 'role': 'user'}, {'parts': [{'text': 'It is white.', 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'Am I still holding something?'}], 'role': 'user'}, {'parts': [{'text': "No, you aren't holding anything now.", 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'What object is this?'}], 'role': 'user'}, {'parts': [{'text': 'You are holding a black smartphone.', 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'Is it tough?'}], 'role': 'user'}, {'parts': [{'text': 'Is it a phone all pen?'}], 'role': 'user'}, {'parts': [{'text': "That's a smartphone in a protective case, not a pen.", 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'Did something disappear?'}], 'role': 'user'}, {'parts': [{'text': 'The light switch on the wall disappeared between the first and last frames.', 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'Okay, thank you again.   Did something disappear?'}], 'role': 'user'}, {'parts': [{'text': 'Nothing seems to have changed between those frames.', 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'What is this?'}], 'role': 'user'}, {'parts': [{'text': 'You are holding a black water bottle.', 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'Is the bottle still there?'}], 'role': 'user'}, {'parts': [{'text': 'Is the bottle still there?'}], 'role': 'user'}, {'parts': [{'text': "No, you aren't holding the bottle anymore.", 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'How many people are in the picture?'}], 'role': 'user'}, {'parts': [{'text': 'There is only one person in the picture.', 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'What did I just do?'}], 'role': 'user'}, {'parts': [{'text': 'You blinked and adjusted your expression.', 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'What did I just do?'}], 'role': 'user'}, {'parts': [{'text': 'You waved your hand in front of the camera.', 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'What color is my shirt?'}], 'role': 'user'}, {'parts': [{'text': 'Your shirt is beige.', 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'Is the Dhum Bright or Dark?'}], 'role': 'user'}, {'parts': [{'text': 'The room is reasonably bright, lit by indoor lighting.', 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'What I am holding now.'}], 'role': 'user'}, {'parts': [{'text': "You aren't holding anything in this view.", 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'What I am holding now.'}], 'role': 'user'}, {'parts': [{'text': 'You are holding a white stylus.', 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'What change?'}], 'role': 'user'}, {'parts': [{'text': 'Camera frames, oldest to newest (the last one is the current view):'}, {'inline_data': {'data': '...', 'mime_type': 'image/jpeg'}}, {'inline_data': {'data': '...', 'mime_type': 'image/jpeg'}}, {'inline_data': {'data': '...', 'mime_type': 'image/jpeg'}}], 'role': 'user'}]
+2026-12-14 19:44:17.830 | DEBUG    | __main__:process_frame:197 - VIDEO: 30 frames/s, size=(1280, 720)
+2026-12-14 19:44:18.865 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(1280, 720)
+2026-12-14 19:44:19.897 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(1280, 720)
+2026-12-14 19:44:20.291 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_ttfb_metrics:175 - GoogleLLMService#0 TTFB: 3.404s
+2026-12-14 19:44:20.291 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_ttfat_metrics:269 - GoogleLLMService#0 TTFAT: 3.404s (0.000s thinking)
+2026-12-14 19:44:20.294 | INFO     | __main__:process_frame:354 - BOT: 'Nothing changed between those frames.'
+2026-12-14 19:44:20.295 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_text_aggregation_metrics:387 - KokoroTTSService#0 text aggregation time: 0.00016689300537109375
+2026-12-14 19:44:20.295 | DEBUG    | pipecat.services.tts_service:_synthesize_text:2011 - KokoroTTSService#0: Generating TTS [Nothing changed between those frames.]
+2026-12-14 19:44:20.923 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(1280, 720)
+2026-12-14 19:44:21.032 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_ttfb_metrics:175 - KokoroTTSService#0 TTFB: 0.738s
+2026-12-14 19:44:21.033 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:process_ttfa_metrics:228 - KokoroTTSService#0 TTFA: 0.782s (0.044s leading silence)
+2026-12-14 19:44:21.034 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_processing_metrics:308 - KokoroTTSService#0 processing time: 0.739s
+2026-12-14 19:44:21.034 | DEBUG    | pipecat.services.tts_service:_finish_tts_context:1644 - KokoroTTSService#0 cleaning up TTS context ad40c5af-a1d6-4d88-a1aa-9cd46f82913c
+2026-12-14 19:44:21.036 | DEBUG    | pipecat.transports.base_output:_bot_started_speaking:768 - Bot started speaking
+2026-12-14 19:44:21.926 | DEBUG    | __main__:process_frame:197 - VIDEO: 30 frames/s, size=(1280, 720)
+2026-12-14 19:44:22.927 | DEBUG    | __main__:process_frame:197 - VIDEO: 30 frames/s, size=(1280, 720)
+2026-12-14 19:44:23.034 | DEBUG    | pipecat.transports.base_output:_handle_frame:951 - Bot stopped speaking based on TTSStoppedFrame
+2026-12-14 19:44:23.034 | DEBUG    | pipecat.transports.base_output:_bot_stopped_speaking:885 - Bot stopped speaking
+2026-12-14 19:44:23.927 | DEBUG    | __main__:process_frame:197 - VIDEO: 30 frames/s, size=(1280, 720)
+2026-12-14 19:44:24.778 | DEBUG    | pipecat.processors.aggregators.llm_response_universal:_on_user_turn_started:1558 - LLMUserAggregator#0: User started speaking (strategy: VADUserTurnStartStrategy#0)
+2026-12-14 19:44:24.779 | DEBUG    | pipecat.processors.frame_processor:broadcast_interruption:1050 - LLMUserAggregator#0: broadcasting interruption
+2026-12-14 19:44:24.779 | INFO     | __main__:process_frame:176 - VAD: speech started
+2026-12-14 19:44:24.961 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(1280, 720)
+2026-12-14 19:44:25.938 | INFO     | __main__:process_frame:179 - VAD: speech stopped
+2026-12-14 19:44:26.038 | DEBUG    | pipecat.audio.turn.smart_turn.base_smart_turn:analyze_end_of_turn:167 - End of Turn result: EndOfTurnState.INCOMPLETE
+2026-12-14 19:44:26.039 | DEBUG    | __main__:process_frame:197 - VIDEO: 30 frames/s, size=(1280, 720)
+2026-12-14 19:44:26.087 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_processing_metrics:308 - WhisperSTTServiceMLX#0 processing time: 0.148s
+2026-12-14 19:44:26.087 | DEBUG    | pipecat.services.whisper.stt:run_stt:642 - Transcription: [ What change? ]
+2026-12-14 19:44:26.087 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_ttfb_metrics:175 - WhisperSTTServiceMLX#0 TTFB: 0.350s
+2026-12-14 19:44:26.088 | INFO     | __main__:process_frame:342 - STT: ' What change? '
+2026-12-14 19:44:26.937 | DEBUG    | pipecat.audio.turn.smart_turn.base_smart_turn:append_audio:134 - End of Turn complete due to stop_secs. Silence in ms: 1000.0
+2026-12-14 19:44:26.937 | DEBUG    | pipecat.audio.turn.smart_turn.base_smart_turn:analyze_end_of_turn:167 - End of Turn result: EndOfTurnState.INCOMPLETE
+2026-12-14 19:44:26.938 | DEBUG    | pipecat.processors.aggregators.llm_response_universal:_on_user_turn_inference_triggered:1606 - LLMUserAggregator#0: User turn inference triggered (strategy: TurnAnalyzerUserTurnStopStrategy#0)
+2026-12-14 19:44:26.938 | DEBUG    | pipecat.processors.aggregators.llm_response_universal:_on_user_turn_stopped:1681 - LLMUserAggregator#0: User stopped speaking (strategy: TurnAnalyzerUserTurnStopStrategy#0)
+2026-12-14 19:44:26.938 | INFO     | __main__:process_frame:184 - TURN: stopped
+2026-12-14 19:44:26.940 | INFO     | __main__:process_frame:304 - KEYFRAMES mode=filter: camera_in=6631, sampled=623, kept=293, sent_now=3 (20 KB b64, encode 0.9 ms, old images removed: 1)
+2026-12-14 19:44:26.942 | DEBUG    | pipecat.adapters.llm.services.gemini_adapter:_apply_thought_signatures_to_messages:850 - Thought signatures to apply: 17
+2026-12-14 19:44:26.942 | DEBUG    | pipecat.adapters.llm.services.gemini_adapter:_apply_thought_signatures_to_messages:901 - Applied 17 thought signatures.
+2026-12-14 19:44:26.943 | DEBUG    | pipecat.adapters.llm.services.gemini_adapter:_apply_thought_signatures_to_messages:850 - Thought signatures to apply: 17
+2026-12-14 19:44:26.944 | DEBUG    | pipecat.adapters.llm.services.gemini_adapter:_apply_thought_signatures_to_messages:901 - Applied 17 thought signatures.
+2026-12-14 19:44:26.942 | DEBUG    | pipecat.services.google.llm:_stream_content:580 - GoogleLLMService#0: Generating LLM response [{'parts': [{'text': 'What am I holding?'}], 'role': 'user'}, {'parts': [{'text': "You're holding a white stylus or electronic pen.", 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'What color is it?'}], 'role': 'user'}, {'parts': [{'text': 'It is white.', 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'Am I still holding something?'}], 'role': 'user'}, {'parts': [{'text': "No, you aren't holding anything now.", 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'What object is this?'}], 'role': 'user'}, {'parts': [{'text': 'You are holding a black smartphone.', 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'Is it tough?'}], 'role': 'user'}, {'parts': [{'text': 'Is it a phone all pen?'}], 'role': 'user'}, {'parts': [{'text': "That's a smartphone in a protective case, not a pen.", 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'Did something disappear?'}], 'role': 'user'}, {'parts': [{'text': 'The light switch on the wall disappeared between the first and last frames.', 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'Okay, thank you again.   Did something disappear?'}], 'role': 'user'}, {'parts': [{'text': 'Nothing seems to have changed between those frames.', 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'What is this?'}], 'role': 'user'}, {'parts': [{'text': 'You are holding a black water bottle.', 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'Is the bottle still there?'}], 'role': 'user'}, {'parts': [{'text': 'Is the bottle still there?'}], 'role': 'user'}, {'parts': [{'text': "No, you aren't holding the bottle anymore.", 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'How many people are in the picture?'}], 'role': 'user'}, {'parts': [{'text': 'There is only one person in the picture.', 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'What did I just do?'}], 'role': 'user'}, {'parts': [{'text': 'You blinked and adjusted your expression.', 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'What did I just do?'}], 'role': 'user'}, {'parts': [{'text': 'You waved your hand in front of the camera.', 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'What color is my shirt?'}], 'role': 'user'}, {'parts': [{'text': 'Your shirt is beige.', 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'Is the Dhum Bright or Dark?'}], 'role': 'user'}, {'parts': [{'text': 'The room is reasonably bright, lit by indoor lighting.', 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'What I am holding now.'}], 'role': 'user'}, {'parts': [{'text': "You aren't holding anything in this view.", 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'What I am holding now.'}], 'role': 'user'}, {'parts': [{'text': 'You are holding a white stylus.', 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'What change?'}], 'role': 'user'}, {'parts': [{'text': 'Nothing changed between those frames.', 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'What change?'}], 'role': 'user'}, {'parts': [{'text': 'Camera frames, oldest to newest (the last one is the current view):'}, {'inline_data': {'data': '...', 'mime_type': 'image/jpeg'}}, {'inline_data': {'data': '...', 'mime_type': 'image/jpeg'}}, {'inline_data': {'data': '...', 'mime_type': 'image/jpeg'}}], 'role': 'user'}]
+2026-12-14 19:44:27.056 | DEBUG    | __main__:process_frame:197 - VIDEO: 33 frames/s, size=(1280, 720)
+2026-12-14 19:44:28.058 | DEBUG    | __main__:process_frame:197 - VIDEO: 30 frames/s, size=(1280, 720)
+2026-12-14 19:44:29.091 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(1280, 720)
+2026-12-14 19:44:30.091 | DEBUG    | __main__:process_frame:197 - VIDEO: 30 frames/s, size=(1280, 720)
+2026-12-14 19:44:31.124 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(1280, 720)
+2026-12-14 19:44:32.124 | DEBUG    | __main__:process_frame:197 - VIDEO: 30 frames/s, size=(1280, 720)
+2026-12-14 19:44:32.692 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_ttfb_metrics:175 - GoogleLLMService#0 TTFB: 5.751s
+2026-12-14 19:44:32.692 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_ttfat_metrics:269 - GoogleLLMService#0 TTFAT: 5.751s (0.000s thinking)
+2026-12-14 19:44:32.769 | INFO     | __main__:process_frame:354 - BOT: 'You lowered the phone slightly, showing a bit more of your forehead.'
+2026-12-14 19:44:32.769 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_text_aggregation_metrics:387 - KokoroTTSService#0 text aggregation time: 0.07524394989013672
+2026-12-14 19:44:32.769 | DEBUG    | pipecat.services.tts_service:_synthesize_text:2011 - KokoroTTSService#0: Generating TTS [You lowered the phone slightly, showing a bit more of your forehead.]
+2026-12-14 19:44:33.152 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(1280, 720)
+2026-12-14 19:44:33.841 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_ttfb_metrics:175 - KokoroTTSService#0 TTFB: 1.072s
+2026-12-14 19:44:33.842 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:process_ttfa_metrics:228 - KokoroTTSService#0 TTFA: 1.133s (0.061s leading silence)
+2026-12-14 19:44:33.842 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_processing_metrics:308 - KokoroTTSService#0 processing time: 1.073s
+2026-12-14 19:44:33.843 | DEBUG    | pipecat.services.tts_service:_finish_tts_context:1644 - KokoroTTSService#0 cleaning up TTS context bf01ef1b-d80b-4976-91da-4a4143340174
+2026-12-14 19:44:33.846 | DEBUG    | pipecat.transports.base_output:_bot_started_speaking:768 - Bot started speaking
+2026-12-14 19:44:34.155 | DEBUG    | __main__:process_frame:197 - VIDEO: 30 frames/s, size=(1280, 720)
+2026-12-14 19:44:35.156 | DEBUG    | __main__:process_frame:197 - VIDEO: 30 frames/s, size=(1280, 720)
+2026-12-14 19:44:36.190 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(1280, 720)
+2026-12-14 19:44:36.963 | DEBUG    | pipecat.transports.base_output:_handle_frame:951 - Bot stopped speaking based on TTSStoppedFrame
+2026-12-14 19:44:36.963 | DEBUG    | pipecat.transports.base_output:_bot_stopped_speaking:885 - Bot stopped speaking
+2026-12-14 19:44:37.224 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(1280, 720)
+2026-12-14 19:44:38.252 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(1280, 720)
+2026-12-14 19:44:39.256 | DEBUG    | __main__:process_frame:197 - VIDEO: 30 frames/s, size=(1280, 720)
+2026-12-14 19:44:40.288 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(1280, 720)
+2026-12-14 19:44:41.319 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(1280, 720)
+2026-12-14 19:44:41.400 | DEBUG    | pipecat.processors.aggregators.llm_response_universal:_on_user_turn_started:1558 - LLMUserAggregator#0: User started speaking (strategy: VADUserTurnStartStrategy#0)
+2026-12-14 19:44:41.400 | DEBUG    | pipecat.processors.frame_processor:broadcast_interruption:1050 - LLMUserAggregator#0: broadcasting interruption
+2026-12-14 19:44:41.401 | INFO     | __main__:process_frame:176 - VAD: speech started
+2026-12-14 19:44:42.320 | DEBUG    | __main__:process_frame:197 - VIDEO: 30 frames/s, size=(1280, 720)
+2026-12-14 19:44:42.698 | INFO     | __main__:process_frame:179 - VAD: speech stopped
+2026-12-14 19:44:42.832 | DEBUG    | pipecat.audio.turn.smart_turn.base_smart_turn:analyze_end_of_turn:167 - End of Turn result: EndOfTurnState.COMPLETE
+2026-12-14 19:44:42.876 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_processing_metrics:308 - WhisperSTTServiceMLX#0 processing time: 0.178s
+2026-12-14 19:44:42.877 | DEBUG    | pipecat.services.whisper.stt:run_stt:642 - Transcription: [ Am I still in dream? ]
+2026-12-14 19:44:42.877 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_ttfb_metrics:175 - WhisperSTTServiceMLX#0 TTFB: 0.379s
+2026-12-14 19:44:42.877 | INFO     | __main__:process_frame:342 - STT: ' Am I still in dream? '
+2026-12-14 19:44:42.878 | DEBUG    | pipecat.processors.aggregators.llm_response_universal:_on_user_turn_inference_triggered:1606 - LLMUserAggregator#0: User turn inference triggered (strategy: TurnAnalyzerUserTurnStopStrategy#0)
+2026-12-14 19:44:42.878 | DEBUG    | pipecat.processors.aggregators.llm_response_universal:_on_user_turn_stopped:1681 - LLMUserAggregator#0: User stopped speaking (strategy: TurnAnalyzerUserTurnStopStrategy#0)
+2026-12-14 19:44:42.879 | INFO     | __main__:process_frame:184 - TURN: stopped
+2026-12-14 19:44:42.881 | INFO     | __main__:process_frame:304 - KEYFRAMES mode=filter: camera_in=7109, sampled=668, kept=317, sent_now=3 (18 KB b64, encode 0.6 ms, old images removed: 1)
+2026-12-14 19:44:42.884 | DEBUG    | pipecat.adapters.llm.services.gemini_adapter:_apply_thought_signatures_to_messages:850 - Thought signatures to apply: 18
+2026-12-14 19:44:42.884 | DEBUG    | pipecat.adapters.llm.services.gemini_adapter:_apply_thought_signatures_to_messages:901 - Applied 18 thought signatures.
+2026-12-14 19:44:42.884 | DEBUG    | pipecat.adapters.llm.services.gemini_adapter:_apply_thought_signatures_to_messages:850 - Thought signatures to apply: 18
+2026-12-14 19:44:42.884 | DEBUG    | pipecat.adapters.llm.services.gemini_adapter:_apply_thought_signatures_to_messages:901 - Applied 18 thought signatures.
+2026-12-14 19:44:42.884 | DEBUG    | pipecat.services.google.llm:_stream_content:580 - GoogleLLMService#0: Generating LLM response [{'parts': [{'text': 'What am I holding?'}], 'role': 'user'}, {'parts': [{'text': "You're holding a white stylus or electronic pen.", 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'What color is it?'}], 'role': 'user'}, {'parts': [{'text': 'It is white.', 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'Am I still holding something?'}], 'role': 'user'}, {'parts': [{'text': "No, you aren't holding anything now.", 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'What object is this?'}], 'role': 'user'}, {'parts': [{'text': 'You are holding a black smartphone.', 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'Is it tough?'}], 'role': 'user'}, {'parts': [{'text': 'Is it a phone all pen?'}], 'role': 'user'}, {'parts': [{'text': "That's a smartphone in a protective case, not a pen.", 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'Did something disappear?'}], 'role': 'user'}, {'parts': [{'text': 'The light switch on the wall disappeared between the first and last frames.', 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'Okay, thank you again.   Did something disappear?'}], 'role': 'user'}, {'parts': [{'text': 'Nothing seems to have changed between those frames.', 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'What is this?'}], 'role': 'user'}, {'parts': [{'text': 'You are holding a black water bottle.', 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'Is the bottle still there?'}], 'role': 'user'}, {'parts': [{'text': 'Is the bottle still there?'}], 'role': 'user'}, {'parts': [{'text': "No, you aren't holding the bottle anymore.", 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'How many people are in the picture?'}], 'role': 'user'}, {'parts': [{'text': 'There is only one person in the picture.', 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'What did I just do?'}], 'role': 'user'}, {'parts': [{'text': 'You blinked and adjusted your expression.', 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'What did I just do?'}], 'role': 'user'}, {'parts': [{'text': 'You waved your hand in front of the camera.', 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'What color is my shirt?'}], 'role': 'user'}, {'parts': [{'text': 'Your shirt is beige.', 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'Is the Dhum Bright or Dark?'}], 'role': 'user'}, {'parts': [{'text': 'The room is reasonably bright, lit by indoor lighting.', 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'What I am holding now.'}], 'role': 'user'}, {'parts': [{'text': "You aren't holding anything in this view.", 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'What I am holding now.'}], 'role': 'user'}, {'parts': [{'text': 'You are holding a white stylus.', 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'What change?'}], 'role': 'user'}, {'parts': [{'text': 'Nothing changed between those frames.', 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'What change?'}], 'role': 'user'}, {'parts': [{'text': 'You lowered the phone slightly, showing a bit more of your forehead.', 'thought_signature': '...'}], 'role': 'model'}, {'parts': [{'text': 'Am I still in dream?'}], 'role': 'user'}, {'parts': [{'text': 'Camera frames, oldest to newest (the last one is the current view):'}, {'inline_data': {'data': '...', 'mime_type': 'image/jpeg'}}, {'inline_data': {'data': '...', 'mime_type': 'image/jpeg'}}, {'inline_data': {'data': '...', 'mime_type': 'image/jpeg'}}], 'role': 'user'}]
+2026-12-14 19:44:43.351 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(1280, 720)
+2026-12-14 19:44:44.378 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(1280, 720)
+2026-12-14 19:44:45.385 | DEBUG    | __main__:process_frame:197 - VIDEO: 30 frames/s, size=(1280, 720)
+2026-12-14 19:44:46.183 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_ttfb_metrics:175 - GoogleLLMService#0 TTFB: 3.300s
+2026-12-14 19:44:46.183 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_ttfat_metrics:269 - GoogleLLMService#0 TTFAT: 3.301s (0.000s thinking)
+2026-12-14 19:44:46.196 | INFO     | __main__:process_frame:354 - BOT: 'You are awake and looking at a ceiling and curtain.'
+2026-12-14 19:44:46.199 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_text_aggregation_metrics:387 - KokoroTTSService#0 text aggregation time: 0.0002110004425048828
+2026-12-14 19:44:46.199 | DEBUG    | pipecat.services.tts_service:_synthesize_text:2011 - KokoroTTSService#0: Generating TTS [You are awake and looking at a ceiling and curtain.]
+WARNING:phonemizer:words count mismatch on 100.0% of the lines (1/1)
+2026-12-14 19:44:46.414 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(1280, 720)
+2026-12-14 19:44:47.197 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_ttfb_metrics:175 - KokoroTTSService#0 TTFB: 0.998s
+2026-12-14 19:44:47.198 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:process_ttfa_metrics:228 - KokoroTTSService#0 TTFA: 1.040s (0.042s leading silence)
+2026-12-14 19:44:47.198 | DEBUG    | pipecat.processors.metrics.frame_processor_metrics:stop_processing_metrics:308 - KokoroTTSService#0 processing time: 0.999s
+2026-12-14 19:44:47.199 | DEBUG    | pipecat.services.tts_service:_finish_tts_context:1644 - KokoroTTSService#0 cleaning up TTS context 292440f6-9a1a-44d7-bbb1-9644993a9c89
+2026-12-14 19:44:47.200 | DEBUG    | pipecat.transports.base_output:_bot_started_speaking:768 - Bot started speaking
+2026-12-14 19:44:47.415 | DEBUG    | __main__:process_frame:197 - VIDEO: 30 frames/s, size=(1280, 720)
+2026-12-14 19:44:48.449 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(1280, 720)
+2026-12-14 19:44:49.478 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(1280, 720)
+2026-12-14 19:44:49.753 | DEBUG    | pipecat.transports.base_output:_handle_frame:951 - Bot stopped speaking based on TTSStoppedFrame
+2026-12-14 19:44:49.753 | DEBUG    | pipecat.transports.base_output:_bot_stopped_speaking:885 - Bot stopped speaking
+2026-12-14 19:44:50.482 | DEBUG    | __main__:process_frame:197 - VIDEO: 30 frames/s, size=(1280, 720)
+2026-12-14 19:44:51.483 | DEBUG    | __main__:process_frame:197 - VIDEO: 30 frames/s, size=(1280, 720)
+2026-12-14 19:44:52.513 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(1280, 720)
+2026-12-14 19:44:53.546 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(1280, 720)
+2026-12-14 19:44:54.578 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(1280, 720)
+2026-12-14 19:44:55.609 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(1280, 720)
+2026-12-14 19:44:56.616 | DEBUG    | __main__:process_frame:197 - VIDEO: 30 frames/s, size=(1280, 720)
+2026-12-14 19:44:57.643 | DEBUG    | __main__:process_frame:197 - VIDEO: 31 frames/s, size=(1280, 720)
+2026-12-14 19:44:57.714 | WARNING  | pipecat.transports.smallwebrtc.transport:read_video_frame:397 - Media stream error while reading the video; clearing track.
+2026-12-14 19:44:57.714 | WARNING  | pipecat.transports.smallwebrtc.transport:read_audio_frame:462 - Media stream error while reading the audio; clearing track.
+2026-12-14 19:44:57.714 | DEBUG    | pipecat.transports.smallwebrtc.connection:on_ended:416 - Track video ended
+2026-12-14 19:44:57.714 | DEBUG    | pipecat.transports.smallwebrtc.connection:on_ended:416 - Track audio ended
+2026-12-14 19:44:57.715 | DEBUG    | pipecat.transports.smallwebrtc.connection:on_iceconnectionstatechange:401 - ICE connection state is closed, connection is closed
+2026-12-14 19:44:57.715 | DEBUG    | pipecat.transports.smallwebrtc.connection:_handle_new_connection_state:683 - Connection state changed to: closed
+2026-12-14 19:44:57.715 | INFO     | pipecat.transports.smallwebrtc.request_handler:handle_disconnected:212 - Discarding peer connection for pc_id: SmallWebRTCConnection#0-fefb81820ea6405ebaec1f26f5985695
+2026-12-14 19:44:57.715 | DEBUG    | pipecat.transports.smallwebrtc.transport:on_closed:289 - Client connection closed.
+2026-12-14 19:44:57.715 | INFO     | __main__:on_client_disconnected:401 - Client disconnected
+2026-12-14 19:44:57.734 | INFO     | __main__:write_summary:254 - FRAMES summary [filter]: in=7554, sampled=710, kept=335, requests=21, images_sent=63, 436 KB sent. Saved metrics/frames_bench1_fb1.0_vs0.2_filter_20261214_194457.csv
+2026-12-14 19:44:57.737 | INFO     | metrics:close:130 - METRICS [bench1_fb1.0_vs0.2_filter] utterances=22 | first_verdict_ms median=111.25, max=180.5 | complete=17, incomplete=5, fallback_hits=4 | turn_end_ms median=129.2, max=1000.7
+2026-12-14 19:44:57.737 | INFO     | metrics:close:137 - METRICS saved: metrics/events_bench1_fb1.0_vs0.2_filter_20261214_194043.csv and metrics/utterances_bench1_fb1.0_vs0.2_filter_20261214_194043.csv
+2026-12-14 19:45:00.064 | DEBUG    | pipecat.transports.smallwebrtc.connection:_idle_watcher:224 - Disabling receiver for audio track after 2.39s idle
+2026-12-14 19:45:00.065 | DEBUG    | pipecat.transports.smallwebrtc.connection:discard_old_frames:193 - Discarding old frames
+2026-12-14 19:45:00.065 | DEBUG    | pipecat.transports.smallwebrtc.connection:_idle_watcher:224 - Disabling receiver for video track after 2.39s idle
+2026-12-14 19:45:00.065 | DEBUG    | pipecat.transports.smallwebrtc.connection:discard_old_frames:193 - Discarding old frames
